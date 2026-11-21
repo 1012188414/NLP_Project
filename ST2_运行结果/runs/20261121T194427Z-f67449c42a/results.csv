@@ -1,0 +1,3 @@
+task,setting,base_clf,retrieval,cand_set,cat_source,seed,score,f1_hazard,f1_product,f1_product_uncond,n_hazard_correct,cov_hazard,cov_product,cov_seen_hazard,cov_seen_product,cov20_hazard,cov20_product,size_hazard,size_product,prompt_tokens,llm_calls,fallback_rate,rank1_rate,llm_seconds,cov20_all_hazard,cov20_all_product
+fine,f0_lr_top1,lr,none,top1,NA,42,0.31945449556933236,0.38973099983766846,0.24917799130099624,0.22120703983633877,614,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+fine,ref_lr_orig_top1,lr_orig,none,top1,NA,42,0.12306560083166257,0.14452884739693908,0.10160235426638604,0.07216872621413423,540,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA

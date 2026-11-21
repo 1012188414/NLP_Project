@@ -1,0 +1,21 @@
+id,title,true_hazard,pred_hazard,stage_hazard,true_product,pred_product,stage_product
+test:824,Tesoros Trading Company Recalls Product Because of Possible Health Risk,listeria monocytogenes,listeria monocytogenes,correct,soybean,various cheeses,classifier_top1_wrong
+test:143,Recall Notification Report 005-2013,undeclared additive,plastic fragment,classifier_top1_wrong,frozen chicken leg,ground beef,unseen_label
+test:28,Dick Smith Foods—Chocolate Drink Powder - Ozechoc,milk and products thereof,labelling/misdescription,classifier_top1_wrong,drinking chocolate powder,chocolate drink powder,classifier_top1_wrong
+test:951,FSIS Issues Public Health Alert for Chicken Salad Products Containing FDA-Regulated Dressing that has been Recalled due to Foreign Material Contamination,plastic fragment,rubber fragments,classifier_top1_wrong,dressing sauces,soup,classifier_top1_wrong
+test:347,Solomon Snacks and Bakery Recalls Meat Pie Products Produced Without Benefit of Inspection and Due To Misbranding and Undeclared Allergens,eggs and products thereof,inspection issues,classifier_top1_wrong,other not classified meat products,frozen pizza,classifier_top1_wrong
+test:307,Giant Eagle Voluntarily Recalls Japanese Hand Breaded Cod Fillets Due to an Undeclared Soy Allergen,soybeans and products thereof,soybeans and products thereof,correct,cod,salmon,classifier_top1_wrong
+test:284,2015 - Dole Fresh Vegetables Announces Precautionary Recall of Limited Number of Spinach Salads,salmonella,salmonella,correct,spinach,baby spinach,classifier_top1_wrong
+test:181,Arkansas Firm Recalls Frozen Chicken Products Due To Misbranding and Undeclared Allergens,cereals containing gluten and products thereof,undeclared constituent,classifier_top1_wrong,chicken preparations,chicken preparations,correct
+test:946,"Corfu Foods, Inc. Recalls Swai (Siluriformes) Products Imported Without Benefit of Import Reinspection",inspection issues,inspection issues,correct,fish products,Catfishes (freshwater),classifier_top1_wrong
+test:129,True Foods Pty Ltd—Empower Power Wraps & Tony Ferguson High Fibre Wraps,metal fragment,cereals containing gluten and products thereof,classifier_top1_wrong,wraps,baby food,classifier_top1_wrong
+test:874,Cadbury Dairy Milk brand Mini Bars Milk Chocolate recalled due to undeclared hazelnut,hazelnut,hazelnut,correct,chocolate bars,dark chocolates,classifier_top1_wrong
+test:950,"Made Chocolates brand 73% Dark Chocolate Bar and QC brand 73% Cacao Dark Chocolate, Extra recalled due to undeclared milk - Recalls, advisories and safety alerts – Canada.ca",milk and products thereof,milk and products thereof,correct,chocolate and chocolate products,dark chocolates,classifier_top1_wrong
+test:707,"OSI Industries, LLC Recalls Ready-To-Eat Beef Patty Products Due to Possible Foreign Matter Contamination",metal fragment,rubber fragments,classifier_top1_wrong,frozen beef patties,chicken based products,classifier_top1_wrong
+test:113,Certain cheese and dairy products produced by EST. 1874 may contain Listeria monocytogenes,listeria monocytogenes,listeria monocytogenes,correct,butter,precooked cooked beef meat products,classifier_top1_wrong
+test:764,General Mills recalls Green Giant Original Sweetcorn because of faulty seams,packaging defect,damaged packaging,classifier_top1_wrong,maize,canned corn,classifier_top1_wrong
+test:540,Red Kellys No 1 Pty Ltd — Red Kellys Tasmania Creamy Caesar Dressing,eggs and products thereof,milk and products thereof,classifier_top1_wrong,dressing,sauce,classifier_top1_wrong
+test:36,Woolworths Limited—Homebrand Milk Chocolate Sultanas,peanuts and products thereof,other not classified allergen hazards,classifier_top1_wrong,milk chocolate covered raisins,milk chocolates,classifier_top1_wrong
+test:34,The Geographe Cheese Company—Petit Fromage 100g plastic tub,escherichia coli,escherichia coli,correct,cheese,blue cheese,classifier_top1_wrong
+test:120,Colorado Firm Recalls Sausage Products Due To Misbranding and Undeclared Allergen,eggs and products thereof,soybeans and products thereof,classifier_top1_wrong,sausage products,thermal processed pork meat,classifier_top1_wrong
+test:277,Pureleaf brand Lemon Iced Tea recalled due to undeclared sugar,insufficient labelling/documentation,milk and products thereof,classifier_top1_wrong,iced fruit tea,alcoholic beverages,unseen_label

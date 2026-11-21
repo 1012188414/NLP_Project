@@ -1,0 +1,998 @@
+id,hazard,product
+test:0,biological,"meat, egg and dairy products"
+test:1,biological,"meat, egg and dairy products"
+test:2,biological,"meat, egg and dairy products"
+test:3,biological,"meat, egg and dairy products"
+test:4,biological,ices and desserts
+test:5,biological,non-alcoholic beverages
+test:6,biological,"meat, egg and dairy products"
+test:7,biological,"meat, egg and dairy products"
+test:8,foreign bodies,"soups, broths, sauces and condiments"
+test:9,biological,seafood
+test:10,biological,"meat, egg and dairy products"
+test:11,foreign bodies,"meat, egg and dairy products"
+test:12,allergens,ices and desserts
+test:13,organoleptic aspects,ices and desserts
+test:14,chemical,fats and oils
+test:15,allergens,cereals and bakery products
+test:16,foreign bodies,"meat, egg and dairy products"
+test:17,chemical,alcoholic beverages
+test:18,chemical,seafood
+test:19,foreign bodies,cereals and bakery products
+test:20,chemical,"soups, broths, sauces and condiments"
+test:21,biological,"soups, broths, sauces and condiments"
+test:22,biological,"meat, egg and dairy products"
+test:23,other hazard,"soups, broths, sauces and condiments"
+test:24,foreign bodies,"soups, broths, sauces and condiments"
+test:25,foreign bodies,"soups, broths, sauces and condiments"
+test:26,allergens,cereals and bakery products
+test:27,biological,"meat, egg and dairy products"
+test:28,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:29,other hazard,alcoholic beverages
+test:30,biological,"meat, egg and dairy products"
+test:31,foreign bodies,"meat, egg and dairy products"
+test:32,other hazard,"meat, egg and dairy products"
+test:33,biological,"meat, egg and dairy products"
+test:34,biological,"meat, egg and dairy products"
+test:35,foreign bodies,"dietetic foods, food supplements, fortified foods"
+test:36,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:37,chemical,fruits and vegetables
+test:38,allergens,cereals and bakery products
+test:39,allergens,herbs and spices
+test:40,allergens,cereals and bakery products
+test:41,biological,"meat, egg and dairy products"
+test:42,allergens,cereals and bakery products
+test:43,foreign bodies,"meat, egg and dairy products"
+test:44,chemical,herbs and spices
+test:45,biological,seafood
+test:46,fraud,"meat, egg and dairy products"
+test:47,allergens,ices and desserts
+test:48,biological,fruits and vegetables
+test:49,biological,"meat, egg and dairy products"
+test:50,other hazard,"meat, egg and dairy products"
+test:51,biological,"meat, egg and dairy products"
+test:52,fraud,"nuts, nut products and seeds"
+test:53,biological,non-alcoholic beverages
+test:54,biological,prepared dishes and snacks
+test:55,other hazard,cereals and bakery products
+test:56,biological,non-alcoholic beverages
+test:57,other hazard,"meat, egg and dairy products"
+test:58,allergens,alcoholic beverages
+test:59,biological,"meat, egg and dairy products"
+test:60,biological,"meat, egg and dairy products"
+test:61,biological,cereals and bakery products
+test:62,foreign bodies,prepared dishes and snacks
+test:63,biological,"nuts, nut products and seeds"
+test:64,other hazard,"soups, broths, sauces and condiments"
+test:65,biological,ices and desserts
+test:66,biological,ices and desserts
+test:67,biological,ices and desserts
+test:68,biological,ices and desserts
+test:69,biological,ices and desserts
+test:70,biological,ices and desserts
+test:71,biological,ices and desserts
+test:72,allergens,"meat, egg and dairy products"
+test:73,biological,ices and desserts
+test:74,biological,ices and desserts
+test:75,allergens,cereals and bakery products
+test:76,biological,"nuts, nut products and seeds"
+test:77,biological,"meat, egg and dairy products"
+test:78,biological,"meat, egg and dairy products"
+test:79,allergens,ices and desserts
+test:80,allergens,ices and desserts
+test:81,allergens,fruits and vegetables
+test:82,biological,ices and desserts
+test:83,biological,"meat, egg and dairy products"
+test:84,allergens,"nuts, nut products and seeds"
+test:85,allergens,confectionery
+test:86,biological,prepared dishes and snacks
+test:87,biological,herbs and spices
+test:88,biological,fruits and vegetables
+test:89,biological,"meat, egg and dairy products"
+test:90,foreign bodies,"meat, egg and dairy products"
+test:91,biological,non-alcoholic beverages
+test:92,biological,ices and desserts
+test:93,allergens,cereals and bakery products
+test:94,fraud,"dietetic foods, food supplements, fortified foods"
+test:95,allergens,cereals and bakery products
+test:96,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:97,biological,seafood
+test:98,foreign bodies,prepared dishes and snacks
+test:99,biological,"nuts, nut products and seeds"
+test:100,chemical,fats and oils
+test:101,fraud,"meat, egg and dairy products"
+test:102,organoleptic aspects,ices and desserts
+test:103,biological,fruits and vegetables
+test:104,foreign bodies,alcoholic beverages
+test:105,other hazard,"meat, egg and dairy products"
+test:106,biological,cereals and bakery products
+test:107,chemical,fruits and vegetables
+test:108,biological,seafood
+test:109,biological,"meat, egg and dairy products"
+test:110,biological,prepared dishes and snacks
+test:111,allergens,ices and desserts
+test:112,other hazard,seafood
+test:113,biological,"meat, egg and dairy products"
+test:114,allergens,"meat, egg and dairy products"
+test:115,biological,"meat, egg and dairy products"
+test:116,fraud,"soups, broths, sauces and condiments"
+test:117,allergens,other food product / mixed
+test:118,allergens,"meat, egg and dairy products"
+test:119,biological,cereals and bakery products
+test:120,allergens,"meat, egg and dairy products"
+test:121,organoleptic aspects,non-alcoholic beverages
+test:122,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:123,allergens,"meat, egg and dairy products"
+test:124,biological,"meat, egg and dairy products"
+test:125,biological,fruits and vegetables
+test:126,biological,"meat, egg and dairy products"
+test:127,biological,"meat, egg and dairy products"
+test:128,biological,"meat, egg and dairy products"
+test:129,foreign bodies,fruits and vegetables
+test:130,biological,"nuts, nut products and seeds"
+test:131,fraud,"meat, egg and dairy products"
+test:132,biological,fruits and vegetables
+test:133,fraud,other food product / mixed
+test:134,biological,"nuts, nut products and seeds"
+test:135,biological,"nuts, nut products and seeds"
+test:136,allergens,"meat, egg and dairy products"
+test:137,biological,ices and desserts
+test:138,biological,"cocoa and cocoa preparations, coffee and tea"
+test:139,biological,"meat, egg and dairy products"
+test:140,allergens,ices and desserts
+test:141,biological,fruits and vegetables
+test:142,fraud,"meat, egg and dairy products"
+test:143,foreign bodies,"meat, egg and dairy products"
+test:144,fraud,"meat, egg and dairy products"
+test:145,allergens,"meat, egg and dairy products"
+test:146,foreign bodies,cereals and bakery products
+test:147,fraud,"meat, egg and dairy products"
+test:148,allergens,cereals and bakery products
+test:149,allergens,"meat, egg and dairy products"
+test:150,biological,seafood
+test:151,allergens,"nuts, nut products and seeds"
+test:152,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:153,foreign bodies,"meat, egg and dairy products"
+test:154,biological,"nuts, nut products and seeds"
+test:155,allergens,herbs and spices
+test:156,biological,"nuts, nut products and seeds"
+test:157,biological,"nuts, nut products and seeds"
+test:158,biological,"nuts, nut products and seeds"
+test:159,allergens,confectionery
+test:160,biological,"nuts, nut products and seeds"
+test:161,biological,"nuts, nut products and seeds"
+test:162,allergens,cereals and bakery products
+test:163,biological,"nuts, nut products and seeds"
+test:164,biological,"nuts, nut products and seeds"
+test:165,biological,cereals and bakery products
+test:166,biological,"cocoa and cocoa preparations, coffee and tea"
+test:167,biological,cereals and bakery products
+test:168,biological,seafood
+test:169,biological,"nuts, nut products and seeds"
+test:170,biological,ices and desserts
+test:171,biological,"meat, egg and dairy products"
+test:172,biological,fruits and vegetables
+test:173,biological,"meat, egg and dairy products"
+test:174,foreign bodies,cereals and bakery products
+test:175,biological,herbs and spices
+test:176,fraud,"meat, egg and dairy products"
+test:177,allergens,"meat, egg and dairy products"
+test:178,allergens,non-alcoholic beverages
+test:179,allergens,"soups, broths, sauces and condiments"
+test:180,biological,"meat, egg and dairy products"
+test:181,allergens,"meat, egg and dairy products"
+test:182,allergens,ices and desserts
+test:183,biological,confectionery
+test:184,allergens,prepared dishes and snacks
+test:185,biological,herbs and spices
+test:186,allergens,fruits and vegetables
+test:187,fraud,"meat, egg and dairy products"
+test:188,allergens,"meat, egg and dairy products"
+test:189,biological,"meat, egg and dairy products"
+test:190,allergens,cereals and bakery products
+test:191,allergens,confectionery
+test:192,fraud,"meat, egg and dairy products"
+test:193,foreign bodies,"meat, egg and dairy products"
+test:194,biological,"nuts, nut products and seeds"
+test:195,biological,"nuts, nut products and seeds"
+test:196,foreign bodies,non-alcoholic beverages
+test:197,other hazard,"meat, egg and dairy products"
+test:198,allergens,"meat, egg and dairy products"
+test:199,allergens,cereals and bakery products
+test:200,allergens,"meat, egg and dairy products"
+test:201,fraud,"meat, egg and dairy products"
+test:202,allergens,"meat, egg and dairy products"
+test:203,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:204,foreign bodies,"meat, egg and dairy products"
+test:205,biological,seafood
+test:206,allergens,"nuts, nut products and seeds"
+test:207,biological,"meat, egg and dairy products"
+test:208,biological,prepared dishes and snacks
+test:209,allergens,cereals and bakery products
+test:210,foreign bodies,"meat, egg and dairy products"
+test:211,biological,"soups, broths, sauces and condiments"
+test:212,biological,"meat, egg and dairy products"
+test:213,organoleptic aspects,"meat, egg and dairy products"
+test:214,fraud,"meat, egg and dairy products"
+test:215,allergens,other food product / mixed
+test:216,foreign bodies,"soups, broths, sauces and condiments"
+test:217,allergens,"meat, egg and dairy products"
+test:218,allergens,"nuts, nut products and seeds"
+test:219,organoleptic aspects,"meat, egg and dairy products"
+test:220,allergens,prepared dishes and snacks
+test:221,allergens,"meat, egg and dairy products"
+test:222,biological,"meat, egg and dairy products"
+test:223,allergens,"meat, egg and dairy products"
+test:224,packaging defect,alcoholic beverages
+test:225,foreign bodies,"meat, egg and dairy products"
+test:226,biological,ices and desserts
+test:227,biological,ices and desserts
+test:228,fraud,"meat, egg and dairy products"
+test:229,allergens,"nuts, nut products and seeds"
+test:230,fraud,"meat, egg and dairy products"
+test:231,biological,fruits and vegetables
+test:232,fraud,"meat, egg and dairy products"
+test:233,fraud,"meat, egg and dairy products"
+test:234,biological,"nuts, nut products and seeds"
+test:235,chemical,"soups, broths, sauces and condiments"
+test:236,biological,fruits and vegetables
+test:237,biological,seafood
+test:238,fraud,"meat, egg and dairy products"
+test:239,allergens,"meat, egg and dairy products"
+test:240,packaging defect,alcoholic beverages
+test:241,chemical,alcoholic beverages
+test:242,other hazard,"meat, egg and dairy products"
+test:243,other hazard,"dietetic foods, food supplements, fortified foods"
+test:244,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:245,allergens,seafood
+test:246,foreign bodies,"dietetic foods, food supplements, fortified foods"
+test:247,fraud,other food product / mixed
+test:248,allergens,"dietetic foods, food supplements, fortified foods"
+test:249,packaging defect,alcoholic beverages
+test:250,fraud,herbs and spices
+test:251,allergens,"meat, egg and dairy products"
+test:252,allergens,"meat, egg and dairy products"
+test:253,allergens,"meat, egg and dairy products"
+test:254,chemical,herbs and spices
+test:255,biological,"meat, egg and dairy products"
+test:256,allergens,"meat, egg and dairy products"
+test:257,allergens,fruits and vegetables
+test:258,packaging defect,alcoholic beverages
+test:259,foreign bodies,herbs and spices
+test:260,biological,fruits and vegetables
+test:261,allergens,prepared dishes and snacks
+test:262,allergens,herbs and spices
+test:263,biological,"meat, egg and dairy products"
+test:264,fraud,"meat, egg and dairy products"
+test:265,fraud,"meat, egg and dairy products"
+test:266,allergens,cereals and bakery products
+test:267,allergens,fruits and vegetables
+test:268,biological,"meat, egg and dairy products"
+test:269,allergens,"soups, broths, sauces and condiments"
+test:270,allergens,herbs and spices
+test:271,biological,"meat, egg and dairy products"
+test:272,allergens,"meat, egg and dairy products"
+test:273,biological,other food product / mixed
+test:274,chemical,fats and oils
+test:275,fraud,"meat, egg and dairy products"
+test:276,fraud,"meat, egg and dairy products"
+test:277,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:278,allergens,herbs and spices
+test:279,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:280,biological,"meat, egg and dairy products"
+test:281,fraud,"meat, egg and dairy products"
+test:282,foreign bodies,"meat, egg and dairy products"
+test:283,allergens,non-alcoholic beverages
+test:284,biological,fruits and vegetables
+test:285,biological,fruits and vegetables
+test:286,other hazard,"meat, egg and dairy products"
+test:287,biological,"meat, egg and dairy products"
+test:288,fraud,"meat, egg and dairy products"
+test:289,allergens,fruits and vegetables
+test:290,biological,cereals and bakery products
+test:291,allergens,"meat, egg and dairy products"
+test:292,other hazard,"meat, egg and dairy products"
+test:293,allergens,"meat, egg and dairy products"
+test:294,allergens,cereals and bakery products
+test:295,foreign bodies,fruits and vegetables
+test:296,packaging defect,non-alcoholic beverages
+test:297,allergens,herbs and spices
+test:298,foreign bodies,"meat, egg and dairy products"
+test:299,foreign bodies,cereals and bakery products
+test:300,biological,fruits and vegetables
+test:301,allergens,cereals and bakery products
+test:302,allergens,seafood
+test:303,allergens,fruits and vegetables
+test:304,biological,"meat, egg and dairy products"
+test:305,biological,ices and desserts
+test:306,biological,"meat, egg and dairy products"
+test:307,allergens,seafood
+test:308,foreign bodies,cereals and bakery products
+test:309,fraud,herbs and spices
+test:310,biological,"meat, egg and dairy products"
+test:311,foreign bodies,cereals and bakery products
+test:312,biological,fruits and vegetables
+test:313,biological,"cocoa and cocoa preparations, coffee and tea"
+test:314,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:315,biological,"nuts, nut products and seeds"
+test:316,allergens,cereals and bakery products
+test:317,allergens,cereals and bakery products
+test:318,biological,"nuts, nut products and seeds"
+test:319,other hazard,"meat, egg and dairy products"
+test:320,allergens,fruits and vegetables
+test:321,allergens,prepared dishes and snacks
+test:322,allergens,"meat, egg and dairy products"
+test:323,allergens,fruits and vegetables
+test:324,biological,"soups, broths, sauces and condiments"
+test:325,fraud,"meat, egg and dairy products"
+test:326,allergens,cereals and bakery products
+test:327,allergens,"soups, broths, sauces and condiments"
+test:328,allergens,cereals and bakery products
+test:329,biological,"nuts, nut products and seeds"
+test:330,biological,"nuts, nut products and seeds"
+test:331,biological,"meat, egg and dairy products"
+test:332,biological,prepared dishes and snacks
+test:333,biological,"meat, egg and dairy products"
+test:334,biological,fruits and vegetables
+test:335,biological,fruits and vegetables
+test:336,biological,fruits and vegetables
+test:337,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:338,biological,"meat, egg and dairy products"
+test:339,biological,prepared dishes and snacks
+test:340,biological,fruits and vegetables
+test:341,foreign bodies,"meat, egg and dairy products"
+test:342,biological,cereals and bakery products
+test:343,biological,fruits and vegetables
+test:344,biological,prepared dishes and snacks
+test:345,allergens,"dietetic foods, food supplements, fortified foods"
+test:346,allergens,prepared dishes and snacks
+test:347,fraud,"meat, egg and dairy products"
+test:348,biological,"nuts, nut products and seeds"
+test:349,biological,"nuts, nut products and seeds"
+test:350,biological,"nuts, nut products and seeds"
+test:351,biological,"nuts, nut products and seeds"
+test:352,fraud,"meat, egg and dairy products"
+test:353,biological,"meat, egg and dairy products"
+test:354,biological,prepared dishes and snacks
+test:355,biological,fruits and vegetables
+test:356,biological,confectionery
+test:357,biological,"nuts, nut products and seeds"
+test:358,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:359,fraud,"meat, egg and dairy products"
+test:360,allergens,cereals and bakery products
+test:361,biological,"meat, egg and dairy products"
+test:362,biological,"meat, egg and dairy products"
+test:363,foreign bodies,"meat, egg and dairy products"
+test:364,allergens,cereals and bakery products
+test:365,fraud,seafood
+test:366,allergens,seafood
+test:367,biological,fruits and vegetables
+test:368,biological,"meat, egg and dairy products"
+test:369,foreign bodies,cereals and bakery products
+test:370,allergens,ices and desserts
+test:371,chemical,herbs and spices
+test:372,allergens,cereals and bakery products
+test:373,allergens,"meat, egg and dairy products"
+test:374,foreign bodies,ices and desserts
+test:375,allergens,"nuts, nut products and seeds"
+test:376,foreign bodies,confectionery
+test:377,allergens,cereals and bakery products
+test:378,allergens,"nuts, nut products and seeds"
+test:379,biological,ices and desserts
+test:380,foreign bodies,"meat, egg and dairy products"
+test:381,packaging defect,alcoholic beverages
+test:382,allergens,confectionery
+test:383,allergens,cereals and bakery products
+test:384,foreign bodies,"meat, egg and dairy products"
+test:385,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:386,biological,"meat, egg and dairy products"
+test:387,biological,seafood
+test:388,fraud,"meat, egg and dairy products"
+test:389,allergens,fruits and vegetables
+test:390,allergens,"meat, egg and dairy products"
+test:391,other hazard,"meat, egg and dairy products"
+test:392,biological,"soups, broths, sauces and condiments"
+test:393,allergens,"meat, egg and dairy products"
+test:394,biological,"soups, broths, sauces and condiments"
+test:395,biological,fruits and vegetables
+test:396,biological,seafood
+test:397,biological,"meat, egg and dairy products"
+test:398,other hazard,"meat, egg and dairy products"
+test:399,biological,"nuts, nut products and seeds"
+test:400,allergens,confectionery
+test:401,biological,prepared dishes and snacks
+test:402,allergens,cereals and bakery products
+test:403,biological,"nuts, nut products and seeds"
+test:404,biological,seafood
+test:405,foreign bodies,fruits and vegetables
+test:406,biological,"soups, broths, sauces and condiments"
+test:407,foreign bodies,cereals and bakery products
+test:408,biological,prepared dishes and snacks
+test:409,fraud,"meat, egg and dairy products"
+test:410,biological,"nuts, nut products and seeds"
+test:411,fraud,"meat, egg and dairy products"
+test:412,allergens,prepared dishes and snacks
+test:413,foreign bodies,prepared dishes and snacks
+test:414,allergens,fruits and vegetables
+test:415,fraud,alcoholic beverages
+test:416,other hazard,"meat, egg and dairy products"
+test:417,allergens,cereals and bakery products
+test:418,allergens,"nuts, nut products and seeds"
+test:419,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:420,food additives and flavourings,confectionery
+test:421,allergens,"soups, broths, sauces and condiments"
+test:422,allergens,"soups, broths, sauces and condiments"
+test:423,biological,"meat, egg and dairy products"
+test:424,allergens,confectionery
+test:425,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:426,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:427,biological,fruits and vegetables
+test:428,biological,"meat, egg and dairy products"
+test:429,allergens,cereals and bakery products
+test:430,biological,herbs and spices
+test:431,other hazard,"soups, broths, sauces and condiments"
+test:432,foreign bodies,"meat, egg and dairy products"
+test:433,allergens,"meat, egg and dairy products"
+test:434,allergens,cereals and bakery products
+test:435,foreign bodies,"cocoa and cocoa preparations, coffee and tea"
+test:436,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:437,biological,"cocoa and cocoa preparations, coffee and tea"
+test:438,biological,non-alcoholic beverages
+test:439,fraud,seafood
+test:440,foreign bodies,"meat, egg and dairy products"
+test:441,allergens,cereals and bakery products
+test:442,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:443,foreign bodies,"meat, egg and dairy products"
+test:444,biological,cereals and bakery products
+test:445,allergens,"meat, egg and dairy products"
+test:446,biological,cereals and bakery products
+test:447,biological,cereals and bakery products
+test:448,biological,fruits and vegetables
+test:449,biological,"meat, egg and dairy products"
+test:450,allergens,"meat, egg and dairy products"
+test:451,allergens,"meat, egg and dairy products"
+test:452,allergens,seafood
+test:453,allergens,seafood
+test:454,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:455,biological,"meat, egg and dairy products"
+test:456,allergens,"dietetic foods, food supplements, fortified foods"
+test:457,allergens,cereals and bakery products
+test:458,other hazard,"meat, egg and dairy products"
+test:459,organoleptic aspects,"meat, egg and dairy products"
+test:460,chemical,"meat, egg and dairy products"
+test:461,allergens,"meat, egg and dairy products"
+test:462,biological,fruits and vegetables
+test:463,foreign bodies,cereals and bakery products
+test:464,biological,"meat, egg and dairy products"
+test:465,biological,fruits and vegetables
+test:466,chemical,herbs and spices
+test:467,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:468,allergens,prepared dishes and snacks
+test:469,allergens,cereals and bakery products
+test:470,biological,"meat, egg and dairy products"
+test:471,allergens,"meat, egg and dairy products"
+test:472,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:473,fraud,seafood
+test:474,allergens,fruits and vegetables
+test:475,foreign bodies,"meat, egg and dairy products"
+test:476,allergens,cereals and bakery products
+test:477,allergens,fruits and vegetables
+test:478,allergens,cereals and bakery products
+test:479,biological,"meat, egg and dairy products"
+test:480,allergens,"meat, egg and dairy products"
+test:481,biological,seafood
+test:482,biological,"meat, egg and dairy products"
+test:483,allergens,"nuts, nut products and seeds"
+test:484,biological,seafood
+test:485,biological,"meat, egg and dairy products"
+test:486,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:487,allergens,prepared dishes and snacks
+test:488,other hazard,"meat, egg and dairy products"
+test:489,allergens,cereals and bakery products
+test:490,foreign bodies,"dietetic foods, food supplements, fortified foods"
+test:491,allergens,"meat, egg and dairy products"
+test:492,chemical,alcoholic beverages
+test:493,biological,"meat, egg and dairy products"
+test:494,allergens,seafood
+test:495,biological,"meat, egg and dairy products"
+test:496,biological,fruits and vegetables
+test:497,biological,prepared dishes and snacks
+test:498,fraud,alcoholic beverages
+test:499,biological,cereals and bakery products
+test:500,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:501,biological,"nuts, nut products and seeds"
+test:502,biological,"meat, egg and dairy products"
+test:503,chemical,"meat, egg and dairy products"
+test:504,allergens,ices and desserts
+test:505,foreign bodies,cereals and bakery products
+test:506,allergens,"soups, broths, sauces and condiments"
+test:507,allergens,prepared dishes and snacks
+test:508,allergens,other food product / mixed
+test:509,biological,"meat, egg and dairy products"
+test:510,allergens,fruits and vegetables
+test:511,allergens,"nuts, nut products and seeds"
+test:512,fraud,"meat, egg and dairy products"
+test:513,chemical,herbs and spices
+test:514,fraud,"meat, egg and dairy products"
+test:515,allergens,"meat, egg and dairy products"
+test:516,biological,"cocoa and cocoa preparations, coffee and tea"
+test:517,biological,"meat, egg and dairy products"
+test:518,allergens,confectionery
+test:519,allergens,prepared dishes and snacks
+test:520,other hazard,"meat, egg and dairy products"
+test:521,biological,"dietetic foods, food supplements, fortified foods"
+test:522,allergens,confectionery
+test:523,biological,"meat, egg and dairy products"
+test:524,chemical,feed materials
+test:525,allergens,"dietetic foods, food supplements, fortified foods"
+test:526,biological,"nuts, nut products and seeds"
+test:527,foreign bodies,"meat, egg and dairy products"
+test:528,biological,"meat, egg and dairy products"
+test:529,biological,"meat, egg and dairy products"
+test:530,biological,"meat, egg and dairy products"
+test:531,biological,"meat, egg and dairy products"
+test:532,biological,"meat, egg and dairy products"
+test:533,biological,"meat, egg and dairy products"
+test:534,foreign bodies,"meat, egg and dairy products"
+test:535,allergens,"soups, broths, sauces and condiments"
+test:536,allergens,"soups, broths, sauces and condiments"
+test:537,allergens,ices and desserts
+test:538,allergens,"soups, broths, sauces and condiments"
+test:539,packaging defect,"cocoa and cocoa preparations, coffee and tea"
+test:540,biological,"soups, broths, sauces and condiments"
+test:541,biological,"meat, egg and dairy products"
+test:542,allergens,prepared dishes and snacks
+test:543,allergens,cereals and bakery products
+test:544,biological,fruits and vegetables
+test:545,biological,herbs and spices
+test:546,foreign bodies,"dietetic foods, food supplements, fortified foods"
+test:547,biological,cereals and bakery products
+test:548,fraud,"meat, egg and dairy products"
+test:549,biological,fruits and vegetables
+test:550,foreign bodies,"soups, broths, sauces and condiments"
+test:551,foreign bodies,"cocoa and cocoa preparations, coffee and tea"
+test:552,allergens,prepared dishes and snacks
+test:553,fraud,cereals and bakery products
+test:554,allergens,herbs and spices
+test:555,fraud,"meat, egg and dairy products"
+test:556,allergens,seafood
+test:557,biological,prepared dishes and snacks
+test:558,biological,"meat, egg and dairy products"
+test:559,biological,"meat, egg and dairy products"
+test:560,allergens,seafood
+test:561,biological,prepared dishes and snacks
+test:562,foreign bodies,sugars and syrups
+test:563,biological,fruits and vegetables
+test:564,allergens,confectionery
+test:565,allergens,ices and desserts
+test:566,biological,"cocoa and cocoa preparations, coffee and tea"
+test:567,allergens,"meat, egg and dairy products"
+test:568,foreign bodies,fruits and vegetables
+test:569,biological,"meat, egg and dairy products"
+test:570,allergens,confectionery
+test:571,biological,"meat, egg and dairy products"
+test:572,other hazard,non-alcoholic beverages
+test:573,fraud,other food product / mixed
+test:574,biological,"meat, egg and dairy products"
+test:575,biological,seafood
+test:576,foreign bodies,"meat, egg and dairy products"
+test:577,biological,"soups, broths, sauces and condiments"
+test:578,allergens,ices and desserts
+test:579,allergens,confectionery
+test:580,biological,"nuts, nut products and seeds"
+test:581,chemical,non-alcoholic beverages
+test:582,biological,fruits and vegetables
+test:583,foreign bodies,"cocoa and cocoa preparations, coffee and tea"
+test:584,allergens,"meat, egg and dairy products"
+test:585,allergens,confectionery
+test:586,biological,prepared dishes and snacks
+test:587,chemical,herbs and spices
+test:588,biological,"nuts, nut products and seeds"
+test:589,foreign bodies,"meat, egg and dairy products"
+test:590,allergens,"dietetic foods, food supplements, fortified foods"
+test:591,allergens,other food product / mixed
+test:592,biological,"meat, egg and dairy products"
+test:593,organoleptic aspects,"meat, egg and dairy products"
+test:594,biological,"meat, egg and dairy products"
+test:595,biological,"soups, broths, sauces and condiments"
+test:596,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:597,allergens,"dietetic foods, food supplements, fortified foods"
+test:598,foreign bodies,"meat, egg and dairy products"
+test:599,other hazard,other food product / mixed
+test:600,allergens,"nuts, nut products and seeds"
+test:601,allergens,confectionery
+test:602,biological,"meat, egg and dairy products"
+test:603,biological,cereals and bakery products
+test:604,biological,"nuts, nut products and seeds"
+test:605,foreign bodies,cereals and bakery products
+test:606,allergens,alcoholic beverages
+test:607,foreign bodies,"meat, egg and dairy products"
+test:608,fraud,seafood
+test:609,biological,"meat, egg and dairy products"
+test:610,biological,cereals and bakery products
+test:611,allergens,cereals and bakery products
+test:612,fraud,seafood
+test:613,biological,"meat, egg and dairy products"
+test:614,allergens,cereals and bakery products
+test:615,allergens,"dietetic foods, food supplements, fortified foods"
+test:616,other hazard,"meat, egg and dairy products"
+test:617,allergens,"dietetic foods, food supplements, fortified foods"
+test:618,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:619,foreign bodies,"meat, egg and dairy products"
+test:620,allergens,"soups, broths, sauces and condiments"
+test:621,chemical,fats and oils
+test:622,foreign bodies,cereals and bakery products
+test:623,chemical,non-alcoholic beverages
+test:624,foreign bodies,fruits and vegetables
+test:625,foreign bodies,"meat, egg and dairy products"
+test:626,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:627,fraud,seafood
+test:628,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:629,allergens,"dietetic foods, food supplements, fortified foods"
+test:630,allergens,confectionery
+test:631,foreign bodies,"meat, egg and dairy products"
+test:632,biological,"meat, egg and dairy products"
+test:633,biological,"meat, egg and dairy products"
+test:634,allergens,"nuts, nut products and seeds"
+test:635,allergens,prepared dishes and snacks
+test:636,fraud,"meat, egg and dairy products"
+test:637,biological,"meat, egg and dairy products"
+test:638,biological,"meat, egg and dairy products"
+test:639,allergens,"meat, egg and dairy products"
+test:640,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:641,foreign bodies,cereals and bakery products
+test:642,allergens,"dietetic foods, food supplements, fortified foods"
+test:643,biological,"cocoa and cocoa preparations, coffee and tea"
+test:644,allergens,cereals and bakery products
+test:645,fraud,"meat, egg and dairy products"
+test:646,foreign bodies,"meat, egg and dairy products"
+test:647,foreign bodies,"meat, egg and dairy products"
+test:648,biological,herbs and spices
+test:649,foreign bodies,sugars and syrups
+test:650,biological,"meat, egg and dairy products"
+test:651,biological,"meat, egg and dairy products"
+test:652,biological,fruits and vegetables
+test:653,foreign bodies,prepared dishes and snacks
+test:654,biological,"meat, egg and dairy products"
+test:655,foreign bodies,cereals and bakery products
+test:656,allergens,cereals and bakery products
+test:657,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:658,biological,prepared dishes and snacks
+test:659,allergens,"dietetic foods, food supplements, fortified foods"
+test:660,allergens,ices and desserts
+test:661,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:662,allergens,herbs and spices
+test:663,allergens,cereals and bakery products
+test:664,allergens,"meat, egg and dairy products"
+test:665,allergens,cereals and bakery products
+test:666,biological,seafood
+test:667,biological,"meat, egg and dairy products"
+test:668,biological,cereals and bakery products
+test:669,allergens,ices and desserts
+test:670,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:671,biological,fruits and vegetables
+test:672,biological,seafood
+test:673,allergens,fruits and vegetables
+test:674,biological,seafood
+test:675,biological,"meat, egg and dairy products"
+test:676,foreign bodies,cereals and bakery products
+test:677,allergens,seafood
+test:678,biological,herbs and spices
+test:679,allergens,"meat, egg and dairy products"
+test:680,allergens,seafood
+test:681,allergens,"meat, egg and dairy products"
+test:682,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:683,biological,seafood
+test:684,chemical,non-alcoholic beverages
+test:685,other hazard,"meat, egg and dairy products"
+test:686,foreign bodies,sugars and syrups
+test:687,allergens,herbs and spices
+test:688,biological,cereals and bakery products
+test:689,biological,"cocoa and cocoa preparations, coffee and tea"
+test:690,biological,"meat, egg and dairy products"
+test:691,allergens,prepared dishes and snacks
+test:692,biological,"meat, egg and dairy products"
+test:693,biological,"meat, egg and dairy products"
+test:694,biological,"meat, egg and dairy products"
+test:695,biological,prepared dishes and snacks
+test:696,foreign bodies,ices and desserts
+test:697,biological,"meat, egg and dairy products"
+test:698,biological,"meat, egg and dairy products"
+test:699,biological,"meat, egg and dairy products"
+test:700,fraud,"meat, egg and dairy products"
+test:701,foreign bodies,"meat, egg and dairy products"
+test:702,biological,"meat, egg and dairy products"
+test:703,allergens,"meat, egg and dairy products"
+test:704,biological,prepared dishes and snacks
+test:705,allergens,"soups, broths, sauces and condiments"
+test:706,biological,"meat, egg and dairy products"
+test:707,foreign bodies,"meat, egg and dairy products"
+test:708,biological,"meat, egg and dairy products"
+test:709,biological,"meat, egg and dairy products"
+test:710,organoleptic aspects,"soups, broths, sauces and condiments"
+test:711,fraud,"meat, egg and dairy products"
+test:712,allergens,prepared dishes and snacks
+test:713,foreign bodies,"meat, egg and dairy products"
+test:714,biological,"meat, egg and dairy products"
+test:715,biological,"meat, egg and dairy products"
+test:716,fraud,seafood
+test:717,allergens,"soups, broths, sauces and condiments"
+test:718,allergens,"meat, egg and dairy products"
+test:719,allergens,cereals and bakery products
+test:720,biological,"meat, egg and dairy products"
+test:721,biological,"meat, egg and dairy products"
+test:722,biological,"meat, egg and dairy products"
+test:723,allergens,cereals and bakery products
+test:724,biological,"meat, egg and dairy products"
+test:725,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:726,biological,"meat, egg and dairy products"
+test:727,biological,"meat, egg and dairy products"
+test:728,biological,"meat, egg and dairy products"
+test:729,allergens,prepared dishes and snacks
+test:730,allergens,cereals and bakery products
+test:731,allergens,fruits and vegetables
+test:732,foreign bodies,sugars and syrups
+test:733,chemical,"meat, egg and dairy products"
+test:734,packaging defect,"soups, broths, sauces and condiments"
+test:735,allergens,cereals and bakery products
+test:736,biological,"meat, egg and dairy products"
+test:737,chemical,"meat, egg and dairy products"
+test:738,allergens,prepared dishes and snacks
+test:739,allergens,"soups, broths, sauces and condiments"
+test:740,allergens,fruits and vegetables
+test:741,allergens,"meat, egg and dairy products"
+test:742,allergens,"soups, broths, sauces and condiments"
+test:743,biological,non-alcoholic beverages
+test:744,biological,fruits and vegetables
+test:745,allergens,seafood
+test:746,biological,seafood
+test:747,allergens,"soups, broths, sauces and condiments"
+test:748,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:749,biological,fruits and vegetables
+test:750,allergens,prepared dishes and snacks
+test:751,chemical,seafood
+test:752,allergens,fruits and vegetables
+test:753,allergens,seafood
+test:754,allergens,confectionery
+test:755,allergens,prepared dishes and snacks
+test:756,allergens,cereals and bakery products
+test:757,allergens,cereals and bakery products
+test:758,allergens,"soups, broths, sauces and condiments"
+test:759,foreign bodies,"meat, egg and dairy products"
+test:760,allergens,"nuts, nut products and seeds"
+test:761,biological,"meat, egg and dairy products"
+test:762,biological,fruits and vegetables
+test:763,biological,prepared dishes and snacks
+test:764,packaging defect,"nuts, nut products and seeds"
+test:765,allergens,cereals and bakery products
+test:766,foreign bodies,confectionery
+test:767,biological,"meat, egg and dairy products"
+test:768,allergens,herbs and spices
+test:769,fraud,"meat, egg and dairy products"
+test:770,allergens,"soups, broths, sauces and condiments"
+test:771,allergens,prepared dishes and snacks
+test:772,allergens,"soups, broths, sauces and condiments"
+test:773,biological,"meat, egg and dairy products"
+test:774,biological,fruits and vegetables
+test:775,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:776,biological,seafood
+test:777,allergens,"soups, broths, sauces and condiments"
+test:778,biological,"meat, egg and dairy products"
+test:779,allergens,"nuts, nut products and seeds"
+test:780,allergens,cereals and bakery products
+test:781,fraud,"meat, egg and dairy products"
+test:782,biological,fruits and vegetables
+test:783,other hazard,fruits and vegetables
+test:784,biological,"meat, egg and dairy products"
+test:785,biological,fruits and vegetables
+test:786,allergens,fruits and vegetables
+test:787,other hazard,confectionery
+test:788,allergens,"soups, broths, sauces and condiments"
+test:789,allergens,"meat, egg and dairy products"
+test:790,allergens,confectionery
+test:791,allergens,"meat, egg and dairy products"
+test:792,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:793,allergens,"dietetic foods, food supplements, fortified foods"
+test:794,allergens,cereals and bakery products
+test:795,biological,"meat, egg and dairy products"
+test:796,allergens,"meat, egg and dairy products"
+test:797,foreign bodies,cereals and bakery products
+test:798,foreign bodies,cereals and bakery products
+test:799,biological,seafood
+test:800,allergens,"meat, egg and dairy products"
+test:801,organoleptic aspects,"soups, broths, sauces and condiments"
+test:802,foreign bodies,"meat, egg and dairy products"
+test:803,allergens,"meat, egg and dairy products"
+test:804,allergens,food additives and flavourings
+test:805,biological,fruits and vegetables
+test:806,allergens,prepared dishes and snacks
+test:807,biological,confectionery
+test:808,foreign bodies,cereals and bakery products
+test:809,biological,seafood
+test:810,biological,fats and oils
+test:811,allergens,"meat, egg and dairy products"
+test:812,biological,"meat, egg and dairy products"
+test:813,allergens,cereals and bakery products
+test:814,fraud,"soups, broths, sauces and condiments"
+test:815,biological,"meat, egg and dairy products"
+test:816,other hazard,alcoholic beverages
+test:817,foreign bodies,cereals and bakery products
+test:818,chemical,"dietetic foods, food supplements, fortified foods"
+test:819,biological,"meat, egg and dairy products"
+test:820,allergens,fruits and vegetables
+test:821,allergens,"nuts, nut products and seeds"
+test:822,chemical,cereals and bakery products
+test:823,chemical,"nuts, nut products and seeds"
+test:824,biological,fruits and vegetables
+test:825,allergens,confectionery
+test:826,fraud,food additives and flavourings
+test:827,chemical,fruits and vegetables
+test:828,fraud,"meat, egg and dairy products"
+test:829,allergens,"nuts, nut products and seeds"
+test:830,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:831,allergens,"soups, broths, sauces and condiments"
+test:832,foreign bodies,"meat, egg and dairy products"
+test:833,chemical,cereals and bakery products
+test:834,biological,seafood
+test:835,allergens,cereals and bakery products
+test:836,allergens,seafood
+test:837,allergens,cereals and bakery products
+test:838,foreign bodies,fruits and vegetables
+test:839,chemical,seafood
+test:840,allergens,fruits and vegetables
+test:841,other hazard,confectionery
+test:842,biological,"meat, egg and dairy products"
+test:843,allergens,"soups, broths, sauces and condiments"
+test:844,packaging defect,fruits and vegetables
+test:845,allergens,"nuts, nut products and seeds"
+test:846,allergens,fruits and vegetables
+test:847,fraud,"dietetic foods, food supplements, fortified foods"
+test:848,allergens,cereals and bakery products
+test:849,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:850,allergens,"meat, egg and dairy products"
+test:851,allergens,cereals and bakery products
+test:852,biological,"meat, egg and dairy products"
+test:853,chemical,seafood
+test:854,allergens,"nuts, nut products and seeds"
+test:855,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:856,allergens,cereals and bakery products
+test:857,chemical,fruits and vegetables
+test:858,fraud,"meat, egg and dairy products"
+test:859,allergens,fruits and vegetables
+test:860,biological,"soups, broths, sauces and condiments"
+test:861,allergens,cereals and bakery products
+test:862,biological,seafood
+test:863,foreign bodies,"meat, egg and dairy products"
+test:864,allergens,"dietetic foods, food supplements, fortified foods"
+test:865,biological,"meat, egg and dairy products"
+test:866,biological,fruits and vegetables
+test:867,allergens,cereals and bakery products
+test:868,allergens,"nuts, nut products and seeds"
+test:869,allergens,"nuts, nut products and seeds"
+test:870,biological,cereals and bakery products
+test:871,biological,"meat, egg and dairy products"
+test:872,fraud,"meat, egg and dairy products"
+test:873,allergens,prepared dishes and snacks
+test:874,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:875,allergens,"nuts, nut products and seeds"
+test:876,allergens,cereals and bakery products
+test:877,allergens,fruits and vegetables
+test:878,allergens,fruits and vegetables
+test:879,foreign bodies,prepared dishes and snacks
+test:880,allergens,cereals and bakery products
+test:881,allergens,prepared dishes and snacks
+test:882,biological,fruits and vegetables
+test:883,biological,herbs and spices
+test:884,allergens,"nuts, nut products and seeds"
+test:885,biological,pet feed
+test:886,allergens,fruits and vegetables
+test:887,biological,seafood
+test:888,allergens,"soups, broths, sauces and condiments"
+test:889,allergens,ices and desserts
+test:890,biological,fruits and vegetables
+test:891,allergens,other food product / mixed
+test:892,chemical,"meat, egg and dairy products"
+test:893,allergens,prepared dishes and snacks
+test:894,other hazard,confectionery
+test:895,biological,"meat, egg and dairy products"
+test:896,biological,fruits and vegetables
+test:897,biological,herbs and spices
+test:898,chemical,pet feed
+test:899,allergens,prepared dishes and snacks
+test:900,allergens,seafood
+test:901,biological,"meat, egg and dairy products"
+test:902,chemical,cereals and bakery products
+test:903,allergens,cereals and bakery products
+test:904,biological,fruits and vegetables
+test:905,biological,cereals and bakery products
+test:906,chemical,"dietetic foods, food supplements, fortified foods"
+test:907,chemical,"dietetic foods, food supplements, fortified foods"
+test:908,allergens,cereals and bakery products
+test:909,fraud,other food product / mixed
+test:910,foreign bodies,"soups, broths, sauces and condiments"
+test:911,biological,fruits and vegetables
+test:912,allergens,prepared dishes and snacks
+test:913,biological,"meat, egg and dairy products"
+test:914,foreign bodies,cereals and bakery products
+test:915,chemical,other food product / mixed
+test:916,fraud,alcoholic beverages
+test:917,fraud,alcoholic beverages
+test:918,foreign bodies,prepared dishes and snacks
+test:919,biological,seafood
+test:920,biological,fruits and vegetables
+test:921,foreign bodies,ices and desserts
+test:922,chemical,seafood
+test:923,biological,fruits and vegetables
+test:924,biological,seafood
+test:925,chemical,cereals and bakery products
+test:926,biological,fruits and vegetables
+test:927,foreign bodies,fruits and vegetables
+test:928,biological,"dietetic foods, food supplements, fortified foods"
+test:929,allergens,cereals and bakery products
+test:930,allergens,fruits and vegetables
+test:931,chemical,prepared dishes and snacks
+test:932,allergens,"meat, egg and dairy products"
+test:933,allergens,"dietetic foods, food supplements, fortified foods"
+test:934,chemical,"dietetic foods, food supplements, fortified foods"
+test:935,fraud,"cocoa and cocoa preparations, coffee and tea"
+test:936,foreign bodies,"meat, egg and dairy products"
+test:937,allergens,"nuts, nut products and seeds"
+test:938,allergens,"meat, egg and dairy products"
+test:939,biological,seafood
+test:940,biological,seafood
+test:941,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:942,allergens,cereals and bakery products
+test:943,foreign bodies,cereals and bakery products
+test:944,organoleptic aspects,"nuts, nut products and seeds"
+test:945,allergens,confectionery
+test:946,fraud,seafood
+test:947,biological,"meat, egg and dairy products"
+test:948,fraud,"meat, egg and dairy products"
+test:949,biological,fruits and vegetables
+test:950,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:951,foreign bodies,"meat, egg and dairy products"
+test:952,other hazard,other food product / mixed
+test:953,allergens,cereals and bakery products
+test:954,allergens,ices and desserts
+test:955,biological,fruits and vegetables
+test:956,biological,fruits and vegetables
+test:957,biological,fruits and vegetables
+test:958,allergens,fruits and vegetables
+test:959,biological,"meat, egg and dairy products"
+test:960,biological,seafood
+test:961,other hazard,confectionery
+test:962,allergens,fruits and vegetables
+test:963,allergens,cereals and bakery products
+test:964,biological,seafood
+test:965,biological,"nuts, nut products and seeds"
+test:966,biological,"cocoa and cocoa preparations, coffee and tea"
+test:967,allergens,"nuts, nut products and seeds"
+test:968,biological,"nuts, nut products and seeds"
+test:969,allergens,prepared dishes and snacks
+test:970,allergens,"soups, broths, sauces and condiments"
+test:971,biological,seafood
+test:972,foreign bodies,"meat, egg and dairy products"
+test:973,organoleptic aspects,"meat, egg and dairy products"
+test:974,allergens,"soups, broths, sauces and condiments"
+test:975,biological,"nuts, nut products and seeds"
+test:976,allergens,feed materials
+test:977,biological,"nuts, nut products and seeds"
+test:978,allergens,ices and desserts
+test:979,allergens,"dietetic foods, food supplements, fortified foods"
+test:980,biological,"nuts, nut products and seeds"
+test:981,allergens,fruits and vegetables
+test:982,biological,seafood
+test:983,biological,"meat, egg and dairy products"
+test:984,biological,ices and desserts
+test:985,allergens,confectionery
+test:986,other hazard,"soups, broths, sauces and condiments"
+test:987,fraud,"meat, egg and dairy products"
+test:988,chemical,honey and royal jelly
+test:989,allergens,herbs and spices
+test:990,allergens,cereals and bakery products
+test:991,allergens,"cocoa and cocoa preparations, coffee and tea"
+test:992,allergens,"meat, egg and dairy products"
+test:993,biological,"nuts, nut products and seeds"
+test:994,biological,seafood
+test:995,chemical,cereals and bakery products
+test:996,allergens,"cocoa and cocoa preparations, coffee and tea"

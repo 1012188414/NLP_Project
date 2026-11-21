@@ -1,0 +1,21 @@
+id,title,true_hazard_cat,pred_hazard_cat,true_product_cat,pred_product_cat
+test:912,SFC Wholesale recalls The Original SFC Bargain Box because of undeclared milk,allergens,allergens,"meat, egg and dairy products",cereals and bakery products
+test:119,Woolworths Ltd—Woolworths Branded Cookies with Mars (Large 4 Pack),allergens,foreign bodies,cereals and bakery products,cereals and bakery products
+test:18,Xiao Trading Pty Ltd—Frozen Salted Seasoned Crab,chemical,biological,seafood,seafood
+test:392,Sabra Dipping Company’s Recall Prompts Secondary Recall of Vegetable Products,biological,biological,prepared dishes and snacks,"soups, broths, sauces and condiments"
+test:351,NoGii Voluntarily Recalls Nuts About Berries Paleo Bars Because of Possible Health Risk Related to Sunflower Seeds,biological,biological,cereals and bakery products,"nuts, nut products and seeds"
+test:320,Yilin brand Sweet Potato Strips recalled due to undeclared sulphites,allergens,allergens,prepared dishes and snacks,fruits and vegetables
+test:155,2009 - Conagra Foods Issues Nationwide Allergy Alert on a Limited Number of 15 oz. Tubs of Blue Bonnet Light Spread,allergens,allergens,fats and oils,"soups, broths, sauces and condiments"
+test:96,2013 - Barrel O’ Fun Snack Foods Co. Issues Allergen Alert on Undeclared Milk Protein in,allergens,allergens,prepared dishes and snacks,cereals and bakery products
+test:949,Further Recall of Some Coleslaws and Other Products Containing Shredded Cabbages or Carrots due to the Possible Presence of Listeria monocytogenes,biological,biological,fruits and vegetables,"meat, egg and dairy products"
+test:775,"Beyond Better Foods, LLC Issues Allergy Alert on Undeclared Milk in Mislabeled Chocolate Peanut Butter Pints",allergens,allergens,ices and desserts,"nuts, nut products and seeds"
+test:80,Regal Cream Products Pty Ltd—Bulla Creamy Classics - Cookies & Cream Ice Cream,foreign bodies,allergens,ices and desserts,ices and desserts
+test:846,Russ Davis Wholesale Issues Allergy Alert on Undeclared Fish (Anchovies) in Kowalski’s Buffalo Cauliflower Bites,allergens,allergens,fruits and vegetables,"soups, broths, sauces and condiments"
+test:614,Rayan Patisserie recalls Assorted Baklawah due to undeclared allergens,allergens,allergens,confectionery,seafood
+test:24,Woolworths Limited—Homebrand—Chicken Noodle Soup Mix,fraud,foreign bodies,"soups, broths, sauces and condiments","soups, broths, sauces and condiments"
+test:23,Campbells—Vegetable Beef Condensed Soup,foreign bodies,allergens,"soups, broths, sauces and condiments","soups, broths, sauces and condiments"
+test:85,Mani Fold Food Trading Pty Ltd—YAFANG Red Bean Jelly Popsicle,allergens,food additives and flavourings,confectionery,fruits and vegetables
+test:305,The Jel Sert Company Issues a Voluntary Recall of Margaritaville Banana Cream Pie Filling due to Possible Salmonella Risk,biological,biological,ices and desserts,cereals and bakery products
+test:337,SweetLife Australia Pty Ltd—Perfect Sweet Chocolate Bake Mix,allergens,allergens,"cocoa and cocoa preparations, coffee and tea",cereals and bakery products
+test:724,Almark Foods Recalls Hard Cooked Egg Products in Pails Due to Possible Listeria Monocytogenes Contamination,biological,biological,"meat, egg and dairy products",prepared dishes and snacks
+test:853,Seafood City Supermarket brand Yellow Walking Fish Clarias recalled due to leucomalachite green,chemical,fraud,seafood,seafood

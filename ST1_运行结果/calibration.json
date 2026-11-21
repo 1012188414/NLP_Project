@@ -1,0 +1,16 @@
+[
+  {
+    "setting": "c1_cicle_lr",
+    "target": "hazard_cat",
+    "clf": "tfidf",
+    "alpha": 0.05,
+    "threshold": 0.9601451907598944
+  },
+  {
+    "setting": "c1_cicle_lr",
+    "target": "product_cat",
+    "clf": "tfidf",
+    "alpha": 0.05,
+    "threshold": 0.983620908604469
+  }
+]

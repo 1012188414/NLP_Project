@@ -1,0 +1,17 @@
+setting,status,candidates_ready,predictions_ready
+f0_lr_top1,completed,False,True
+f0d_deb_top1,pending_classifier,False,False
+ref_lr_orig_top1,completed,False,True
+ref_cicle_orig,pending_llm,True,False
+f1_cicle_lr,pending_llm,True,False
+f3_cicle_deb,pending_classifier,False,False
+f2_hier_lr,pending_llm,True,False
+f4_hier_deb,pending_classifier,False,False
+f2_hard_norecal_lr,pending_llm,True,False
+f2_hard_recal_lr,pending_llm,True,False
+f2_soft_agg_lr,pending_llm,True,False
+f4_hard_norecal_deb,pending_classifier,False,False
+f4_hard_recal_deb,pending_classifier,False,False
+f4_soft_agg_deb,pending_classifier,False,False
+flat_valb_lr,candidate_diagnostic,True,False
+flat_valb_deb,pending_classifier,False,False

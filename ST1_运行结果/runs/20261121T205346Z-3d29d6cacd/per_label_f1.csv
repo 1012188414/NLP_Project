@@ -1,0 +1,92 @@
+setting,target,label,train_count,support,f1
+c0_lr_top1,hazard_cat,allergens,1643,365,0.881
+c0_lr_top1,hazard_cat,biological,1531,343,0.9138
+c0_lr_top1,hazard_cat,chemical,251,52,0.7872
+c0_lr_top1,hazard_cat,food additives and flavourings,23,4,0.5714
+c0_lr_top1,hazard_cat,foreign bodies,511,111,0.7873
+c0_lr_top1,hazard_cat,fraud,330,75,0.7391
+c0_lr_top1,hazard_cat,migration,2,1,0.0
+c0_lr_top1,hazard_cat,organoleptic aspects,47,10,0.5556
+c0_lr_top1,hazard_cat,other hazard,118,26,0.5909
+c0_lr_top1,hazard_cat,packaging defect,44,10,0.4211
+c0_lr_top1,product_cat,alcoholic beverages,46,16,0.8571
+c0_lr_top1,product_cat,cereals and bakery products,584,121,0.7109
+c0_lr_top1,product_cat,"cocoa and cocoa preparations, coffee and tea",180,42,0.7586
+c0_lr_top1,product_cat,confectionery,152,33,0.4
+c0_lr_top1,product_cat,"dietetic foods, food supplements, fortified foods",116,26,0.6383
+c0_lr_top1,product_cat,fats and oils,19,6,0.7273
+c0_lr_top1,product_cat,food additives and flavourings,7,4,0.2857
+c0_lr_top1,product_cat,fruits and vegetables,470,103,0.7059
+c0_lr_top1,product_cat,herbs and spices,106,20,0.6667
+c0_lr_top1,product_cat,honey and royal jelly,8,2,0.6667
+c0_lr_top1,product_cat,ices and desserts,191,49,0.8387
+c0_lr_top1,product_cat,"meat, egg and dairy products",1278,282,0.8474
+c0_lr_top1,product_cat,non-alcoholic beverages,121,19,0.8571
+c0_lr_top1,product_cat,"nuts, nut products and seeds",228,54,0.7679
+c0_lr_top1,product_cat,other food product / mixed,50,13,0.4348
+c0_lr_top1,product_cat,pet feed,15,2,0.5
+c0_lr_top1,product_cat,prepared dishes and snacks,426,92,0.5027
+c0_lr_top1,product_cat,seafood,237,60,0.8293
+c0_lr_top1,product_cat,"soups, broths, sauces and condiments",250,52,0.7455
+c0_lr_top1,product_cat,sugars and syrups,5,1,0.0
+c3_deb_top1,hazard_cat,allergens,1643,365,0.8886
+c3_deb_top1,hazard_cat,biological,1531,343,0.9205
+c3_deb_top1,hazard_cat,chemical,251,52,0.7879
+c3_deb_top1,hazard_cat,food additives and flavourings,23,4,0.4
+c3_deb_top1,hazard_cat,foreign bodies,511,111,0.8208
+c3_deb_top1,hazard_cat,fraud,330,75,0.6759
+c3_deb_top1,hazard_cat,migration,2,1,0.0
+c3_deb_top1,hazard_cat,organoleptic aspects,47,10,0.6667
+c3_deb_top1,hazard_cat,other hazard,118,26,0.6333
+c3_deb_top1,hazard_cat,packaging defect,44,10,0.7
+c3_deb_top1,product_cat,alcoholic beverages,46,16,0.9091
+c3_deb_top1,product_cat,cereals and bakery products,584,121,0.7574
+c3_deb_top1,product_cat,"cocoa and cocoa preparations, coffee and tea",180,42,0.76
+c3_deb_top1,product_cat,confectionery,152,33,0.5161
+c3_deb_top1,product_cat,"dietetic foods, food supplements, fortified foods",116,26,0.7407
+c3_deb_top1,product_cat,fats and oils,19,6,0.7273
+c3_deb_top1,product_cat,feed materials,5,0,0.0
+c3_deb_top1,product_cat,food additives and flavourings,7,4,0.3333
+c3_deb_top1,product_cat,fruits and vegetables,470,103,0.7337
+c3_deb_top1,product_cat,herbs and spices,106,20,0.6122
+c3_deb_top1,product_cat,honey and royal jelly,8,2,0.6667
+c3_deb_top1,product_cat,ices and desserts,191,49,0.8889
+c3_deb_top1,product_cat,"meat, egg and dairy products",1278,282,0.8893
+c3_deb_top1,product_cat,non-alcoholic beverages,121,19,0.6471
+c3_deb_top1,product_cat,"nuts, nut products and seeds",228,54,0.748
+c3_deb_top1,product_cat,other food product / mixed,50,13,0.1538
+c3_deb_top1,product_cat,pet feed,15,2,1.0
+c3_deb_top1,product_cat,prepared dishes and snacks,426,92,0.4861
+c3_deb_top1,product_cat,seafood,237,60,0.9431
+c3_deb_top1,product_cat,"soups, broths, sauces and condiments",250,52,0.8462
+c3_deb_top1,product_cat,sugars and syrups,5,1,0.4
+ref_lr_orig_top1,hazard_cat,allergens,1643,365,0.8456
+ref_lr_orig_top1,hazard_cat,biological,1531,343,0.8641
+ref_lr_orig_top1,hazard_cat,chemical,251,52,0.6234
+ref_lr_orig_top1,hazard_cat,food additives and flavourings,23,4,0.0
+ref_lr_orig_top1,hazard_cat,foreign bodies,511,111,0.8039
+ref_lr_orig_top1,hazard_cat,fraud,330,75,0.6825
+ref_lr_orig_top1,hazard_cat,migration,2,1,0.0
+ref_lr_orig_top1,hazard_cat,organoleptic aspects,47,10,0.3333
+ref_lr_orig_top1,hazard_cat,other hazard,118,26,0.4706
+ref_lr_orig_top1,hazard_cat,packaging defect,44,10,0.0
+ref_lr_orig_top1,product_cat,alcoholic beverages,46,16,0.2222
+ref_lr_orig_top1,product_cat,cereals and bakery products,584,121,0.6596
+ref_lr_orig_top1,product_cat,"cocoa and cocoa preparations, coffee and tea",180,42,0.8052
+ref_lr_orig_top1,product_cat,confectionery,152,33,0.4286
+ref_lr_orig_top1,product_cat,"dietetic foods, food supplements, fortified foods",116,26,0.5263
+ref_lr_orig_top1,product_cat,fats and oils,19,6,0.0
+ref_lr_orig_top1,product_cat,food additives and flavourings,7,4,0.0
+ref_lr_orig_top1,product_cat,fruits and vegetables,470,103,0.6636
+ref_lr_orig_top1,product_cat,herbs and spices,106,20,0.4286
+ref_lr_orig_top1,product_cat,honey and royal jelly,8,2,0.0
+ref_lr_orig_top1,product_cat,ices and desserts,191,49,0.8193
+ref_lr_orig_top1,product_cat,"meat, egg and dairy products",1278,282,0.7706
+ref_lr_orig_top1,product_cat,non-alcoholic beverages,121,19,0.6207
+ref_lr_orig_top1,product_cat,"nuts, nut products and seeds",228,54,0.7115
+ref_lr_orig_top1,product_cat,other food product / mixed,50,13,0.1429
+ref_lr_orig_top1,product_cat,pet feed,15,2,0.0
+ref_lr_orig_top1,product_cat,prepared dishes and snacks,426,92,0.4189
+ref_lr_orig_top1,product_cat,seafood,237,60,0.8174
+ref_lr_orig_top1,product_cat,"soups, broths, sauces and condiments",250,52,0.6122
+ref_lr_orig_top1,product_cat,sugars and syrups,5,1,0.0

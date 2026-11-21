@@ -1,0 +1,4 @@
+task,setting,base_clf,retrieval,cand_set,cat_source,seed,score,f1_hazard,f1_product,f1_product_uncond,n_hazard_correct,cov_hazard,cov_product,cov_seen_hazard,cov_seen_product,cov20_hazard,cov20_product,size_hazard,size_product,prompt_tokens,llm_calls,fallback_rate,rank1_rate,llm_seconds,cov20_all_hazard,cov20_all_product
+coarse,c0_lr_top1,tfidf,none,top1,NA,42,0.6432553940264716,0.6247386127950703,0.6617721752578728,0.6370243653923029,850,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+coarse,c3_deb_top1,deberta,none,top1,NA,42,0.6501185454078473,0.6493533337986999,0.6508837570169946,0.6551893644432777,856,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+coarse,ref_lr_orig_top1,tfidf_orig,none,top1,NA,42,0.4408004928965995,0.4623459498206981,0.41925503597250086,0.43238334424993746,811,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA

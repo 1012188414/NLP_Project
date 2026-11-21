@@ -1,0 +1,14 @@
+{
+  "hazard_cat": {
+    "C": 30,
+    "class_weight": null,
+    "temperature": 1.208417828135235,
+    "dev_macro_f1": 0.680437397939589
+  },
+  "product_cat": {
+    "C": 100,
+    "class_weight": "balanced",
+    "temperature": 1.1478165545173622,
+    "dev_macro_f1": 0.625111899999328
+  }
+}

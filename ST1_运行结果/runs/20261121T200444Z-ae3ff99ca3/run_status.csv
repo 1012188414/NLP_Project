@@ -1,0 +1,9 @@
+setting,status
+c0_lr_top1,completed
+c1_cicle_lr,pending_llm
+c1_lr_dense,pending_llm
+c2_deb_tfidf,pending_classifier
+c2_cicle_deb,pending_classifier
+c3_deb_top1,pending_classifier
+ref_lr_orig_top1,completed
+ref_cicle_orig,pending_llm

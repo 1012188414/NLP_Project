@@ -1,0 +1,998 @@
+id,hazard,product
+test:0,listeria monocytogenes,ground beef
+test:1,listeria monocytogenes,ground beef
+test:2,listeria monocytogenes,ground beef
+test:3,listeria monocytogenes,ready to eat - cook meals
+test:4,salmonella,ice cream
+test:5,milk and products thereof,cakes
+test:6,listeria monocytogenes,cheese
+test:7,listeria monocytogenes,cakes
+test:8,listeria monocytogenes,ready to eat - cook meals
+test:9,listeria monocytogenes,Fishes not identified
+test:10,escherichia coli,ground beef
+test:11,listeria monocytogenes,ground beef
+test:12,milk and products thereof,ice cream
+test:13,listeria monocytogenes,ice cream
+test:14,listeria monocytogenes,cakes
+test:15,listeria monocytogenes,cakes
+test:16,listeria monocytogenes,ground beef
+test:17,salmonella,beer
+test:18,milk and products thereof,ready to eat - cook meals
+test:19,milk and products thereof,bread
+test:20,milk and products thereof,sauces
+test:21,milk and products thereof,soup
+test:22,listeria monocytogenes,cheese
+test:23,milk and products thereof,soup
+test:24,milk and products thereof,soup
+test:25,glass fragment,ready to eat - cook meals
+test:26,milk and products thereof,cakes
+test:27,listeria monocytogenes,cakes
+test:28,milk and products thereof,ice cream
+test:29,listeria monocytogenes,ready to eat - cook meals
+test:30,listeria monocytogenes,ice cream
+test:31,milk and products thereof,ready to eat - cook meals
+test:32,milk and products thereof,cakes
+test:33,listeria monocytogenes,chicken based products
+test:34,plastic fragment,cheese
+test:35,salmonella,baby food
+test:36,milk and products thereof,milk
+test:37,milk and products thereof,cakes
+test:38,peanuts and products thereof,cakes
+test:39,salmonella,cakes
+test:40,milk and products thereof,cakes
+test:41,listeria monocytogenes,cheese
+test:42,milk and products thereof,crackers
+test:43,listeria monocytogenes,ready to eat - cook meals
+test:44,milk and products thereof,ready to eat - cook meals
+test:45,peanuts and products thereof,ready to eat - cook meals
+test:46,milk and products thereof,chicken based products
+test:47,peanuts and products thereof,ice cream
+test:48,salmonella,sprouts
+test:49,listeria monocytogenes,ice cream
+test:50,listeria monocytogenes,ready to eat - cook meals
+test:51,listeria monocytogenes,ready to eat - cook meals
+test:52,salmonella,cakes
+test:53,salmonella,cakes
+test:54,listeria monocytogenes,ready to eat - cook meals
+test:55,milk and products thereof,ready to eat - cook meals
+test:56,escherichia coli,ice cream
+test:57,milk and products thereof,beef
+test:58,milk and products thereof,ready to eat - cook meals
+test:59,metal fragment,yoghurt
+test:60,listeria monocytogenes,ready to eat - cook meals
+test:61,listeria monocytogenes,cakes
+test:62,milk and products thereof,potato chips
+test:63,salmonella,peanuts
+test:64,milk and products thereof,ready to eat - cook meals
+test:65,salmonella,ice cream
+test:66,salmonella,ice cream
+test:67,salmonella,ice cream
+test:68,salmonella,ice cream
+test:69,salmonella,ice cream
+test:70,salmonella,ice cream
+test:71,salmonella,ice cream
+test:72,salmonella,ready to eat - cook meals
+test:73,salmonella,ice cream
+test:74,salmonella,ice cream
+test:75,listeria monocytogenes,cakes
+test:76,salmonella,ice cream
+test:77,milk and products thereof,ready to eat - cook meals
+test:78,listeria monocytogenes,ice cream
+test:79,almond,ice cream
+test:80,salmonella,ice cream
+test:81,salmonella,cheese
+test:82,milk and products thereof,ice cream
+test:83,listeria monocytogenes,cheese
+test:84,labelling/misdescription,ready to eat - cook meals
+test:85,milk and products thereof,jellies
+test:86,salmonella,potato chips
+test:87,salmonella,ice cream
+test:88,listeria monocytogenes,salads
+test:89,salmonella,chicken based products
+test:90,milk and products thereof,chicken based products
+test:91,escherichia coli,spring rolls
+test:92,salmonella,chicken based products
+test:93,milk and products thereof,yoghurt
+test:94,milk and products thereof,cookies
+test:95,peanuts and products thereof,cookies
+test:96,milk and products thereof,cookies
+test:97,listeria monocytogenes,salmon
+test:98,metal fragment,spring rolls
+test:99,peanuts and products thereof,cakes
+test:100,salmonella,chicken based products
+test:101,milk and products thereof,cakes
+test:102,listeria monocytogenes,ice cream
+test:103,salmonella,alfalfa sprouts
+test:104,glass fragment,cheese
+test:105,milk and products thereof,chicken based products
+test:106,salmonella,cookies
+test:107,milk and products thereof,cakes
+test:108,milk and products thereof,ready to eat - cook meals
+test:109,listeria monocytogenes,chicken based products
+test:110,listeria monocytogenes,sandwiches
+test:111,peanuts and products thereof,ice cream
+test:112,milk and products thereof,cakes
+test:113,listeria monocytogenes,cheese
+test:114,soybeans and products thereof,thermal processed pork meat
+test:115,listeria monocytogenes,chicken based products
+test:116,inspection issues,beef products
+test:117,milk and products thereof,chicken based products
+test:118,soybeans and products thereof,thermal processed pork meat
+test:119,plastic fragment,cookies
+test:120,soybeans and products thereof,chicken based products
+test:121,milk and products thereof,chicken based products
+test:122,milk and products thereof,cakes
+test:123,soybeans and products thereof,chicken based products
+test:124,listeria monocytogenes,cheese
+test:125,escherichia coli,salads
+test:126,milk and products thereof,milk
+test:127,listeria monocytogenes,cheese
+test:128,escherichia coli,ice cream
+test:129,milk and products thereof,ready to eat - cook meals
+test:130,salmonella,cakes
+test:131,undeclared additive,other types of meat
+test:132,salmonella,ice cream
+test:133,milk and products thereof,ready to eat - cook meals
+test:134,salmonella,peanuts
+test:135,salmonella,cakes
+test:136,milk and products thereof,chicken based products
+test:137,salmonella,ice cream
+test:138,salmonella,ice cream
+test:139,escherichia coli,ground beef
+test:140,peanuts and products thereof,ice cream
+test:141,salmonella,ice cream
+test:142,undeclared additive,other types of meat
+test:143,listeria monocytogenes,ground beef
+test:144,listeria monocytogenes,ready to eat - cook meals
+test:145,milk and products thereof,thermal processed pork meat
+test:146,plastic fragment,chicken based products
+test:147,inspection issues,sausage
+test:148,peanuts and products thereof,biscuits
+test:149,milk and products thereof,chicken based products
+test:150,listeria monocytogenes,salmon
+test:151,milk and products thereof,cookies
+test:152,milk and products thereof,chocolate bars
+test:153,plastic fragment,chicken based products
+test:154,salmonella,ice cream
+test:155,salmonella,ice cream
+test:156,salmonella,cheese
+test:157,salmonella,ice cream
+test:158,salmonella,ice cream
+test:159,peanuts and products thereof,jellies
+test:160,salmonella,pistachio nuts
+test:161,salmonella,pistachio nuts
+test:162,milk and products thereof,bread
+test:163,salmonella,pistachio nuts
+test:164,salmonella,pistachio nuts
+test:165,salmonella,cookies
+test:166,salmonella,ice cream
+test:167,salmonella,snack mix
+test:168,salmonella,ice cream
+test:169,salmonella,peanuts
+test:170,salmonella,ice cream
+test:171,listeria monocytogenes,cheese
+test:172,cereals containing gluten and products thereof,cakes
+test:173,escherichia coli,ground beef
+test:174,peanuts and products thereof,bread
+test:175,salmonella,coconuts
+test:176,listeria monocytogenes,ground beef
+test:177,milk and products thereof,chicken based products
+test:178,milk and products thereof,ready to eat - cook meals
+test:179,milk and products thereof,soup
+test:180,listeria monocytogenes,ready to eat - cook meals
+test:181,soybeans and products thereof,chicken based products
+test:182,milk and products thereof,ice cream
+test:183,salmonella,chicken based products
+test:184,milk and products thereof,potato chips
+test:185,listeria monocytogenes,milk
+test:186,milk and products thereof,cakes
+test:187,inspection issues,ready to eat - cook meals
+test:188,soybeans and products thereof,thermal processed pork meat
+test:189,listeria monocytogenes,chicken based products
+test:190,salmonella,bread
+test:191,salmonella,cakes
+test:192,incorrect labeling,thermal processed pork meat
+test:193,peanuts and products thereof,chicken based products
+test:194,salmonella,chicken based products
+test:195,salmonella,chicken based products
+test:196,listeria monocytogenes,ice cream
+test:197,plastic fragment,chicken based products
+test:198,soybeans and products thereof,thermal processed pork meat
+test:199,soybeans and products thereof,thermal processed pork meat
+test:200,soybeans and products thereof,chicken based products
+test:201,incorrect labeling,thermal processed pork meat
+test:202,cereals containing gluten and products thereof,thermal processed pork meat
+test:203,milk and products thereof,cakes
+test:204,plastic fragment,ground beef
+test:205,milk and products thereof,cakes
+test:206,peanuts and products thereof,peanuts
+test:207,escherichia coli,ground beef
+test:208,listeria monocytogenes,chicken based products
+test:209,cereals containing gluten and products thereof,ice cream
+test:210,metal fragment,ready to eat - cook meals
+test:211,milk and products thereof,soup
+test:212,listeria monocytogenes,chicken based products
+test:213,milk and products thereof,milk
+test:214,inspection issues,beef products
+test:215,soybeans and products thereof,chicken based products
+test:216,plastic fragment,ready to eat - cook meals
+test:217,soybeans and products thereof,thermal processed pork meat
+test:218,peanuts and products thereof,cakes
+test:219,spoilage,yoghurt
+test:220,milk and products thereof,ready to eat - cook meals
+test:221,cereals containing gluten and products thereof,cakes
+test:222,escherichia coli,ground beef
+test:223,soybeans and products thereof,chicken based products
+test:224,salmonella,cheese
+test:225,metal fragment,sausage
+test:226,listeria monocytogenes,ice cream
+test:227,listeria monocytogenes,ice cream
+test:228,inspection issues,beef products
+test:229,sulphur dioxide and sulphites,ready to eat - cook meals
+test:230,inspection issues,beef products
+test:231,glass fragment,ready to eat - cook meals
+test:232,inspection issues,beef products
+test:233,inspection issues,chicken based products
+test:234,salmonella,ground beef
+test:235,peanuts and products thereof,ready to eat - cook meals
+test:236,sulphur dioxide and sulphites,cakes
+test:237,milk and products thereof,cakes
+test:238,inspection issues,ready to eat - cook meals
+test:239,milk and products thereof,thermal processed pork meat
+test:240,milk and products thereof,ready to eat - cook meals
+test:241,listeria monocytogenes,ready to eat - cook meals
+test:242,milk and products thereof,chicken based products
+test:243,milk and products thereof,chicken based products
+test:244,peanuts and products thereof,biscuits
+test:245,milk and products thereof,salmon
+test:246,plastic fragment,chicken based products
+test:247,salmonella,ready to eat - cook meals
+test:248,milk and products thereof,cakes
+test:249,glass fragment,cakes
+test:250,salmonella,cakes
+test:251,soybeans and products thereof,thermal processed pork meat
+test:252,milk and products thereof,chicken based products
+test:253,soybeans and products thereof,chicken based products
+test:254,salmonella,ready to eat - cook meals
+test:255,listeria monocytogenes,cheese
+test:256,soybeans and products thereof,thermal processed pork meat
+test:257,milk and products thereof,coconuts
+test:258,milk and products thereof,cakes
+test:259,salmonella,chicken based products
+test:260,salmonella,chicken based products
+test:261,milk and products thereof,cheese
+test:262,mustard and products thereof,chicken based products
+test:263,escherichia coli,ground beef
+test:264,inspection issues,other not classified meat products
+test:265,soybeans and products thereof,chicken based products
+test:266,cereals containing gluten and products thereof,cakes
+test:267,milk and products thereof,coconuts
+test:268,listeria monocytogenes,thermal processed pork meat
+test:269,eggs and products thereof,salads
+test:270,sulphur dioxide and sulphites,cakes
+test:271,escherichia coli,ground beef
+test:272,listeria monocytogenes,cakes
+test:273,salmonella,cakes
+test:274,salmonella,cakes
+test:275,inspection issues,Catfishes (freshwater)
+test:276,inspection issues,cakes
+test:277,milk and products thereof,cakes
+test:278,salmonella,cakes
+test:279,milk and products thereof,dark chocolates
+test:280,listeria monocytogenes,ice cream
+test:281,inspection issues,cheese
+test:282,plastic fragment,chicken based products
+test:283,milk and products thereof,coconuts
+test:284,salmonella,salads
+test:285,listeria monocytogenes,salads
+test:286,inspection issues,other not classified meat products
+test:287,listeria monocytogenes,other not classified meat products
+test:288,inspection issues,chicken based products
+test:289,milk and products thereof,chicken based products
+test:290,listeria monocytogenes,cookies
+test:291,milk and products thereof,chicken based products
+test:292,listeria monocytogenes,cheese
+test:293,soybeans and products thereof,other not classified meat products
+test:294,milk and products thereof,ready to eat - cook meals
+test:295,insects,chicken based products
+test:296,milk and products thereof,ice cream
+test:297,mustard and products thereof,chicken based products
+test:298,plastic fragment,chicken based products
+test:299,insects,corn
+test:300,salmonella,ice cream
+test:301,milk and products thereof,cakes
+test:302,milk and products thereof,cookies
+test:303,salmonella,ready to eat - cook meals
+test:304,milk and products thereof,milk
+test:305,salmonella,ice cream
+test:306,listeria monocytogenes,cakes
+test:307,soybeans and products thereof,chicken based products
+test:308,metal fragment,corn
+test:309,salmonella,ready to eat - cook meals
+test:310,listeria monocytogenes,chicken based products
+test:311,plastic fragment,ice cream
+test:312,listeria monocytogenes,cakes
+test:313,salmonella,chicken based products
+test:314,milk and products thereof,dark chocolates
+test:315,salmonella,peanuts
+test:316,cereals containing gluten and products thereof,cakes
+test:317,milk and products thereof,cakes
+test:318,salmonella,pistachio nuts
+test:319,listeria monocytogenes,turkey and turkey preparations
+test:320,milk and products thereof,potato chips
+test:321,milk and products thereof,salads
+test:322,soybeans and products thereof,thermal processed pork meat
+test:323,sulphur dioxide and sulphites,cookies
+test:324,listeria monocytogenes,soup
+test:325,listeria monocytogenes,chicken based products
+test:326,peanuts and products thereof,cookies
+test:327,milk and products thereof,sauce
+test:328,milk and products thereof,cookies
+test:329,listeria monocytogenes,sunflower seed
+test:330,listeria monocytogenes,ice cream
+test:331,listeria monocytogenes,chicken based products
+test:332,listeria monocytogenes,ice cream
+test:333,listeria monocytogenes,chicken based products
+test:334,listeria monocytogenes,ice cream
+test:335,listeria monocytogenes,chicken based products
+test:336,listeria monocytogenes,salads
+test:337,milk and products thereof,cakes
+test:338,listeria monocytogenes,chicken based products
+test:339,salmonella,snack mix
+test:340,salmonella,ice cream
+test:341,plastic fragment,chicken based products
+test:342,listeria monocytogenes,ice cream
+test:343,listeria monocytogenes,ready to eat - cook meals
+test:344,listeria monocytogenes,salads
+test:345,milk and products thereof,cookies
+test:346,milk and products thereof,cookies
+test:347,inspection issues,other not classified meat products
+test:348,listeria monocytogenes,cakes
+test:349,listeria monocytogenes,sunflower seed
+test:350,listeria monocytogenes,sunflower seed
+test:351,listeria monocytogenes,sunflower seed
+test:352,inspection issues,sausage
+test:353,escherichia coli,ground beef
+test:354,listeria monocytogenes,ice cream
+test:355,listeria monocytogenes,ice cream
+test:356,listeria monocytogenes,sunflower seed
+test:357,listeria monocytogenes,sunflower seed
+test:358,milk and products thereof,cakes
+test:359,milk and products thereof,ready to eat - cook meals
+test:360,eggs and products thereof,ready to eat - cook meals
+test:361,listeria monocytogenes,chicken based products
+test:362,escherichia coli,chicken based products
+test:363,salmonella,chicken based products
+test:364,milk and products thereof,cookies
+test:365,listeria monocytogenes,Fishes not identified
+test:366,milk and products thereof,chicken based products
+test:367,salmonella,ice cream
+test:368,listeria monocytogenes,yoghurt
+test:369,plastic fragment,cookies
+test:370,peanuts and products thereof,ice cream
+test:371,milk and products thereof,curry
+test:372,eggs and products thereof,cookies
+test:373,soybeans and products thereof,chicken based products
+test:374,metal fragment,ice cream
+test:375,peanuts and products thereof,cookies
+test:376,plastic fragment,ready to eat - cook meals
+test:377,peanuts and products thereof,biscuits
+test:378,salmonella,peanuts
+test:379,listeria monocytogenes,ice cream
+test:380,plastic fragment,chicken based products
+test:381,milk and products thereof,cakes
+test:382,peanuts and products thereof,salads
+test:383,cereals containing gluten and products thereof,cakes
+test:384,plastic fragment,chicken based products
+test:385,milk and products thereof,dark chocolates
+test:386,escherichia coli,ready to eat - cook meals
+test:387,listeria monocytogenes,salmon
+test:388,inspection issues,dried beef meat
+test:389,eggs and products thereof,chicken based products
+test:390,milk and products thereof,other not classified meat products
+test:391,processing,chicken based products
+test:392,listeria monocytogenes,ice cream
+test:393,milk and products thereof,chicken based products
+test:394,listeria monocytogenes,chicken based products
+test:395,listeria monocytogenes,ice cream
+test:396,listeria monocytogenes,ready to eat - cook meals
+test:397,listeria monocytogenes,cheese
+test:398,processing,chicken based products
+test:399,salmonella,ice cream
+test:400,listeria monocytogenes,cheese
+test:401,salmonella,ice cream
+test:402,milk and products thereof,cookies
+test:403,salmonella,pistachio nuts
+test:404,listeria monocytogenes,Fishes not identified
+test:405,plastic fragment,potato chips
+test:406,salmonella,ice cream
+test:407,plastic fragment,ground beef
+test:408,salmonella,potato chips
+test:409,listeria monocytogenes,thermal processed pork meat
+test:410,salmonella,ice cream
+test:411,eggs and products thereof,sandwiches
+test:412,cereals containing gluten and products thereof,cakes
+test:413,plastic fragment,ready to eat - cook meals
+test:414,listeria monocytogenes,ice cream
+test:415,salmonella,cakes
+test:416,listeria monocytogenes,turkey and turkey preparations
+test:417,milk and products thereof,bread
+test:418,peanuts and products thereof,peanuts
+test:419,milk and products thereof,cookies
+test:420,milk and products thereof,jellies
+test:421,milk and products thereof,soup
+test:422,milk and products thereof,cookies
+test:423,listeria monocytogenes,cheese
+test:424,milk and products thereof,cookies
+test:425,milk and products thereof,ready to eat - cook meals
+test:426,eggs and products thereof,chocolate bars
+test:427,listeria monocytogenes,salads
+test:428,escherichia coli,ground beef
+test:429,milk and products thereof,chicken based products
+test:430,salmonella,ice cream
+test:431,milk and products thereof,soup
+test:432,plastic fragment,chicken based products
+test:433,milk and products thereof,ready to eat - cook meals
+test:434,milk and products thereof,cookies
+test:435,metal fragment,chocolate bars
+test:436,milk and products thereof,dark chocolates
+test:437,listeria monocytogenes,ice cream
+test:438,moulds,cakes
+test:439,salmonella,ready to eat - cook meals
+test:440,plastic fragment,chicken based products
+test:441,milk and products thereof,ice cream
+test:442,milk and products thereof,ice cream
+test:443,plastic fragment,ground beef
+test:444,escherichia coli,flour
+test:445,milk and products thereof,ready to eat - cook meals
+test:446,escherichia coli,flour
+test:447,listeria monocytogenes,cakes
+test:448,listeria monocytogenes,ready to eat - cook meals
+test:449,escherichia coli,ground beef
+test:450,milk and products thereof,pork sausage
+test:451,milk and products thereof,chicken based products
+test:452,milk and products thereof,Fishes not identified
+test:453,milk and products thereof,Fishes not identified
+test:454,peanuts and products thereof,cookies
+test:455,listeria monocytogenes,ham
+test:456,milk and products thereof,chocolate bars
+test:457,milk and products thereof,ready to eat - cook meals
+test:458,milk and products thereof,chicken based products
+test:459,salmonella,chicken based products
+test:460,listeria monocytogenes,ready to eat - cook meals
+test:461,soybeans and products thereof,chicken based products
+test:462,escherichia coli,cakes
+test:463,glass fragment,cakes
+test:464,listeria monocytogenes,chicken based products
+test:465,listeria monocytogenes,chicken based products
+test:466,salmonella,cakes
+test:467,milk and products thereof,cakes
+test:468,milk and products thereof,salads
+test:469,cereals containing gluten and products thereof,baby food
+test:470,listeria monocytogenes,cakes
+test:471,soybeans and products thereof,chicken based products
+test:472,milk and products thereof,cookies
+test:473,peanuts and products thereof,cookies
+test:474,cereals containing gluten and products thereof,cakes
+test:475,plastic fragment,chicken based products
+test:476,milk and products thereof,cookies
+test:477,milk and products thereof,chicken based products
+test:478,milk and products thereof,cookies
+test:479,escherichia coli,ground beef
+test:480,eggs and products thereof,sandwiches
+test:481,clostridium botulinum,Fishes not identified
+test:482,salmonella,ice cream
+test:483,milk and products thereof,ready to eat - cook meals
+test:484,listeria monocytogenes,ready to eat - cook meals
+test:485,listeria monocytogenes,chicken based products
+test:486,milk and products thereof,dark chocolates
+test:487,milk and products thereof,ready to eat - cook meals
+test:488,listeria monocytogenes,beef
+test:489,cereals containing gluten and products thereof,cakes
+test:490,plastic fragment,ice cream
+test:491,milk and products thereof,chicken based products
+test:492,milk and products thereof,cakes
+test:493,salmonella,ready to eat - cook meals
+test:494,eggs and products thereof,chicken based products
+test:495,listeria monocytogenes,cheese
+test:496,listeria monocytogenes,salads
+test:497,listeria monocytogenes,sandwiches
+test:498,listeria monocytogenes,cakes
+test:499,listeria monocytogenes,ready to eat - cook meals
+test:500,milk and products thereof,cookies
+test:501,salmonella,sesame seeds
+test:502,listeria monocytogenes,ice cream
+test:503,milk and products thereof,ice cream
+test:504,milk and products thereof,ice cream
+test:505,metal fragment,bread
+test:506,eggs and products thereof,ready to eat - cook meals
+test:507,milk and products thereof,chicken based products
+test:508,soybeans and products thereof,thermal processed pork meat
+test:509,salmonella,chicken based products
+test:510,eggs and products thereof,salads
+test:511,milk and products thereof,cookies
+test:512,incorrect labeling,eggs
+test:513,milk and products thereof,ready to eat - cook meals
+test:514,inspection issues,chicken based products
+test:515,sulphur dioxide and sulphites,sausage
+test:516,salmonella,ice cream
+test:517,listeria monocytogenes,thermal processed beef meat
+test:518,peanuts and products thereof,cookies
+test:519,cereals containing gluten and products thereof,salmon
+test:520,listeria monocytogenes,chicken based products
+test:521,salmonella,dietary supplement
+test:522,milk and products thereof,candies
+test:523,listeria monocytogenes,ham
+test:524,salmonella,Fishes not identified
+test:525,milk and products thereof,cookies
+test:526,salmonella,ice cream
+test:527,plastic fragment,ground beef
+test:528,salmonella,eggs
+test:529,listeria monocytogenes,cheese
+test:530,listeria monocytogenes,thermal processed beef meat
+test:531,salmonella,ice cream
+test:532,listeria monocytogenes,sandwiches
+test:533,escherichia coli,ground beef
+test:534,salmonella,ice cream
+test:535,listeria monocytogenes,cakes
+test:536,eggs and products thereof,salads
+test:537,listeria monocytogenes,ice cream
+test:538,milk and products thereof,soup
+test:539,listeria monocytogenes,cakes
+test:540,milk and products thereof,ready to eat - cook meals
+test:541,escherichia coli,cheese
+test:542,milk and products thereof,cookies
+test:543,peanuts and products thereof,cookies
+test:544,listeria monocytogenes,cakes
+test:545,listeria monocytogenes,ice cream
+test:546,metal fragment,protein bar
+test:547,listeria monocytogenes,ice cream
+test:548,milk and products thereof,chicken based products
+test:549,salmonella,ice cream
+test:550,glass fragment,ready to eat - cook meals
+test:551,cereals containing gluten and products thereof,cakes
+test:552,milk and products thereof,crackers
+test:553,listeria monocytogenes,cakes
+test:554,mustard and products thereof,chicken based products
+test:555,inspection issues,other not classified meat products
+test:556,listeria monocytogenes,salads
+test:557,listeria monocytogenes,salads
+test:558,salmonella,cheese
+test:559,salmonella,chicken based products
+test:560,listeria monocytogenes,ready to eat - cook meals
+test:561,salmonella,ice cream
+test:562,metal fragment,cakes
+test:563,listeria monocytogenes,ready to eat - cook meals
+test:564,listeria monocytogenes,cakes
+test:565,peanuts and products thereof,ice cream
+test:566,salmonella,ice cream
+test:567,milk and products thereof,chicken based products
+test:568,plastic fragment,fresh mushrooms
+test:569,escherichia coli,cheese
+test:570,milk and products thereof,cookies
+test:571,salmonella,eggs
+test:572,milk and products thereof,cakes
+test:573,inspection issues,beef products
+test:574,listeria monocytogenes,chicken based products
+test:575,salmonella,oysters
+test:576,plastic fragment,dried beef meat
+test:577,listeria monocytogenes,basil pesto sauce
+test:578,milk and products thereof,desserts
+test:579,milk and products thereof,corn
+test:580,salmonella,ice cream
+test:581,peanuts and products thereof,ready to eat - cook meals
+test:582,listeria monocytogenes,chicken based products
+test:583,plastic fragment,cakes
+test:584,mustard and products thereof,ham
+test:585,milk and products thereof,coconuts
+test:586,salmonella,other not classified meat products
+test:587,listeria monocytogenes,ice cream
+test:588,salmonella,pistachio nuts
+test:589,plastic fragment,pork sausage
+test:590,milk and products thereof,ready to eat - cook meals
+test:591,soybeans and products thereof,chicken based products
+test:592,listeria monocytogenes,cheese
+test:593,listeria monocytogenes,chicken based products
+test:594,listeria monocytogenes,chicken based products
+test:595,salmonella,chocolate products
+test:596,milk and products thereof,dark chocolates
+test:597,milk and products thereof,cookies
+test:598,plastic fragment,other not classified meat products
+test:599,salmonella,ice cream
+test:600,salmonella,peanuts
+test:601,milk and products thereof,jellies
+test:602,salmonella,turkey and turkey preparations
+test:603,salmonella,chicken based products
+test:604,listeria monocytogenes,peanuts
+test:605,glass fragment,bread
+test:606,milk and products thereof,ready to eat - cook meals
+test:607,milk and products thereof,cakes
+test:608,inspection issues,Catfishes (freshwater)
+test:609,salmonella,chicken based products
+test:610,salmonella,pizza
+test:611,milk and products thereof,cookies
+test:612,inspection issues,Catfishes (freshwater)
+test:613,escherichia coli,ready to eat - cook meals
+test:614,milk and products thereof,chicken based products
+test:615,peanuts and products thereof,protein bar
+test:616,processing,chicken based products
+test:617,peanuts and products thereof,peanuts
+test:618,milk and products thereof,dark chocolates
+test:619,glass fragment,ready to eat - cook meals
+test:620,milk and products thereof,cakes
+test:621,milk and products thereof,ice cream
+test:622,listeria monocytogenes,cakes
+test:623,other,ice cream
+test:624,metal fragment,ready to eat - cook meals
+test:625,plastic fragment,chicken based products
+test:626,milk and products thereof,cakes
+test:627,inspection issues,Catfishes (freshwater)
+test:628,milk and products thereof,milk
+test:629,peanuts and products thereof,peanuts
+test:630,milk and products thereof,ready to eat - cook meals
+test:631,plastic fragment,chicken based products
+test:632,salmonella,chicken based products
+test:633,salmonella,eggs
+test:634,milk and products thereof,cakes
+test:635,milk and products thereof,potato chips
+test:636,salmonella,thermal processed pork meat
+test:637,salmonella,chicken based products
+test:638,escherichia coli,ground beef
+test:639,eggs and products thereof,eggs
+test:640,milk and products thereof,dark chocolates
+test:641,plastic fragment,ice cream
+test:642,listeria monocytogenes,chocolate bars
+test:643,salmonella,cakes
+test:644,cereals containing gluten and products thereof,cakes
+test:645,listeria monocytogenes,chicken based products
+test:646,salmonella,chicken based products
+test:647,metal fragment,chicken based products
+test:648,listeria monocytogenes,chicken based products
+test:649,metal fragment,ice cream
+test:650,listeria monocytogenes,turkey and turkey preparations
+test:651,salmonella,eggs
+test:652,salmonella,coconuts
+test:653,plastic fragment,ice cream
+test:654,listeria monocytogenes,cheese
+test:655,plastic fragment,bread
+test:656,cereals containing gluten and products thereof,biscuits
+test:657,milk and products thereof,ice cream
+test:658,salmonella,potato chips
+test:659,peanuts and products thereof,ice cream
+test:660,peanuts and products thereof,ice cream
+test:661,milk and products thereof,cakes
+test:662,milk and products thereof,cakes
+test:663,milk and products thereof,ready to eat - cook meals
+test:664,soybeans and products thereof,thermal processed pork meat
+test:665,milk and products thereof,ready to eat - cook meals
+test:666,milk and products thereof,Fishes not identified
+test:667,eggs and products thereof,eggs
+test:668,listeria monocytogenes,cakes
+test:669,salmonella,ice cream
+test:670,sesame seeds and products thereof,cakes
+test:671,listeria monocytogenes,salads
+test:672,listeria monocytogenes,oysters
+test:673,sulphur dioxide and sulphites,ready to eat - cook meals
+test:674,salmonella,oysters
+test:675,listeria monocytogenes,cheese
+test:676,plastic fragment,cookies
+test:677,milk and products thereof,Fishes not identified
+test:678,listeria monocytogenes,ice cream
+test:679,milk and products thereof,beef products
+test:680,eggs and products thereof,Fishes not identified
+test:681,milk and products thereof,thermal processed pork meat
+test:682,milk and products thereof,dark chocolates
+test:683,listeria monocytogenes,Fishes not identified
+test:684,other,ice cream
+test:685,listeria monocytogenes,chicken based products
+test:686,plastic fragment,chicken based products
+test:687,milk and products thereof,chicken based products
+test:688,salmonella,ice cream
+test:689,salmonella,cakes
+test:690,listeria monocytogenes,chicken based products
+test:691,listeria monocytogenes,ready to eat - cook meals
+test:692,escherichia coli,raw beef meat
+test:693,listeria monocytogenes,chicken based products
+test:694,escherichia coli,raw beef meat
+test:695,listeria monocytogenes,sandwiches
+test:696,salmonella,ice cream
+test:697,listeria monocytogenes,ice cream
+test:698,escherichia coli,raw beef meat
+test:699,escherichia coli,raw beef meat
+test:700,cereals containing gluten and products thereof,pork sausage
+test:701,plastic fragment,chicken based products
+test:702,escherichia coli,raw beef meat
+test:703,milk and products thereof,chicken based products
+test:704,salmonella,ready to eat - cook meals
+test:705,peanuts and products thereof,peanuts
+test:706,milk and products thereof,infant formula
+test:707,plastic fragment,chicken based products
+test:708,escherichia coli,raw beef meat
+test:709,salmonella,chicken based products
+test:710,peanuts and products thereof,cakes
+test:711,listeria monocytogenes,chicken based products
+test:712,salmonella,ready to eat - cook meals
+test:713,plastic fragment,chicken based products
+test:714,escherichia coli,raw beef meat
+test:715,listeria monocytogenes,thermal processed pork meat
+test:716,inspection issues,Catfishes (freshwater)
+test:717,cereals containing gluten and products thereof,soup
+test:718,milk and products thereof,chicken based products
+test:719,cereals containing gluten and products thereof,cakes
+test:720,salmonella,ground beef
+test:721,listeria monocytogenes,cakes
+test:722,escherichia coli,cakes
+test:723,milk and products thereof,ice cream
+test:724,listeria monocytogenes,chicken based products
+test:725,salmonella,cakes
+test:726,listeria monocytogenes,sandwiches
+test:727,salmonella,ice cream
+test:728,salmonella,ready to eat - cook meals
+test:729,milk and products thereof,potato chips
+test:730,milk and products thereof,cakes
+test:731,milk and products thereof,ice cream
+test:732,plastic fragment,Fishes not identified
+test:733,listeria monocytogenes,other not classified meat products
+test:734,salmonella,cakes
+test:735,peanuts and products thereof,peanuts
+test:736,milk and products thereof,cakes
+test:737,milk and products thereof,milk
+test:738,soybeans and products thereof,chicken based products
+test:739,milk and products thereof,soup
+test:740,salmonella,chicken based products
+test:741,milk and products thereof,chicken based products
+test:742,peanuts and products thereof,ready to eat - cook meals
+test:743,listeria monocytogenes,chicken based products
+test:744,milk and products thereof,ready to eat - cook meals
+test:745,eggs and products thereof,Fishes not identified
+test:746,salmonella,ready to eat - cook meals
+test:747,peanuts and products thereof,basil pesto sauce
+test:748,milk and products thereof,dark chocolates
+test:749,salmonella,alfalfa sprouts
+test:750,milk and products thereof,noodles
+test:751,salmonella,tuna
+test:752,salmonella,salads
+test:753,cereals containing gluten and products thereof,salmon
+test:754,milk and products thereof,ice cream
+test:755,milk and products thereof,spring rolls
+test:756,milk and products thereof,cakes
+test:757,milk and products thereof,bread
+test:758,milk and products thereof,ready to eat - cook meals
+test:759,metal fragment,chicken based products
+test:760,peanuts and products thereof,cookies
+test:761,escherichia coli,ready to eat - cook meals
+test:762,listeria monocytogenes,fresh mushrooms
+test:763,salmonella,chicken based products
+test:764,salmonella,ready to eat - cook meals
+test:765,milk and products thereof,cookies
+test:766,metal fragment,ice cream
+test:767,escherichia coli,ground beef
+test:768,salmonella,ready to eat - cook meals
+test:769,listeria monocytogenes,other not classified meat products
+test:770,milk and products thereof,ready to eat - cook meals
+test:771,milk and products thereof,ready to eat - cook meals
+test:772,milk and products thereof,cookies
+test:773,escherichia coli,ground beef
+test:774,escherichia coli,ground beef
+test:775,milk and products thereof,cookies
+test:776,listeria monocytogenes,salmon
+test:777,milk and products thereof,cakes
+test:778,listeria monocytogenes,cheese
+test:779,almond,cakes
+test:780,eggs and products thereof,cookies
+test:781,inspection issues,other not classified meat products
+test:782,salmonella,onions
+test:783,plastic fragment,ready to eat - cook meals
+test:784,listeria monocytogenes,chicken based products
+test:785,listeria monocytogenes,ice cream
+test:786,sulphur dioxide and sulphites,cakes
+test:787,listeria monocytogenes,jellies
+test:788,milk and products thereof,soup
+test:789,milk and products thereof,milk
+test:790,milk and products thereof,cakes
+test:791,milk and products thereof,thermal processed pork meat
+test:792,milk and products thereof,cakes
+test:793,milk and products thereof,cakes
+test:794,milk and products thereof,ready to eat - cook meals
+test:795,listeria monocytogenes,chicken based products
+test:796,cereals containing gluten and products thereof,ham
+test:797,glass fragment,corn
+test:798,glass fragment,corn
+test:799,listeria monocytogenes,salmon
+test:800,cereals containing gluten and products thereof,chicken based products
+test:801,milk and products thereof,soup
+test:802,plastic fragment,ground beef
+test:803,mustard and products thereof,thermal processed pork meat
+test:804,milk and products thereof,cakes
+test:805,listeria monocytogenes,ice cream
+test:806,eggs and products thereof,cakes
+test:807,listeria monocytogenes,jellies
+test:808,metal fragment,cakes
+test:809,salmonella,ready to eat - cook meals
+test:810,salmonella,ice cream
+test:811,cereals containing gluten and products thereof,chicken based products
+test:812,listeria monocytogenes,cheese
+test:813,cereals containing gluten and products thereof,cakes
+test:814,sulphur dioxide,ready to eat - cook meals
+test:815,escherichia coli,cheese
+test:816,milk and products thereof,cakes
+test:817,plastic fragment,ice cream
+test:818,milk and products thereof,bread
+test:819,salmonella,other not classified meat products
+test:820,listeria monocytogenes,cakes
+test:821,almond,cookies
+test:822,unauthorised substance ethylene oxide,cakes
+test:823,unauthorised substance ethylene oxide,tahini
+test:824,listeria monocytogenes,ice cream
+test:825,milk and products thereof,cookies
+test:826,sulphur dioxide,biscuits
+test:827,listeria monocytogenes,ready to eat - cook meals
+test:828,inspection issues,other not classified meat products
+test:829,peanuts and products thereof,peanuts
+test:830,milk and products thereof,ice cream
+test:831,eggs and products thereof,soup
+test:832,plastic fragment,pork sausage
+test:833,unauthorised substance ethylene oxide,ice cream
+test:834,salmonella,ready to eat - cook meals
+test:835,milk and products thereof,cakes
+test:836,eggs and products thereof,Fishes not identified
+test:837,milk and products thereof,ready to eat - cook meals
+test:838,glass fragment,chicken based products
+test:839,unauthorised substance ethylene oxide,salmon
+test:840,salmonella,salads
+test:841,listeria monocytogenes,ice cream
+test:842,escherichia coli,ground beef
+test:843,salmonella,basil pesto sauce
+test:844,listeria monocytogenes,cakes
+test:845,milk and products thereof,cookies
+test:846,milk and products thereof,cookies
+test:847,listeria monocytogenes,cakes
+test:848,almond,cakes
+test:849,salmonella,cakes
+test:850,soybeans and products thereof,ground beef
+test:851,milk and products thereof,biscuits
+test:852,salmonella,chicken
+test:853,listeria monocytogenes,Fishes not identified
+test:854,salmonella,ice cream
+test:855,milk and products thereof,cookies
+test:856,milk and products thereof,cookies
+test:857,high content of cyanide,cakes
+test:858,other,ground beef
+test:859,sulphur dioxide and sulphites,cakes
+test:860,listeria monocytogenes,ice cream
+test:861,listeria monocytogenes,cookies
+test:862,clostridium botulinum,salmon
+test:863,plastic fragment,ground beef
+test:864,milk and products thereof,cookies
+test:865,salmonella,ground beef
+test:866,salmonella,ready to eat - cook meals
+test:867,listeria monocytogenes,pizza
+test:868,peanuts and products thereof,peanuts
+test:869,peanuts and products thereof,peanuts
+test:870,milk and products thereof,bread
+test:871,salmonella,chicken based products
+test:872,listeria monocytogenes,cakes
+test:873,milk and products thereof,potato chips
+test:874,milk and products thereof,chocolate bars
+test:875,peanuts and products thereof,peanuts
+test:876,milk and products thereof,cakes
+test:877,milk and products thereof,ready to eat - cook meals
+test:878,milk and products thereof,ready to eat - cook meals
+test:879,listeria monocytogenes,ready to eat - cook meals
+test:880,milk and products thereof,milk
+test:881,milk and products thereof,ready to eat - cook meals
+test:882,listeria monocytogenes,fresh mushrooms
+test:883,salmonella,ice cream
+test:884,salmonella,cakes
+test:885,salmonella,pet feed
+test:886,sulphur dioxide and sulphites,cakes
+test:887,salmonella,shrimps
+test:888,cereals containing gluten and products thereof,ready to eat - cook meals
+test:889,eggs and products thereof,ice cream
+test:890,eggs and products thereof,salads
+test:891,sesame seeds and products thereof,cakes
+test:892,other,ice cream
+test:893,cereals containing gluten and products thereof,cakes
+test:894,other not classified,jellies
+test:895,listeria monocytogenes,cheese
+test:896,listeria monocytogenes,salads
+test:897,salmonella,ice cream
+test:898,salmonella,ice cream
+test:899,milk and products thereof,cakes
+test:900,milk and products thereof,ready to eat - cook meals
+test:901,listeria monocytogenes,cheese
+test:902,salmonella,ready to eat - cook meals
+test:903,peanuts and products thereof,cookies
+test:904,listeria monocytogenes,salads
+test:905,salmonella,ice cream
+test:906,unauthorised substance ethylene oxide,ice cream
+test:907,unauthorised substance ethylene oxide,ice cream
+test:908,milk and products thereof,cakes
+test:909,sulphur dioxide,ready to eat - cook meals
+test:910,plastic fragment,ready to eat - cook meals
+test:911,listeria monocytogenes,salads
+test:912,milk and products thereof,chicken
+test:913,listeria monocytogenes,chicken based products
+test:914,plastic fragment,chicken based products
+test:915,other,cbd products
+test:916,listeria monocytogenes,cakes
+test:917,listeria monocytogenes,cakes
+test:918,plastic fragment,chicken based products
+test:919,listeria monocytogenes,salmon
+test:920,clostridium botulinum,salmon
+test:921,plastic fragment,ice cream
+test:922,unauthorised substance ethylene oxide,ice cream
+test:923,soybeans and products thereof,ice cream
+test:924,listeria monocytogenes,ready to eat - cook meals
+test:925,unauthorised substance ethylene oxide,chicken based products
+test:926,salmonella,onions
+test:927,metal fragment,cheese
+test:928,salmonella,ice cream
+test:929,milk and products thereof,bread
+test:930,sulphur dioxide and sulphites,dried apricots
+test:931,unauthorised substance ethylene oxide,chicken based products
+test:932,escherichia coli,cheese
+test:933,listeria monocytogenes,ice cream
+test:934,milk and products thereof,coconuts
+test:935,sulphur dioxide,cakes
+test:936,metal fragment,ice cream
+test:937,mustard and products thereof,cakes
+test:938,milk and products thereof,ready to eat - cook meals
+test:939,listeria monocytogenes,salmon
+test:940,listeria monocytogenes,ready to eat - cook meals
+test:941,milk and products thereof,dark chocolates
+test:942,peanuts and products thereof,corn
+test:943,salmonella,ready to eat - cook meals
+test:944,salmonella,cakes
+test:945,milk and products thereof,cakes
+test:946,inspection issues,Catfishes (freshwater)
+test:947,salmonella,ready to eat - cook meals
+test:948,milk and products thereof,chicken based products
+test:949,listeria monocytogenes,chicken based products
+test:950,milk and products thereof,dark chocolates
+test:951,plastic fragment,chicken based products
+test:952,listeria monocytogenes,ice cream
+test:953,cereals containing gluten and products thereof,cakes
+test:954,eggs and products thereof,ice cream
+test:955,listeria monocytogenes,ready to eat - cook meals
+test:956,listeria monocytogenes,fresh mushrooms
+test:957,listeria monocytogenes,fresh mushrooms
+test:958,sulphur dioxide and sulphites,cakes
+test:959,listeria monocytogenes,cheese
+test:960,norovirus,oysters
+test:961,milk and products thereof,jellies
+test:962,milk and products thereof,coconuts
+test:963,milk and products thereof,cookies
+test:964,norovirus,oysters
+test:965,salmonella,chicken based products
+test:966,salmonella,ice cream
+test:967,milk and products thereof,ice cream
+test:968,salmonella,oysters
+test:969,milk and products thereof,cookies
+test:970,cereals containing gluten and products thereof,cakes
+test:971,salmonella,ready to eat - cook meals
+test:972,listeria monocytogenes,chicken based products
+test:973,milk and products thereof,Fishes not identified
+test:974,soybeans and products thereof,cookies
+test:975,salmonella,peanuts
+test:976,listeria monocytogenes,ready to eat - cook meals
+test:977,salmonella,peanuts
+test:978,peanuts and products thereof,ice cream
+test:979,peanuts and products thereof,cookies
+test:980,salmonella,peanuts
+test:981,eggs and products thereof,salads
+test:982,norovirus,oysters
+test:983,salmonella,infant formula
+test:984,salmonella,ice cream
+test:985,listeria monocytogenes,cakes
+test:986,peanuts and products thereof,ready to eat - cook meals
+test:987,inspection issues,ready to eat - cook meals
+test:988,milk and products thereof,ice cream
+test:989,listeria monocytogenes,cakes
+test:990,cereals containing gluten and products thereof,cakes
+test:991,milk and products thereof,chocolate products
+test:992,milk and products thereof,chicken based products
+test:993,salmonella,cakes
+test:994,listeria monocytogenes,salmon
+test:995,salmonella,ice cream
+test:996,milk and products thereof,dark chocolates
