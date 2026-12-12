@@ -1,0 +1,5 @@
+label,base,|set| a=0.05,cov a=0.05,single a=0.05,|set| a=0.1,cov a=0.1,single a=0.1,|set| a=0.2,cov a=0.2,single a=0.2
+hazard-category,lr,2.325,0.96,0.426,1.598,0.917,0.606,1.023,0.823,0.977
+product-category,lr,5.487,0.953,0.08,3.738,0.911,0.138,1.92,0.819,0.383
+hazard-category,deberta,2.297,0.967,0.546,1.503,0.932,0.745,1.0,0.855,1.0
+product-category,deberta,4.738,0.952,0.2,2.517,0.892,0.42,1.298,0.799,0.745

@@ -1,0 +1,5 @@
+comparison,delta,CI low,CI high,P(delta<=0)
+"E1_cicle - Official BERT (reproduced, s42)",-0.0739,-0.1188,-0.0104,0.99
+"E3_deberta - Official BERT (reproduced, s42)",-0.0175,-0.0652,0.0304,0.73
+"E4_deb_dense - Official BERT (reproduced, s42)",-0.0166,-0.0639,0.0327,0.723
+"DeBERTa top-1 - Official BERT (reproduced, s42)",-0.087,-0.1334,-0.0281,1.0

@@ -1,0 +1,4 @@
+comparison,delta,CI low,CI high,P(delta<=0)
+E1_cicle - LR top-1,0.1104,0.0662,0.1483,0.0
+DeBERTa top-1 - LR top-1,0.0973,0.0502,0.1356,0.0
+E1_cicle - DeBERTa top-1,0.0132,-0.0229,0.0577,0.231

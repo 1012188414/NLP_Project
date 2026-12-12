@@ -1,0 +1,798 @@
+{"i": 176, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 156}
+{"i": 16, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 157}
+{"i": 11, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 158}
+{"i": 337, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 158}
+{"i": 193, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 160}
+{"i": 994, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 163}
+{"i": 417, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 168}
+{"i": 316, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 170}
+{"i": 749, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 172}
+{"i": 210, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 173}
+{"i": 448, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 173}
+{"i": 469, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 173}
+{"i": 43, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 174}
+{"i": 174, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 174}
+{"i": 119, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 178}
+{"i": 648, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 179}
+{"i": 19, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 180}
+{"i": 48, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 180}
+{"i": 187, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 180}
+{"i": 887, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 180}
+{"i": 737, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 181}
+{"i": 64, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 182}
+{"i": 126, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 182}
+{"i": 808, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 182}
+{"i": 108, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 184}
+{"i": 388, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 185}
+{"i": 667, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 185}
+{"i": 131, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 186}
+{"i": 142, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 186}
+{"i": 214, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 186}
+{"i": 481, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 186}
+{"i": 929, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 187}
+{"i": 282, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 188}
+{"i": 419, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 188}
+{"i": 81, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 189}
+{"i": 598, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 189}
+{"i": 783, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 189}
+{"i": 882, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 189}
+{"i": 147, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 190}
+{"i": 404, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 190}
+{"i": 800, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 190}
+{"i": 403, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 191}
+{"i": 38, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 192}
+{"i": 900, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 192}
+{"i": 940, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 192}
+{"i": 281, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 194}
+{"i": 334, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 195}
+{"i": 862, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 195}
+{"i": 208, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 196}
+{"i": 383, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 196}
+{"i": 544, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 196}
+{"i": 727, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 196}
+{"i": 733, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 196}
+{"i": 987, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 196}
+{"i": 33, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 197}
+{"i": 177, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 197}
+{"i": 355, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 197}
+{"i": 867, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 197}
+{"i": 713, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 198}
+{"i": 817, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 198}
+{"i": 693, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 199}
+{"i": 803, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 199}
+{"i": 851, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 199}
+{"i": 189, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 200}
+{"i": 723, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 200}
+{"i": 792, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 200}
+{"i": 310, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 201}
+{"i": 457, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 201}
+{"i": 153, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 202}
+{"i": 303, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 202}
+{"i": 317, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 202}
+{"i": 942, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 202}
+{"i": 66, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 203}
+{"i": 637, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 204}
+{"i": 690, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 204}
+{"i": 876, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 204}
+{"i": 217, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 205}
+{"i": 478, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 205}
+{"i": 747, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 205}
+{"i": 826, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 205}
+{"i": 936, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 205}
+{"i": 543, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 206}
+{"i": 835, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 206}
+{"i": 102, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 207}
+{"i": 970, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 207}
+{"i": 706, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 208}
+{"i": 861, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 208}
+{"i": 903, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 208}
+{"i": 125, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 209}
+{"i": 287, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 209}
+{"i": 360, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 209}
+{"i": 971, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 209}
+{"i": 307, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 210}
+{"i": 8, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 211}
+{"i": 338, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 211}
+{"i": 120, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 212}
+{"i": 123, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 212}
+{"i": 298, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 212}
+{"i": 341, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 212}
+{"i": 485, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 212}
+{"i": 97, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 213}
+{"i": 255, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 213}
+{"i": 188, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 214}
+{"i": 198, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 214}
+{"i": 212, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 214}
+{"i": 264, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 214}
+{"i": 856, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 214}
+{"i": 990, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 214}
+{"i": 181, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 215}
+{"i": 231, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 215}
+{"i": 322, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 215}
+{"i": 390, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 215}
+{"i": 555, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 215}
+{"i": 594, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 215}
+{"i": 631, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 215}
+{"i": 671, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 215}
+{"i": 742, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 215}
+{"i": 335, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 216}
+{"i": 645, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 216}
+{"i": 904, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 216}
+{"i": 118, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 217}
+{"i": 342, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 217}
+{"i": 575, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 217}
+{"i": 548, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 218}
+{"i": 610, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 218}
+{"i": 809, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 218}
+{"i": 945, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 218}
+{"i": 265, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 219}
+{"i": 79, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 220}
+{"i": 115, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 220}
+{"i": 136, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 220}
+{"i": 377, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 220}
+{"i": 499, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 220}
+{"i": 581, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 220}
+{"i": 718, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 220}
+{"i": 434, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 221}
+{"i": 65, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 222}
+{"i": 72, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 222}
+{"i": 202, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 222}
+{"i": 491, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 222}
+{"i": 697, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 222}
+{"i": 790, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 222}
+{"i": 36, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 223}
+{"i": 200, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 223}
+{"i": 251, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 223}
+{"i": 471, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 223}
+{"i": 553, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 223}
+{"i": 611, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 223}
+{"i": 363, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 224}
+{"i": 703, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 224}
+{"i": 69, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 225}
+{"i": 256, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 225}
+{"i": 700, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 225}
+{"i": 802, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 225}
+{"i": 149, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 226}
+{"i": 252, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 226}
+{"i": 451, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 226}
+{"i": 736, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 226}
+{"i": 955, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 226}
+{"i": 205, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 227}
+{"i": 232, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 227}
+{"i": 326, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 227}
+{"i": 358, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 227}
+{"i": 461, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 228}
+{"i": 625, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 228}
+{"i": 908, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 228}
+{"i": 413, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 229}
+{"i": 497, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 229}
+{"i": 679, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 229}
+{"i": 837, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 229}
+{"i": 230, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 230}
+{"i": 364, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 230}
+{"i": 293, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 231}
+{"i": 724, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 231}
+{"i": 753, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 231}
+{"i": 71, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 232}
+{"i": 551, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 232}
+{"i": 794, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 232}
+{"i": 105, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 234}
+{"i": 132, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 234}
+{"i": 373, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 234}
+{"i": 949, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 234}
+{"i": 286, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 235}
+{"i": 433, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 235}
+{"i": 655, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 237}
+{"i": 134, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 238}
+{"i": 245, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 239}
+{"i": 324, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 239}
+{"i": 379, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 239}
+{"i": 421, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 239}
+{"i": 798, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 239}
+{"i": 23, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 240}
+{"i": 526, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 240}
+{"i": 301, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 241}
+{"i": 850, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 241}
+{"i": 880, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 241}
+{"i": 24, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 242}
+{"i": 567, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 242}
+{"i": 614, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 242}
+{"i": 42, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 243}
+{"i": 98, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 243}
+{"i": 74, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 244}
+{"i": 235, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 245}
+{"i": 290, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 245}
+{"i": 197, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 246}
+{"i": 769, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 247}
+{"i": 70, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 248}
+{"i": 137, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 248}
+{"i": 330, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 249}
+{"i": 244, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 250}
+{"i": 681, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 250}
+{"i": 778, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 250}
+{"i": 311, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 251}
+{"i": 537, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 251}
+{"i": 874, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 251}
+{"i": 213, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 252}
+{"i": 292, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 252}
+{"i": 741, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 253}
+{"i": 658, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 254}
+{"i": 103, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 255}
+{"i": 288, "raw": "other food product / mixed", "pred": "other food product / mixed", "how": "exact", "prompt_tokens": 255}
+{"i": 725, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 255}
+{"i": 913, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 255}
+{"i": 276, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 256}
+{"i": 763, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 256}
+{"i": 135, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 257}
+{"i": 919, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 257}
+{"i": 130, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 258}
+{"i": 958, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 258}
+{"i": 133, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 259}
+{"i": 163, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 259}
+{"i": 50, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 260}
+{"i": 505, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 261}
+{"i": 973, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 261}
+{"i": 879, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 262}
+{"i": 199, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 263}
+{"i": 947, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 263}
+{"i": 165, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 264}
+{"i": 905, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 267}
+{"i": 327, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 268}
+{"i": 432, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 268}
+{"i": 299, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 269}
+{"i": 392, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 270}
+{"i": 593, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 270}
+{"i": 860, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 270}
+{"i": 315, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 272}
+{"i": 380, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 272}
+{"i": 164, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 273}
+{"i": 930, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 273}
+{"i": 179, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 274}
+{"i": 384, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 274}
+{"i": 831, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 274}
+{"i": 992, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 274}
+{"i": 9, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 275}
+{"i": 439, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 275}
+{"i": 465, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 275}
+{"i": 739, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 276}
+{"i": 228, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 277}
+{"i": 395, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 277}
+{"i": 752, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 277}
+{"i": 561, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 279}
+{"i": 547, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 280}
+{"i": 666, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 280}
+{"i": 467, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 281}
+{"i": 796, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 281}
+{"i": 407, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 283}
+{"i": 550, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 283}
+{"i": 652, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 285}
+{"i": 233, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 286}
+{"i": 729, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 286}
+{"i": 238, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 288}
+{"i": 565, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 288}
+{"i": 568, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 288}
+{"i": 756, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 288}
+{"i": 262, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 289}
+{"i": 411, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 289}
+{"i": 482, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 289}
+{"i": 639, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 289}
+{"i": 840, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 289}
+{"i": 184, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 290}
+{"i": 440, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 290}
+{"i": 827, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 290}
+{"i": 788, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 291}
+{"i": 141, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 293}
+{"i": 111, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 294}
+{"i": 332, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 294}
+{"i": 463, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 294}
+{"i": 391, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 295}
+{"i": 685, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 295}
+{"i": 960, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 295}
+{"i": 755, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 296}
+{"i": 748, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 297}
+{"i": 777, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 297}
+{"i": 991, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 297}
+{"i": 445, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 298}
+{"i": 678, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 298}
+{"i": 982, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 298}
+{"i": 473, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 299}
+{"i": 156, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 300}
+{"i": 241, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 300}
+{"i": 641, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 300}
+{"i": 717, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 300}
+{"i": 46, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 301}
+{"i": 588, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 301}
+{"i": 799, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 301}
+{"i": 394, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 302}
+{"i": 705, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 303}
+{"i": 190, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 304}
+{"i": 580, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 304}
+{"i": 811, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 304}
+{"i": 622, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 305}
+{"i": 838, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 305}
+{"i": 318, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 306}
+{"i": 30, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 308}
+{"i": 99, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 309}
+{"i": 385, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 309}
+{"i": 418, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 309}
+{"i": 746, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 309}
+{"i": 954, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 309}
+{"i": 220, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 310}
+{"i": 532, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 311}
+{"i": 474, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 312}
+{"i": 786, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 312}
+{"i": 980, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 313}
+{"i": 695, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 314}
+{"i": 858, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 314}
+{"i": 122, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 315}
+{"i": 154, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 315}
+{"i": 366, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 315}
+{"i": 95, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 316}
+{"i": 86, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 317}
+{"i": 431, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 317}
+{"i": 21, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 319}
+{"i": 325, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 319}
+{"i": 477, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 319}
+{"i": 414, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 320}
+{"i": 90, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 321}
+{"i": 670, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 322}
+{"i": 600, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 323}
+{"i": 20, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 324}
+{"i": 146, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 325}
+{"i": 964, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 325}
+{"i": 993, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 325}
+{"i": 425, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 326}
+{"i": 447, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 328}
+{"i": 399, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 329}
+{"i": 859, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 329}
+{"i": 620, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 330}
+{"i": 701, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 331}
+{"i": 62, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 332}
+{"i": 953, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 334}
+{"i": 351, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 335}
+{"i": 556, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 335}
+{"i": 538, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 336}
+{"i": 557, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 336}
+{"i": 224, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 338}
+{"i": 558, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 338}
+{"i": 13, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 339}
+{"i": 117, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 340}
+{"i": 216, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 340}
+{"i": 309, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 340}
+{"i": 58, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 341}
+{"i": 195, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 342}
+{"i": 951, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 343}
+{"i": 734, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 344}
+{"i": 828, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 344}
+{"i": 492, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 345}
+{"i": 152, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 346}
+{"i": 494, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 347}
+{"i": 61, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 348}
+{"i": 88, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 348}
+{"i": 855, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 349}
+{"i": 444, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 350}
+{"i": 965, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 350}
+{"i": 269, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 351}
+{"i": 615, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 351}
+{"i": 604, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 352}
+{"i": 668, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 352}
+{"i": 782, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 352}
+{"i": 797, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 352}
+{"i": 875, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 352}
+{"i": 223, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 353}
+{"i": 937, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 353}
+{"i": 968, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 354}
+{"i": 352, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 356}
+{"i": 398, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 357}
+{"i": 161, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 358}
+{"i": 683, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 358}
+{"i": 924, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 358}
+{"i": 158, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 359}
+{"i": 452, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 359}
+{"i": 284, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 360}
+{"i": 738, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 360}
+{"i": 454, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 361}
+{"i": 677, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 362}
+{"i": 781, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 362}
+{"i": 31, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 363}
+{"i": 647, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 363}
+{"i": 676, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 363}
+{"i": 29, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 364}
+{"i": 194, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 364}
+{"i": 354, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 364}
+{"i": 536, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 364}
+{"i": 613, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 364}
+{"i": 918, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 364}
+{"i": 323, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 365}
+{"i": 814, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 367}
+{"i": 759, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 368}
+{"i": 519, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 371}
+{"i": 691, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 371}
+{"i": 825, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 371}
+{"i": 25, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 372}
+{"i": 333, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 372}
+{"i": 368, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 372}
+{"i": 340, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 373}
+{"i": 776, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 375}
+{"i": 820, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 375}
+{"i": 157, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 376}
+{"i": 289, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 376}
+{"i": 986, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 376}
+{"i": 178, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 377}
+{"i": 6, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 379}
+{"i": 744, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 379}
+{"i": 446, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 380}
+{"i": 996, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 380}
+{"i": 660, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 381}
+{"i": 63, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 383}
+{"i": 577, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 383}
+{"i": 603, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 383}
+{"i": 350, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 384}
+{"i": 357, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 384}
+{"i": 704, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 384}
+{"i": 549, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 385}
+{"i": 329, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 386}
+{"i": 893, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 386}
+{"i": 320, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 388}
+{"i": 975, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 391}
+{"i": 846, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 393}
+{"i": 219, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 394}
+{"i": 453, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 394}
+{"i": 911, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 395}
+{"i": 735, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 396}
+{"i": 160, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 397}
+{"i": 661, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 397}
+{"i": 967, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 397}
+{"i": 266, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 399}
+{"i": 889, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 399}
+{"i": 167, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 400}
+{"i": 673, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 400}
+{"i": 731, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 400}
+{"i": 185, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 401}
+{"i": 206, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 401}
+{"i": 890, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 401}
+{"i": 77, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 402}
+{"i": 854, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 402}
+{"i": 570, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 403}
+{"i": 888, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 404}
+{"i": 408, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 405}
+{"i": 730, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 406}
+{"i": 260, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 407}
+{"i": 261, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 409}
+{"i": 657, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 409}
+{"i": 84, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 410}
+{"i": 950, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 410}
+{"i": 339, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 412}
+{"i": 943, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 412}
+{"i": 607, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 413}
+{"i": 772, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 413}
+{"i": 816, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 414}
+{"i": 211, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 415}
+{"i": 401, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 415}
+{"i": 921, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 416}
+{"i": 608, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 419}
+{"i": 270, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 420}
+{"i": 869, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 420}
+{"i": 623, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 421}
+{"i": 977, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 422}
+{"i": 85, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 424}
+{"i": 819, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 424}
+{"i": 273, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 426}
+{"i": 458, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 426}
+{"i": 591, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 427}
+{"i": 348, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 428}
+{"i": 771, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 428}
+{"i": 935, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 428}
+{"i": 952, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 429}
+{"i": 87, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 430}
+{"i": 277, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 430}
+{"i": 504, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 430}
+{"i": 801, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 430}
+{"i": 221, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 431}
+{"i": 459, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 431}
+{"i": 506, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 432}
+{"i": 664, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 432}
+{"i": 836, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 432}
+{"i": 76, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 434}
+{"i": 283, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 437}
+{"i": 54, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 438}
+{"i": 586, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 438}
+{"i": 696, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 440}
+{"i": 605, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 441}
+{"i": 534, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 443}
+{"i": 868, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 445}
+{"i": 626, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 447}
+{"i": 687, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 447}
+{"i": 28, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 448}
+{"i": 764, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 448}
+{"i": 849, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 448}
+{"i": 917, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 449}
+{"i": 229, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 450}
+{"i": 938, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 450}
+{"i": 116, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 454}
+{"i": 183, "raw": "canned fruits and vegetables", "pred": "fruits and vegetables", "how": "fuzzy", "prompt_tokens": 454}
+{"i": 456, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 454}
+{"i": 331, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 455}
+{"i": 243, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 456}
+{"i": 427, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 456}
+{"i": 891, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 456}
+{"i": 566, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 457}
+{"i": 689, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 457}
+{"i": 17, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 458}
+{"i": 806, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 459}
+{"i": 347, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 461}
+{"i": 436, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 461}
+{"i": 601, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 461}
+{"i": 215, "raw": "other food product / mixed", "pred": "other food product / mixed", "how": "exact", "prompt_tokens": 462}
+{"i": 514, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 462}
+{"i": 587, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 462}
+{"i": 873, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 462}
+{"i": 595, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 463}
+{"i": 606, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 463}
+{"i": 630, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 463}
+{"i": 169, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 466}
+{"i": 422, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 466}
+{"i": 765, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 466}
+{"i": 768, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 468}
+{"i": 389, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 469}
+{"i": 596, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 469}
+{"i": 712, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 470}
+{"i": 848, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 470}
+{"i": 877, "raw": "other food product / mixed", "pred": "other food product / mixed", "how": "exact", "prompt_tokens": 470}
+{"i": 857, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 471}
+{"i": 367, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 472}
+{"i": 420, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 472}
+{"i": 349, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 473}
+{"i": 682, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 474}
+{"i": 518, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 475}
+{"i": 44, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 476}
+{"i": 47, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 476}
+{"i": 745, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 476}
+{"i": 412, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 478}
+{"i": 480, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 478}
+{"i": 892, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 480}
+{"i": 510, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 482}
+{"i": 754, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 482}
+{"i": 490, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 483}
+{"i": 297, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 484}
+{"i": 635, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 484}
+{"i": 234, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 487}
+{"i": 400, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 487}
+{"i": 522, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 487}
+{"i": 554, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 487}
+{"i": 962, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 487}
+{"i": 312, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 490}
+{"i": 344, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 490}
+{"i": 627, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 492}
+{"i": 82, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 493}
+{"i": 472, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 495}
+{"i": 369, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 496}
+{"i": 516, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 497}
+{"i": 688, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 498}
+{"i": 110, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 499}
+{"i": 382, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 499}
+{"i": 981, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 499}
+{"i": 853, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 500}
+{"i": 240, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 501}
+{"i": 5, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 503}
+{"i": 628, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 504}
+{"i": 653, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 504}
+{"i": 278, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 505}
+{"i": 121, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 506}
+{"i": 186, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 506}
+{"i": 498, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 506}
+{"i": 296, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 508}
+{"i": 562, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 508}
+{"i": 321, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 509}
+{"i": 878, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 509}
+{"i": 441, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 512}
+{"i": 726, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 514}
+{"i": 750, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 514}
+{"i": 899, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 515}
+{"i": 619, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 516}
+{"i": 909, "raw": "other food product / mixed", "pred": "other food product / mixed", "how": "exact", "prompt_tokens": 516}
+{"i": 642, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 517}
+{"i": 629, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 518}
+{"i": 405, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 519}
+{"i": 175, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 523}
+{"i": 93, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 524}
+{"i": 716, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 525}
+{"i": 894, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 526}
+{"i": 314, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 527}
+{"i": 564, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 527}
+{"i": 902, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 527}
+{"i": 961, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 527}
+{"i": 104, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 528}
+{"i": 643, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 530}
+{"i": 508, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 531}
+{"i": 711, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 532}
+{"i": 758, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 533}
+{"i": 501, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 535}
+{"i": 166, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 536}
+{"i": 881, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 537}
+{"i": 966, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 538}
+{"i": 279, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 543}
+{"i": 542, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 544}
+{"i": 429, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 546}
+{"i": 578, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 548}
+{"i": 787, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 548}
+{"i": 573, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 549}
+{"i": 258, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 550}
+{"i": 376, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 552}
+{"i": 346, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 553}
+{"i": 843, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 555}
+{"i": 766, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 557}
+{"i": 313, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 558}
+{"i": 583, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 559}
+{"i": 507, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 560}
+{"i": 381, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 562}
+{"i": 884, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 563}
+{"i": 780, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 565}
+{"i": 430, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 568}
+{"i": 612, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 569}
+{"i": 487, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 570}
+{"i": 822, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 570}
+{"i": 920, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 572}
+{"i": 933, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 572}
+{"i": 969, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 573}
+{"i": 486, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 574}
+{"i": 378, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 579}
+{"i": 39, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 580}
+{"i": 663, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 581}
+{"i": 751, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 584}
+{"i": 659, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 587}
+{"i": 138, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 588}
+{"i": 442, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 588}
+{"i": 218, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 590}
+{"i": 267, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 590}
+{"i": 435, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 592}
+{"i": 934, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 592}
+{"i": 618, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 593}
+{"i": 415, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 594}
+{"i": 834, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 596}
+{"i": 927, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 596}
+{"i": 640, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 597}
+{"i": 617, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 598}
+{"i": 974, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 601}
+{"i": 634, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 603}
+{"i": 257, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 604}
+{"i": 37, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 605}
+{"i": 511, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 606}
+{"i": 644, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 606}
+{"i": 680, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 606}
+{"i": 572, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 618}
+{"i": 249, "raw": "alcoholic beverages", "pred": "alcoholic beverages", "how": "exact", "prompt_tokens": 619}
+{"i": 910, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 619}
+{"i": 740, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 622}
+{"i": 775, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 622}
+{"i": 897, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 622}
+{"i": 328, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 623}
+{"i": 821, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 623}
+{"i": 275, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 626}
+{"i": 939, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 627}
+{"i": 361, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 629}
+{"i": 343, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 630}
+{"i": 944, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 630}
+{"i": 32, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 631}
+{"i": 624, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 632}
+{"i": 789, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 632}
+{"i": 883, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 632}
+{"i": 545, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 634}
+{"i": 599, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 634}
+{"i": 590, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 637}
+{"i": 585, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 639}
+{"i": 539, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 640}
+{"i": 159, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 642}
+{"i": 774, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 646}
+{"i": 375, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 648}
+{"i": 250, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 650}
+{"i": 500, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 652}
+{"i": 824, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 652}
+{"i": 35, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 654}
+{"i": 460, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 655}
+{"i": 294, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 656}
+{"i": 94, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 658}
+{"i": 989, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 661}
+{"i": 760, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 665}
+{"i": 845, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 668}
+{"i": 468, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 670}
+{"i": 129, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 673}
+{"i": 732, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 674}
+{"i": 864, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 674}
+{"i": 483, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 678}
+{"i": 151, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 682}
+{"i": 254, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 684}
+{"i": 946, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 684}
+{"i": 779, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 685}
+{"i": 345, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 686}
+{"i": 209, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 694}
+{"i": 521, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 695}
+{"i": 371, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 697}
+{"i": 662, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 703}
+{"i": 914, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 704}
+{"i": 866, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 708}
+{"i": 236, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 710}
+{"i": 305, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 712}
+{"i": 546, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 712}
+{"i": 55, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 713}
+{"i": 512, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 714}
+{"i": 52, "raw": "fats and oils", "pred": "fats and oils", "how": "exact", "prompt_tokens": 716}
+{"i": 710, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 716}
+{"i": 579, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 720}
+{"i": 916, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 721}
+{"i": 3, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 722}
+{"i": 365, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 722}
+{"i": 871, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 728}
+{"i": 632, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 733}
+{"i": 92, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 734}
+{"i": 191, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 734}
+{"i": 770, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 734}
+{"i": 242, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 735}
+{"i": 684, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 742}
+{"i": 743, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 745}
+{"i": 525, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 747}
+{"i": 807, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 747}
+{"i": 426, "raw": "cocoa and cocoa preparations, coffee and tea", "pred": "cocoa and cocoa preparations, coffee and tea", "how": "exact", "prompt_tokens": 751}
+{"i": 597, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 753}
+{"i": 976, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 768}
+{"i": 804, "raw": "food additives and flavourings", "pred": "food additives and flavourings", "how": "exact", "prompt_tokens": 770}
+{"i": 356, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 777}
+{"i": 847, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 781}
+{"i": 560, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 793}
+{"i": 829, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 808}
+{"i": 709, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 809}
+{"i": 985, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 809}
+{"i": 552, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 813}
+{"i": 979, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 814}
+{"i": 793, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 830}
+{"i": 844, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 833}
+{"i": 818, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 837}
+{"i": 410, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 841}
+{"i": 438, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 843}
+{"i": 424, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 846}
+{"i": 155, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 853}
+{"i": 96, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 858}
+{"i": 91, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 863}
+{"i": 520, "raw": "other food product / mixed", "pred": "other food product / mixed", "how": "exact", "prompt_tokens": 867}
+{"i": 649, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 876}
+{"i": 524, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 877}
+{"i": 248, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 890}
+{"i": 830, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 893}
+{"i": 513, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 894}
+{"i": 274, "raw": "fats and oils", "pred": "fats and oils", "how": "exact", "prompt_tokens": 895}
+{"i": 466, "raw": "fruits and vegetables", "pred": "fruits and vegetables", "how": "exact", "prompt_tokens": 898}
+{"i": 53, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 901}
+{"i": 308, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 920}
+{"i": 56, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 925}
+{"i": 686, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 925}
+{"i": 912, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 925}
+{"i": 872, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 926}
+{"i": 941, "raw": "confectionery", "pred": "confectionery", "how": "exact", "prompt_tokens": 937}
+{"i": 295, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 939}
+{"i": 988, "raw": "honey and royal jelly", "pred": "honey and royal jelly", "how": "exact", "prompt_tokens": 944}
+{"i": 823, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 975}
+{"i": 810, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 979}
+{"i": 302, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 985}
+{"i": 995, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 989}
+{"i": 247, "raw": "soups, broths, sauces and condiments", "pred": "soups, broths, sauces and condiments", "how": "exact", "prompt_tokens": 1003}
+{"i": 931, "raw": "prepared dishes and snacks", "pred": "prepared dishes and snacks", "how": "exact", "prompt_tokens": 1009}
+{"i": 196, "raw": "non-alcoholic beverages", "pred": "non-alcoholic beverages", "how": "exact", "prompt_tokens": 1026}
+{"i": 621, "raw": "fats and oils", "pred": "fats and oils", "how": "exact", "prompt_tokens": 1035}
+{"i": 984, "raw": "ices and desserts", "pred": "ices and desserts", "how": "exact", "prompt_tokens": 1044}
+{"i": 100, "raw": "fats and oils", "pred": "fats and oils", "how": "exact", "prompt_tokens": 1052}
+{"i": 983, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 1054}
+{"i": 14, "raw": "fats and oils", "pred": "fats and oils", "how": "exact", "prompt_tokens": 1060}
+{"i": 928, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 1066}
+{"i": 246, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 1073}
+{"i": 259, "raw": "herbs and spices", "pred": "herbs and spices", "how": "exact", "prompt_tokens": 1073}
+{"i": 885, "raw": "pet feed", "pred": "pet feed", "how": "exact", "prompt_tokens": 1076}
+{"i": 833, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 1077}
+{"i": 915, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 1079}
+{"i": 493, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 1103}
+{"i": 839, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 1134}
+{"i": 922, "raw": "seafood", "pred": "seafood", "how": "exact", "prompt_tokens": 1200}
+{"i": 906, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 1203}
+{"i": 841, "raw": "cereals and bakery products", "pred": "cereals and bakery products", "how": "exact", "prompt_tokens": 1217}
+{"i": 925, "raw": "meat, egg and dairy products", "pred": "meat, egg and dairy products", "how": "exact", "prompt_tokens": 1289}
+{"i": 907, "raw": "dietetic foods, food supplements, fortified foods", "pred": "dietetic foods, food supplements, fortified foods", "how": "exact", "prompt_tokens": 1325}
+{"i": 898, "raw": "nuts, nut products and seeds", "pred": "nuts, nut products and seeds", "how": "exact", "prompt_tokens": 1373}

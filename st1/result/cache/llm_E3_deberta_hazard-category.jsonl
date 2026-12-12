@@ -1,0 +1,453 @@
+{"i": 131, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 150}
+{"i": 142, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 150}
+{"i": 127, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 152}
+{"i": 891, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 155}
+{"i": 417, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 157}
+{"i": 433, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 160}
+{"i": 175, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 161}
+{"i": 386, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 161}
+{"i": 6, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 162}
+{"i": 430, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 163}
+{"i": 445, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 166}
+{"i": 494, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 166}
+{"i": 609, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 166}
+{"i": 745, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 166}
+{"i": 808, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 167}
+{"i": 568, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 170}
+{"i": 51, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 171}
+{"i": 270, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 172}
+{"i": 435, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 172}
+{"i": 768, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 172}
+{"i": 48, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 173}
+{"i": 330, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 173}
+{"i": 819, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 175}
+{"i": 257, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 176}
+{"i": 444, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 176}
+{"i": 792, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 176}
+{"i": 8, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 177}
+{"i": 25, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 177}
+{"i": 584, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 177}
+{"i": 763, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 177}
+{"i": 583, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 178}
+{"i": 206, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 179}
+{"i": 262, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 179}
+{"i": 971, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 179}
+{"i": 516, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 180}
+{"i": 560, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 180}
+{"i": 811, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 180}
+{"i": 37, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 181}
+{"i": 688, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 181}
+{"i": 733, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 181}
+{"i": 739, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 181}
+{"i": 229, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 182}
+{"i": 532, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 182}
+{"i": 833, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 182}
+{"i": 866, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 182}
+{"i": 34, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 183}
+{"i": 556, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 183}
+{"i": 573, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 183}
+{"i": 473, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 184}
+{"i": 770, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 184}
+{"i": 793, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 184}
+{"i": 860, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 185}
+{"i": 954, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 185}
+{"i": 283, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 186}
+{"i": 320, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 186}
+{"i": 554, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 186}
+{"i": 921, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 186}
+{"i": 77, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 187}
+{"i": 477, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 187}
+{"i": 515, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 187}
+{"i": 531, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 187}
+{"i": 853, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 187}
+{"i": 867, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 187}
+{"i": 53, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 188}
+{"i": 100, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 188}
+{"i": 325, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 188}
+{"i": 487, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 188}
+{"i": 19, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 189}
+{"i": 414, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 189}
+{"i": 859, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 189}
+{"i": 905, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 189}
+{"i": 212, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 190}
+{"i": 254, "raw": "food additives and flavourings", "pred": "food additives and flavourings", "how": "exact", "prompt_tokens": 190}
+{"i": 731, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 190}
+{"i": 884, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 190}
+{"i": 970, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 190}
+{"i": 15, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 191}
+{"i": 412, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 191}
+{"i": 513, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 191}
+{"i": 800, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 191}
+{"i": 61, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 192}
+{"i": 297, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 192}
+{"i": 740, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 192}
+{"i": 786, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 192}
+{"i": 101, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 193}
+{"i": 673, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 193}
+{"i": 958, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 193}
+{"i": 2, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 194}
+{"i": 118, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 195}
+{"i": 260, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 195}
+{"i": 600, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 195}
+{"i": 879, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 195}
+{"i": 123, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 196}
+{"i": 145, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 196}
+{"i": 199, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 196}
+{"i": 499, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 196}
+{"i": 542, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 196}
+{"i": 893, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 196}
+{"i": 455, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 197}
+{"i": 512, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 197}
+{"i": 668, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 197}
+{"i": 117, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 198}
+{"i": 181, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 198}
+{"i": 311, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 198}
+{"i": 981, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 198}
+{"i": 94, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 199}
+{"i": 461, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 199}
+{"i": 937, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 199}
+{"i": 339, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 200}
+{"i": 377, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 200}
+{"i": 742, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 200}
+{"i": 974, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 200}
+{"i": 22, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 201}
+{"i": 358, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 201}
+{"i": 359, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 201}
+{"i": 594, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 202}
+{"i": 754, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 202}
+{"i": 75, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 203}
+{"i": 149, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 203}
+{"i": 471, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 203}
+{"i": 574, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 203}
+{"i": 621, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 203}
+{"i": 266, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 204}
+{"i": 347, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 204}
+{"i": 363, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 204}
+{"i": 631, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 204}
+{"i": 645, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 204}
+{"i": 784, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 204}
+{"i": 136, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 205}
+{"i": 200, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 205}
+{"i": 215, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 205}
+{"i": 587, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 205}
+{"i": 711, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 205}
+{"i": 791, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 205}
+{"i": 857, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 205}
+{"i": 261, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 206}
+{"i": 736, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 206}
+{"i": 769, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 206}
+{"i": 850, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 206}
+{"i": 953, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 206}
+{"i": 59, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 207}
+{"i": 98, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 207}
+{"i": 239, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 207}
+{"i": 458, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 207}
+{"i": 703, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 207}
+{"i": 725, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 207}
+{"i": 11, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 208}
+{"i": 179, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 208}
+{"i": 280, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 208}
+{"i": 450, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 208}
+{"i": 591, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 208}
+{"i": 293, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 209}
+{"i": 497, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 209}
+{"i": 617, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 209}
+{"i": 724, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 209}
+{"i": 752, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 209}
+{"i": 3, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 210}
+{"i": 390, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 210}
+{"i": 610, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 210}
+{"i": 683, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 210}
+{"i": 718, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 211}
+{"i": 9, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 212}
+{"i": 306, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 212}
+{"i": 394, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 213}
+{"i": 468, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 213}
+{"i": 978, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 213}
+{"i": 26, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 214}
+{"i": 119, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 214}
+{"i": 695, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 214}
+{"i": 753, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 214}
+{"i": 930, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 214}
+{"i": 244, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 215}
+{"i": 252, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 215}
+{"i": 419, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 216}
+{"i": 464, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 217}
+{"i": 231, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 218}
+{"i": 393, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 218}
+{"i": 39, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 219}
+{"i": 413, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 219}
+{"i": 878, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 219}
+{"i": 5, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 220}
+{"i": 567, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 220}
+{"i": 909, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 220}
+{"i": 0, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 221}
+{"i": 1, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 221}
+{"i": 373, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 221}
+{"i": 738, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 221}
+{"i": 165, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 222}
+{"i": 323, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 222}
+{"i": 741, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 222}
+{"i": 758, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 222}
+{"i": 794, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 223}
+{"i": 985, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 223}
+{"i": 451, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 224}
+{"i": 484, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 224}
+{"i": 33, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 226}
+{"i": 42, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 226}
+{"i": 14, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 227}
+{"i": 354, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 228}
+{"i": 418, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 228}
+{"i": 138, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 229}
+{"i": 778, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 230}
+{"i": 153, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 231}
+{"i": 278, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 231}
+{"i": 537, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 231}
+{"i": 813, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 231}
+{"i": 182, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 232}
+{"i": 201, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 232}
+{"i": 712, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 232}
+{"i": 823, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 232}
+{"i": 16, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 233}
+{"i": 681, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 233}
+{"i": 245, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 234}
+{"i": 374, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 234}
+{"i": 858, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 234}
+{"i": 992, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 234}
+{"i": 197, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 235}
+{"i": 176, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 237}
+{"i": 367, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 237}
+{"i": 385, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 237}
+{"i": 962, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 237}
+{"i": 143, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 238}
+{"i": 170, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 238}
+{"i": 820, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 238}
+{"i": 159, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 240}
+{"i": 337, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 241}
+{"i": 365, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 241}
+{"i": 869, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 241}
+{"i": 411, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 245}
+{"i": 486, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 245}
+{"i": 945, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 245}
+{"i": 851, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 246}
+{"i": 656, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 247}
+{"i": 840, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 247}
+{"i": 888, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 247}
+{"i": 469, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 248}
+{"i": 563, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 249}
+{"i": 814, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 249}
+{"i": 255, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 250}
+{"i": 338, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 250}
+{"i": 452, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 250}
+{"i": 265, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 251}
+{"i": 757, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 251}
+{"i": 902, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 251}
+{"i": 915, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 251}
+{"i": 76, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 252}
+{"i": 134, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 252}
+{"i": 183, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 253}
+{"i": 548, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 254}
+{"i": 437, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 256}
+{"i": 70, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 257}
+{"i": 290, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 257}
+{"i": 691, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 257}
+{"i": 704, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 257}
+{"i": 837, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 257}
+{"i": 928, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 257}
+{"i": 636, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 258}
+{"i": 886, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 258}
+{"i": 948, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 258}
+{"i": 408, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 259}
+{"i": 439, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 259}
+{"i": 700, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 259}
+{"i": 729, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 260}
+{"i": 706, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 262}
+{"i": 603, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 263}
+{"i": 193, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 265}
+{"i": 67, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 266}
+{"i": 333, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 266}
+{"i": 52, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 267}
+{"i": 184, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 268}
+{"i": 192, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 268}
+{"i": 470, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 269}
+{"i": 502, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 269}
+{"i": 684, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 269}
+{"i": 868, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 269}
+{"i": 7, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 271}
+{"i": 220, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 271}
+{"i": 398, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 271}
+{"i": 650, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 271}
+{"i": 27, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 272}
+{"i": 133, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 272}
+{"i": 685, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 273}
+{"i": 177, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 274}
+{"i": 658, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 274}
+{"i": 106, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 275}
+{"i": 247, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 275}
+{"i": 289, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 275}
+{"i": 553, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 275}
+{"i": 54, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 276}
+{"i": 62, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 276}
+{"i": 309, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 276}
+{"i": 90, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 277}
+{"i": 940, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 277}
+{"i": 208, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 278}
+{"i": 44, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 279}
+{"i": 474, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 280}
+{"i": 32, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 281}
+{"i": 50, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 281}
+{"i": 286, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 281}
+{"i": 454, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 281}
+{"i": 535, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 283}
+{"i": 935, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 283}
+{"i": 144, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 284}
+{"i": 340, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 284}
+{"i": 371, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 287}
+{"i": 115, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 289}
+{"i": 189, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 290}
+{"i": 129, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 291}
+{"i": 721, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 291}
+{"i": 155, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 294}
+{"i": 332, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 295}
+{"i": 46, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 297}
+{"i": 60, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 298}
+{"i": 667, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 299}
+{"i": 152, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 301}
+{"i": 744, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 301}
+{"i": 666, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 304}
+{"i": 21, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 315}
+{"i": 448, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 316}
+{"i": 870, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 316}
+{"i": 86, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 318}
+{"i": 447, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 320}
+{"i": 561, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 321}
+{"i": 933, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 321}
+{"i": 795, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 324}
+{"i": 994, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 324}
+{"i": 593, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 327}
+{"i": 105, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 328}
+{"i": 822, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 330}
+{"i": 519, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 332}
+{"i": 934, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 333}
+{"i": 986, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 333}
+{"i": 391, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 334}
+{"i": 84, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 335}
+{"i": 319, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 335}
+{"i": 219, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 339}
+{"i": 900, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 339}
+{"i": 45, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 340}
+{"i": 18, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 342}
+{"i": 97, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 342}
+{"i": 633, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 343}
+{"i": 520, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 344}
+{"i": 651, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 344}
+{"i": 973, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 344}
+{"i": 190, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 346}
+{"i": 31, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 353}
+{"i": 38, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 354}
+{"i": 40, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 354}
+{"i": 540, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 355}
+{"i": 304, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 357}
+{"i": 49, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 358}
+{"i": 875, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 358}
+{"i": 237, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 359}
+{"i": 72, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 361}
+{"i": 205, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 362}
+{"i": 30, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 363}
+{"i": 539, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 364}
+{"i": 890, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 364}
+{"i": 488, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 365}
+{"i": 272, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 366}
+{"i": 20, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 367}
+{"i": 639, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 369}
+{"i": 82, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 370}
+{"i": 148, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 373}
+{"i": 804, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 373}
+{"i": 747, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 376}
+{"i": 249, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 383}
+{"i": 168, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 384}
+{"i": 64, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 389}
+{"i": 242, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 391}
+{"i": 102, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 392}
+{"i": 13, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 393}
+{"i": 296, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 393}
+{"i": 872, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 394}
+{"i": 847, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 395}
+{"i": 931, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 395}
+{"i": 80, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 398}
+{"i": 186, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 398}
+{"i": 93, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 400}
+{"i": 406, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 401}
+{"i": 459, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 402}
+{"i": 211, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 403}
+{"i": 112, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 409}
+{"i": 24, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 411}
+{"i": 416, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 411}
+{"i": 572, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 411}
+{"i": 616, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 414}
+{"i": 235, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 415}
+{"i": 108, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 416}
+{"i": 737, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 416}
+{"i": 844, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 417}
+{"i": 710, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 418}
+{"i": 312, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 419}
+{"i": 85, "raw": "food additives and flavourings", "pred": "food additives and flavourings", "how": "exact", "prompt_tokens": 422}
+{"i": 952, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 422}
+{"i": 172, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 426}
+{"i": 801, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 427}
+{"i": 4, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 433}
+{"i": 734, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 434}
+{"i": 213, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 435}
+{"i": 492, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 438}
+{"i": 58, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 439}
+{"i": 243, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 442}
+{"i": 126, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 444}
+{"i": 258, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 444}
+{"i": 599, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 444}
+{"i": 916, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 446}
+{"i": 241, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 448}
+{"i": 23, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 458}
+{"i": 415, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 460}
+{"i": 818, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 463}
+{"i": 816, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 465}
+{"i": 28, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 466}
+{"i": 224, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 467}
+{"i": 240, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 467}
+{"i": 250, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 467}
+{"i": 849, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 467}
+{"i": 601, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 469}
+{"i": 121, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 471}
+{"i": 431, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 472}
+{"i": 503, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 472}
+{"i": 961, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 472}
+{"i": 107, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 474}
+{"i": 894, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 480}
+{"i": 581, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 482}
+{"i": 623, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 482}
+{"i": 409, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 485}
+{"i": 57, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 491}
+{"i": 420, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 491}
+{"i": 989, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 491}
+{"i": 807, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 496}
+{"i": 368, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 503}
+{"i": 292, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 504}
+{"i": 764, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 504}
+{"i": 29, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 505}
+{"i": 381, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 506}
+{"i": 35, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 515}
+{"i": 178, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 515}
+{"i": 841, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 520}
+{"i": 564, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 526}
+{"i": 787, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 527}
+{"i": 498, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 531}
+{"i": 606, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 537}
+{"i": 551, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 542}
+{"i": 783, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 552}
+{"i": 826, "raw": "food additives and flavourings", "pred": "food additives and flavourings", "how": "exact", "prompt_tokens": 560}
+{"i": 976, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 570}
+{"i": 55, "raw": "other hazard", "pred": "other hazard", "how": "exact", "prompt_tokens": 581}
+{"i": 78, "raw": "biological", "pred": "biological", "how": "exact", "prompt_tokens": 591}
+{"i": 917, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 604}
+{"i": 17, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 613}
+{"i": 944, "raw": "organoleptic aspects", "pred": "organoleptic aspects", "how": "exact", "prompt_tokens": 613}
+{"i": 81, "raw": "fraud", "pred": "fraud", "how": "exact", "prompt_tokens": 680}

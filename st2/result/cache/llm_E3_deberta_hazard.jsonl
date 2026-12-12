@@ -1,0 +1,1084 @@
+{"i": 175, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 158}
+{"i": 232, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 164}
+{"i": 230, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 167}
+{"i": 824, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 167}
+{"i": 343, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 168}
+{"i": 228, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 172}
+{"i": 88, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 183}
+{"i": 331, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 186}
+{"i": 693, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 186}
+{"i": 648, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 187}
+{"i": 726, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 187}
+{"i": 157, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 190}
+{"i": 352, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 191}
+{"i": 164, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 192}
+{"i": 180, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 193}
+{"i": 275, "raw": "misdescription", "pred": "misdescription", "how": "exact", "prompt_tokens": 193}
+{"i": 163, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 194}
+{"i": 789, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 195}
+{"i": 158, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 196}
+{"i": 912, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 197}
+{"i": 63, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 198}
+{"i": 361, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 199}
+{"i": 586, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 199}
+{"i": 993, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 201}
+{"i": 871, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 202}
+{"i": 637, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 203}
+{"i": 335, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 205}
+{"i": 160, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 206}
+{"i": 345, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 207}
+{"i": 73, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 209}
+{"i": 169, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 209}
+{"i": 116, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 210}
+{"i": 541, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 211}
+{"i": 302, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 212}
+{"i": 776, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 216}
+{"i": 167, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 218}
+{"i": 315, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 219}
+{"i": 154, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 222}
+{"i": 166, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 222}
+{"i": 828, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 222}
+{"i": 830, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 222}
+{"i": 161, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 224}
+{"i": 305, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 224}
+{"i": 362, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 224}
+{"i": 113, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 226}
+{"i": 692, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 226}
+{"i": 749, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 229}
+{"i": 525, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 230}
+{"i": 652, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 230}
+{"i": 96, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 231}
+{"i": 545, "raw": "clostridium botulinum", "pred": "clostridium botulinum", "how": "exact", "prompt_tokens": 231}
+{"i": 66, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 232}
+{"i": 65, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 233}
+{"i": 762, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 235}
+{"i": 671, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 236}
+{"i": 955, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 236}
+{"i": 882, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 237}
+{"i": 897, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 241}
+{"i": 697, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 242}
+{"i": 92, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 244}
+{"i": 523, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 245}
+{"i": 336, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 246}
+{"i": 388, "raw": "misdescription", "pred": "misdescription", "how": "exact", "prompt_tokens": 246}
+{"i": 427, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 247}
+{"i": 913, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 249}
+{"i": 939, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 250}
+{"i": 761, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 251}
+{"i": 782, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 251}
+{"i": 318, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 252}
+{"i": 493, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 252}
+{"i": 966, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 252}
+{"i": 76, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 253}
+{"i": 156, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 253}
+{"i": 580, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 254}
+{"i": 268, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 256}
+{"i": 71, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 257}
+{"i": 529, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 257}
+{"i": 722, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 257}
+{"i": 99, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 259}
+{"i": 397, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 259}
+{"i": 690, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 259}
+{"i": 896, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 260}
+{"i": 428, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 261}
+{"i": 715, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 261}
+{"i": 775, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 262}
+{"i": 975, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 262}
+{"i": 69, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 263}
+{"i": 588, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 264}
+{"i": 423, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 265}
+{"i": 479, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 266}
+{"i": 597, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 266}
+{"i": 125, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 268}
+{"i": 812, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 268}
+{"i": 911, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 268}
+{"i": 643, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 269}
+{"i": 329, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 270}
+{"i": 530, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 270}
+{"i": 401, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 273}
+{"i": 904, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 278}
+{"i": 834, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 281}
+{"i": 595, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 282}
+{"i": 767, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 282}
+{"i": 724, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 284}
+{"i": 949, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 284}
+{"i": 977, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 285}
+{"i": 566, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 287}
+{"i": 137, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 288}
+{"i": 482, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 288}
+{"i": 678, "raw": "hepatitis A", "pred": "salmonella", "how": "fallback", "prompt_tokens": 288}
+{"i": 110, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 289}
+{"i": 919, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 290}
+{"i": 957, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 292}
+{"i": 980, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 292}
+{"i": 815, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 296}
+{"i": 74, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 298}
+{"i": 103, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 299}
+{"i": 947, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 300}
+{"i": 895, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 303}
+{"i": 750, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 305}
+{"i": 585, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 307}
+{"i": 590, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 308}
+{"i": 238, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 312}
+{"i": 109, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 313}
+{"i": 233, "raw": "misdescription", "pred": "misdescription", "how": "exact", "prompt_tokens": 315}
+{"i": 135, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 319}
+{"i": 280, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 319}
+{"i": 549, "raw": "cyclospora", "pred": "listeria monocytogenes", "how": "fallback", "prompt_tokens": 319}
+{"i": 557, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 319}
+{"i": 403, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 321}
+{"i": 558, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 321}
+{"i": 532, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 322}
+{"i": 765, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 323}
+{"i": 334, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 324}
+{"i": 852, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 324}
+{"i": 926, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 324}
+{"i": 924, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 325}
+{"i": 618, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 327}
+{"i": 355, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 328}
+{"i": 429, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 328}
+{"i": 766, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 328}
+{"i": 257, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 332}
+{"i": 130, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 333}
+{"i": 141, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 333}
+{"i": 579, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 334}
+{"i": 41, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 335}
+{"i": 552, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 336}
+{"i": 70, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 339}
+{"i": 755, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 339}
+{"i": 357, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 340}
+{"i": 455, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 342}
+{"i": 500, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 342}
+{"i": 356, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 343}
+{"i": 128, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 345}
+{"i": 562, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 345}
+{"i": 300, "raw": "glass fragment", "pred": "glass fragment", "how": "exact", "prompt_tokens": 346}
+{"i": 348, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 346}
+{"i": 598, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 348}
+{"i": 630, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 348}
+{"i": 809, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 348}
+{"i": 171, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 352}
+{"i": 310, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 353}
+{"i": 495, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 357}
+{"i": 774, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 360}
+{"i": 212, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 362}
+{"i": 720, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 362}
+{"i": 802, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 364}
+{"i": 288, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 366}
+{"i": 68, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 369}
+{"i": 825, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 369}
+{"i": 392, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 370}
+{"i": 328, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 373}
+{"i": 350, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 374}
+{"i": 472, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 379}
+{"i": 687, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 382}
+{"i": 969, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 383}
+{"i": 517, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 384}
+{"i": 349, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 385}
+{"i": 578, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 385}
+{"i": 376, "raw": "wood fragment", "pred": "metal fragment", "how": "fuzzy", "prompt_tokens": 386}
+{"i": 984, "raw": "norovirus", "pred": "norovirus", "how": "exact", "prompt_tokens": 395}
+{"i": 592, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 400}
+{"i": 936, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 404}
+{"i": 781, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 405}
+{"i": 582, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 410}
+{"i": 281, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 412}
+{"i": 279, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 414}
+{"i": 306, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 414}
+{"i": 509, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 415}
+{"i": 899, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 416}
+{"i": 880, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 417}
+{"i": 151, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 421}
+{"i": 602, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 421}
+{"i": 959, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 423}
+{"i": 276, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 427}
+{"i": 649, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 427}
+{"i": 962, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 427}
+{"i": 516, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 429}
+{"i": 647, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 429}
+{"i": 695, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 429}
+{"i": 267, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 433}
+{"i": 865, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 434}
+{"i": 771, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 436}
+{"i": 132, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 446}
+{"i": 364, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 447}
+{"i": 910, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 449}
+{"i": 683, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 450}
+{"i": 877, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 451}
+{"i": 464, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 455}
+{"i": 784, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 455}
+{"i": 754, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 460}
+{"i": 856, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 460}
+{"i": 605, "raw": "glass fragment", "pred": "glass fragment", "how": "exact", "prompt_tokens": 461}
+{"i": 521, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 465}
+{"i": 716, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 466}
+{"i": 701, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 467}
+{"i": 505, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 468}
+{"i": 604, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 468}
+{"i": 534, "raw": "rubber fragments", "pred": "rubber fragments", "how": "exact", "prompt_tokens": 471}
+{"i": 571, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 471}
+{"i": 907, "raw": "unauthorised substance ethylene oxide", "pred": "unauthorised substance ethylene oxide", "how": "exact", "prompt_tokens": 471}
+{"i": 881, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 477}
+{"i": 497, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 481}
+{"i": 147, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 485}
+{"i": 379, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 490}
+{"i": 628, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 493}
+{"i": 214, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 500}
+{"i": 770, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 503}
+{"i": 640, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 504}
+{"i": 626, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 507}
+{"i": 635, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 512}
+{"i": 317, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 513}
+{"i": 906, "raw": "unauthorised substance ethylene oxide", "pred": "unauthorised substance ethylene oxide", "how": "exact", "prompt_tokens": 518}
+{"i": 514, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 519}
+{"i": 227, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 522}
+{"i": 833, "raw": "unauthorised substance ethylene oxide", "pred": "unauthorised substance ethylene oxide", "how": "exact", "prompt_tokens": 528}
+{"i": 682, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 529}
+{"i": 344, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 530}
+{"i": 546, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 532}
+{"i": 405, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 533}
+{"i": 542, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 534}
+{"i": 612, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 537}
+{"i": 624, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 539}
+{"i": 654, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 543}
+{"i": 369, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 546}
+{"i": 485, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 547}
+{"i": 987, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 547}
+{"i": 559, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 549}
+{"i": 676, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 552}
+{"i": 333, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 559}
+{"i": 284, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 562}
+{"i": 468, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 570}
+{"i": 799, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 571}
+{"i": 885, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 571}
+{"i": 925, "raw": "unauthorised substance ethylene oxide", "pred": "unauthorised substance ethylene oxide", "how": "exact", "prompt_tokens": 572}
+{"i": 402, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 573}
+{"i": 351, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 584}
+{"i": 780, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 584}
+{"i": 490, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 588}
+{"i": 932, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 601}
+{"i": 610, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 603}
+{"i": 864, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 604}
+{"i": 124, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 605}
+{"i": 823, "raw": "unauthorised substance ethylene oxide", "pred": "unauthorised substance ethylene oxide", "how": "exact", "prompt_tokens": 605}
+{"i": 596, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 607}
+{"i": 162, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 616}
+{"i": 927, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 635}
+{"i": 89, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 638}
+{"i": 187, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 642}
+{"i": 441, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 646}
+{"i": 226, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 647}
+{"i": 806, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 648}
+{"i": 346, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 652}
+{"i": 437, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 655}
+{"i": 389, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 671}
+{"i": 67, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 673}
+{"i": 225, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 676}
+{"i": 854, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 678}
+{"i": 115, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 680}
+{"i": 946, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 680}
+{"i": 790, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 696}
+{"i": 499, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 715}
+{"i": 522, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 715}
+{"i": 727, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 717}
+{"i": 210, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 722}
+{"i": 436, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 722}
+{"i": 165, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 727}
+{"i": 510, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 732}
+{"i": 208, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 733}
+{"i": 673, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 734}
+{"i": 675, "raw": "other not classified biological hazards", "pred": "other not classified biological hazards", "how": "exact", "prompt_tokens": 750}
+{"i": 338, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 752}
+{"i": 873, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 762}
+{"i": 763, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 763}
+{"i": 270, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 785}
+{"i": 444, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 795}
+{"i": 641, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 795}
+{"i": 594, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 804}
+{"i": 689, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 815}
+{"i": 400, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 826}
+{"i": 609, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 827}
+{"i": 914, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 838}
+{"i": 526, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 845}
+{"i": 77, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 854}
+{"i": 996, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 856}
+{"i": 879, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 869}
+{"i": 905, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 869}
+{"i": 424, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 875}
+{"i": 627, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 883}
+{"i": 189, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 897}
+{"i": 574, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 899}
+{"i": 408, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 902}
+{"i": 395, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 905}
+{"i": 410, "raw": "other", "pred": "other", "how": "exact", "prompt_tokens": 909}
+{"i": 418, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 916}
+{"i": 732, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 926}
+{"i": 797, "raw": "glass fragment", "pred": "glass fragment", "how": "exact", "prompt_tokens": 929}
+{"i": 480, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 931}
+{"i": 528, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 937}
+{"i": 465, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 944}
+{"i": 378, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 945}
+{"i": 608, "raw": "unauthorised import", "pred": "unauthorised import", "how": "exact", "prompt_tokens": 946}
+{"i": 619, "raw": "glass fragment", "pred": "glass fragment", "how": "exact", "prompt_tokens": 948}
+{"i": 43, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 962}
+{"i": 463, "raw": "glass fragment", "pred": "glass fragment", "how": "exact", "prompt_tokens": 971}
+{"i": 855, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 977}
+{"i": 354, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 978}
+{"i": 922, "raw": "unauthorised substance ethylene oxide", "pred": "unauthorised substance ethylene oxide", "how": "exact", "prompt_tokens": 985}
+{"i": 83, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 992}
+{"i": 569, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 995}
+{"i": 938, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 998}
+{"i": 555, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 1000}
+{"i": 796, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1006}
+{"i": 134, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1011}
+{"i": 316, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1017}
+{"i": 122, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1024}
+{"i": 941, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1029}
+{"i": 680, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1031}
+{"i": 425, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1033}
+{"i": 91, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 1037}
+{"i": 859, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 1037}
+{"i": 735, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1044}
+{"i": 496, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1049}
+{"i": 575, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 1051}
+{"i": 615, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1051}
+{"i": 462, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 1060}
+{"i": 283, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1062}
+{"i": 342, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1068}
+{"i": 665, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1068}
+{"i": 805, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1068}
+{"i": 950, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1068}
+{"i": 32, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1071}
+{"i": 185, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 1071}
+{"i": 209, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 1071}
+{"i": 33, "raw": "undeclared additive", "pred": "undeclared additive", "how": "exact", "prompt_tokens": 1083}
+{"i": 544, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1083}
+{"i": 404, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1092}
+{"i": 728, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1096}
+{"i": 453, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1103}
+{"i": 446, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 1108}
+{"i": 170, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1109}
+{"i": 294, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1114}
+{"i": 889, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1114}
+{"i": 848, "raw": "almond", "pred": "almond", "how": "exact", "prompt_tokens": 1120}
+{"i": 339, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1131}
+{"i": 822, "raw": "other", "pred": "other", "how": "exact", "prompt_tokens": 1139}
+{"i": 821, "raw": "almond", "pred": "almond", "how": "exact", "prompt_tokens": 1144}
+{"i": 953, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1158}
+{"i": 518, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1163}
+{"i": 644, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1163}
+{"i": 138, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1167}
+{"i": 730, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1170}
+{"i": 817, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1181}
+{"i": 221, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1187}
+{"i": 653, "raw": "rubber fragments", "pred": "rubber fragments", "how": "exact", "prompt_tokens": 1187}
+{"i": 745, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1188}
+{"i": 663, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1189}
+{"i": 743, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1193}
+{"i": 942, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1201}
+{"i": 798, "raw": "glass fragment", "pred": "glass fragment", "how": "exact", "prompt_tokens": 1205}
+{"i": 707, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1207}
+{"i": 314, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1224}
+{"i": 954, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1224}
+{"i": 422, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1232}
+{"i": 246, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1236}
+{"i": 216, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1237}
+{"i": 298, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1237}
+{"i": 929, "raw": "sesame seeds and products thereof", "pred": "sesame seeds and products thereof", "how": "exact", "prompt_tokens": 1248}
+{"i": 443, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1249}
+{"i": 146, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1251}
+{"i": 664, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1252}
+{"i": 95, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1258}
+{"i": 445, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 1258}
+{"i": 930, "raw": "sulphates/sulphites", "pred": "sulphates/sulphites", "how": "exact", "prompt_tokens": 1259}
+{"i": 203, "raw": "sesame seeds and products thereof", "pred": "sesame seeds and products thereof", "how": "exact", "prompt_tokens": 1261}
+{"i": 19, "raw": "incorrect use by dates", "pred": "incorrect use by dates", "how": "exact", "prompt_tokens": 1265}
+{"i": 723, "raw": "pecan nut", "pred": "pecan nut", "how": "exact", "prompt_tokens": 1267}
+{"i": 756, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 1268}
+{"i": 893, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1268}
+{"i": 642, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 1270}
+{"i": 863, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1272}
+{"i": 991, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1275}
+{"i": 330, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1277}
+{"i": 399, "raw": "hazelnut", "pred": "salmonella", "how": "fallback", "prompt_tokens": 1277}
+{"i": 380, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1279}
+{"i": 536, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1282}
+{"i": 543, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1284}
+{"i": 990, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1286}
+{"i": 248, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1287}
+{"i": 625, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1288}
+{"i": 384, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1292}
+{"i": 937, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 1293}
+{"i": 607, "raw": "spoilage", "pred": "spoilage", "how": "exact", "prompt_tokens": 1294}
+{"i": 269, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1295}
+{"i": 174, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1296}
+{"i": 538, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1298}
+{"i": 958, "raw": "sulphates/sulphites", "pred": "sulphates/sulphites", "how": "exact", "prompt_tokens": 1304}
+{"i": 573, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 1314}
+{"i": 486, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1316}
+{"i": 266, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1320}
+{"i": 655, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1320}
+{"i": 475, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1323}
+{"i": 570, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1323}
+{"i": 614, "raw": "walnut", "pred": "walnut", "how": "exact", "prompt_tokens": 1325}
+{"i": 981, "raw": "cereals containing gluten and products thereof, eggs and products thereof", "pred": "cereals containing gluten and products thereof", "how": "fuzzy", "prompt_tokens": 1326}
+{"i": 457, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1334}
+{"i": 576, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1334}
+{"i": 527, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1338}
+{"i": 837, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1347}
+{"i": 808, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 1349}
+{"i": 341, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1354}
+{"i": 504, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1360}
+{"i": 836, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1363}
+{"i": 476, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1367}
+{"i": 360, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1369}
+{"i": 878, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1372}
+{"i": 688, "raw": "moulds", "pred": "moulds", "how": "exact", "prompt_tokens": 1376}
+{"i": 832, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1378}
+{"i": 583, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1379}
+{"i": 199, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1380}
+{"i": 659, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1386}
+{"i": 204, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 1388}
+{"i": 489, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1389}
+{"i": 634, "raw": "almond", "pred": "almond", "how": "exact", "prompt_tokens": 1395}
+{"i": 908, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1402}
+{"i": 876, "raw": "sesame seeds and products thereof", "pred": "sesame seeds and products thereof", "how": "exact", "prompt_tokens": 1404}
+{"i": 760, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1414}
+{"i": 591, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1418}
+{"i": 261, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1425}
+{"i": 469, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1428}
+{"i": 835, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 1429}
+{"i": 738, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1431}
+{"i": 768, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1433}
+{"i": 985, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1435}
+{"i": 785, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1439}
+{"i": 867, "raw": "insufficient labelling/documentation", "pred": "insufficient labelling/documentation", "how": "exact", "prompt_tokens": 1444}
+{"i": 440, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1451}
+{"i": 347, "raw": "misdescription", "pred": "misdescription", "how": "exact", "prompt_tokens": 1456}
+{"i": 793, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 1457}
+{"i": 56, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 1465}
+{"i": 931, "raw": "unauthorised substance ethylene oxide", "pred": "unauthorised substance ethylene oxide", "how": "exact", "prompt_tokens": 1466}
+{"i": 321, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1467}
+{"i": 386, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 1468}
+{"i": 153, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1471}
+{"i": 951, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1472}
+{"i": 117, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1477}
+{"i": 196, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1485}
+{"i": 508, "raw": "crustaceans and products thereof", "pred": "crustaceans and products thereof", "how": "exact", "prompt_tokens": 1493}
+{"i": 311, "raw": "rubber fragments", "pred": "rubber fragments", "how": "exact", "prompt_tokens": 1494}
+{"i": 506, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1494}
+{"i": 972, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1496}
+{"i": 48, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 1500}
+{"i": 414, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1504}
+{"i": 786, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 1509}
+{"i": 719, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1512}
+{"i": 417, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1520}
+{"i": 47, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1524}
+{"i": 494, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1533}
+{"i": 611, "raw": "walnut", "pred": "walnut", "how": "exact", "prompt_tokens": 1539}
+{"i": 622, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1542}
+{"i": 407, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1545}
+{"i": 629, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1545}
+{"i": 713, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1547}
+{"i": 435, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 1548}
+{"i": 301, "raw": "walnut", "pred": "walnut", "how": "exact", "prompt_tokens": 1557}
+{"i": 426, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1560}
+{"i": 430, "raw": "other", "pred": "other", "how": "exact", "prompt_tokens": 1562}
+{"i": 383, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 1568}
+{"i": 282, "raw": "bone fragment", "pred": "bone fragment", "how": "exact", "prompt_tokens": 1573}
+{"i": 34, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1574}
+{"i": 736, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 1574}
+{"i": 491, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1582}
+{"i": 963, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 1586}
+{"i": 577, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1591}
+{"i": 820, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 1600}
+{"i": 396, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1602}
+{"i": 434, "raw": "walnut", "pred": "walnut", "how": "exact", "prompt_tokens": 1603}
+{"i": 467, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1612}
+{"i": 11, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1614}
+{"i": 589, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1618}
+{"i": 432, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1622}
+{"i": 478, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 1622}
+{"i": 662, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1623}
+{"i": 456, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1624}
+{"i": 382, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1628}
+{"i": 560, "raw": "microbiological contamination", "pred": "microbiological contamination", "how": "exact", "prompt_tokens": 1630}
+{"i": 670, "raw": "sesame seeds and products thereof", "pred": "sesame seeds and products thereof", "how": "exact", "prompt_tokens": 1630}
+{"i": 127, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1643}
+{"i": 412, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 1645}
+{"i": 326, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1649}
+{"i": 838, "raw": "glass fragment", "pred": "glass fragment", "how": "exact", "prompt_tokens": 1650}
+{"i": 22, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1663}
+{"i": 556, "raw": "crustaceans and products thereof", "pred": "crustaceans and products thereof", "how": "exact", "prompt_tokens": 1664}
+{"i": 918, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1666}
+{"i": 759, "raw": "bone fragment", "pred": "bone fragment", "how": "exact", "prompt_tokens": 1668}
+{"i": 262, "raw": "mustard and products thereof", "pred": "mustard and products thereof", "how": "exact", "prompt_tokens": 1672}
+{"i": 123, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1673}
+{"i": 390, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 1674}
+{"i": 779, "raw": "walnut", "pred": "walnut", "how": "exact", "prompt_tokens": 1676}
+{"i": 903, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1689}
+{"i": 323, "raw": "sulphates/sulphites", "pred": "sulphates/sulphites", "how": "exact", "prompt_tokens": 1690}
+{"i": 1, "raw": "listeria spp", "pred": "listeria spp", "how": "exact", "prompt_tokens": 1692}
+{"i": 2, "raw": "listeria spp", "pred": "listeria spp", "how": "exact", "prompt_tokens": 1692}
+{"i": 547, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1696}
+{"i": 264, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 1702}
+{"i": 967, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1709}
+{"i": 15, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1725}
+{"i": 251, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 1728}
+{"i": 202, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1739}
+{"i": 191, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 1743}
+{"i": 421, "raw": "crustaceans and products thereof", "pred": "crustaceans and products thereof", "how": "exact", "prompt_tokens": 1745}
+{"i": 377, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1749}
+{"i": 507, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 1759}
+{"i": 923, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 1766}
+{"i": 613, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1767}
+{"i": 861, "raw": "hazelnut", "pred": "hazelnut", "how": "exact", "prompt_tokens": 1772}
+{"i": 6, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1776}
+{"i": 375, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1779}
+{"i": 811, "raw": "undeclared constituent", "pred": "undeclared constituent", "how": "exact", "prompt_tokens": 1785}
+{"i": 712, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1787}
+{"i": 481, "raw": "clostridium botulinum", "pred": "clostridium botulinum", "how": "exact", "prompt_tokens": 1788}
+{"i": 829, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1802}
+{"i": 57, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1804}
+{"i": 512, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1805}
+{"i": 324, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1807}
+{"i": 657, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1807}
+{"i": 90, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1816}
+{"i": 322, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1816}
+{"i": 0, "raw": "listeria spp", "pred": "listeria spp", "how": "exact", "prompt_tokens": 1832}
+{"i": 150, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1834}
+{"i": 686, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1834}
+{"i": 974, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 1840}
+{"i": 198, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1851}
+{"i": 679, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1854}
+{"i": 748, "raw": "nut", "pred": "nuts", "how": "fuzzy", "prompt_tokens": 1854}
+{"i": 290, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1855}
+{"i": 256, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1859}
+{"i": 681, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 1859}
+{"i": 217, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1861}
+{"i": 372, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1872}
+{"i": 188, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1877}
+{"i": 200, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1877}
+{"i": 273, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 1878}
+{"i": 61, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1879}
+{"i": 295, "raw": "insects", "pred": "insects", "how": "exact", "prompt_tokens": 1882}
+{"i": 661, "raw": "almond", "pred": "almond", "how": "exact", "prompt_tokens": 1885}
+{"i": 483, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 1888}
+{"i": 215, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1890}
+{"i": 983, "raw": "cronobacter spp", "pred": "cronobacter spp", "how": "exact", "prompt_tokens": 1896}
+{"i": 568, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1904}
+{"i": 337, "raw": "almond", "pred": "almond", "how": "exact", "prompt_tokens": 1907}
+{"i": 487, "raw": "nuts and sulphites", "pred": "sulphur dioxide and sulphites", "how": "fuzzy", "prompt_tokens": 1910}
+{"i": 120, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 1918}
+{"i": 772, "raw": "crustaceans and products thereof", "pred": "crustaceans and products thereof", "how": "exact", "prompt_tokens": 1923}
+{"i": 363, "raw": "crustaceans and products thereof", "pred": "crustaceans and products thereof", "how": "exact", "prompt_tokens": 1927}
+{"i": 718, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1934}
+{"i": 921, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 1939}
+{"i": 303, "raw": "undeclared allergens", "pred": "salmonella", "how": "fallback", "prompt_tokens": 1943}
+{"i": 118, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 1945}
+{"i": 631, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 1946}
+{"i": 461, "raw": "undeclared constituent", "pred": "undeclared constituent", "how": "exact", "prompt_tokens": 1954}
+{"i": 277, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 1957}
+{"i": 320, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 1960}
+{"i": 387, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1960}
+{"i": 553, "raw": "poor hygienic state", "pred": "poor hygienic state", "how": "exact", "prompt_tokens": 1967}
+{"i": 291, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 1969}
+{"i": 956, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1982}
+{"i": 51, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 1998}
+{"i": 696, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 2006}
+{"i": 114, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 2007}
+{"i": 502, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 2015}
+{"i": 888, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 2027}
+{"i": 218, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 2031}
+{"i": 98, "raw": "undeclared milk and wheat", "pred": "plastic fragment", "how": "fallback", "prompt_tokens": 2036}
+{"i": 474, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 2044}
+{"i": 554, "raw": "mustard and products thereof", "pred": "mustard and products thereof", "how": "exact", "prompt_tokens": 2046}
+{"i": 27, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 2053}
+{"i": 223, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 2056}
+{"i": 104, "raw": "glass fragment", "pred": "glass fragment", "how": "exact", "prompt_tokens": 2063}
+{"i": 289, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 2068}
+{"i": 86, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 2074}
+{"i": 236, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 2079}
+{"i": 471, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2082}
+{"i": 252, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 2091}
+{"i": 850, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2097}
+{"i": 788, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 2098}
+{"i": 656, "raw": "insufficient labelling/documentation", "pred": "insufficient labelling/documentation", "how": "exact", "prompt_tokens": 2104}
+{"i": 752, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 2104}
+{"i": 979, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2106}
+{"i": 447, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 2110}
+{"i": 531, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 2117}
+{"i": 860, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 2128}
+{"i": 851, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 2134}
+{"i": 450, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 2135}
+{"i": 791, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 2164}
+{"i": 179, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 2166}
+{"i": 373, "raw": "incorrect labeling", "pred": "incorrect labeling", "how": "exact", "prompt_tokens": 2166}
+{"i": 145, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 2181}
+{"i": 206, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2194}
+{"i": 255, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 2194}
+{"i": 819, "raw": "moulds", "pred": "moulds", "how": "exact", "prompt_tokens": 2198}
+{"i": 297, "raw": "mustard and products thereof", "pred": "mustard and products thereof", "how": "exact", "prompt_tokens": 2209}
+{"i": 677, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 2211}
+{"i": 16, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 2223}
+{"i": 358, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 2223}
+{"i": 800, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 2223}
+{"i": 550, "raw": "glass fragment", "pred": "glass fragment", "how": "exact", "prompt_tokens": 2227}
+{"i": 777, "raw": "celery and products thereof", "pred": "celery and products thereof", "how": "exact", "prompt_tokens": 2227}
+{"i": 94, "raw": "undeclared additive", "pred": "undeclared additive", "how": "exact", "prompt_tokens": 2228}
+{"i": 945, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 2232}
+{"i": 778, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 2234}
+{"i": 813, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 2235}
+{"i": 803, "raw": "mustard and products thereof", "pred": "mustard and products thereof", "how": "exact", "prompt_tokens": 2238}
+{"i": 181, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 2242}
+{"i": 874, "raw": "hazelnut", "pred": "hazelnut", "how": "exact", "prompt_tokens": 2247}
+{"i": 60, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 2249}
+{"i": 119, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 2250}
+{"i": 703, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 2258}
+{"i": 831, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 2260}
+{"i": 741, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 2266}
+{"i": 451, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 2271}
+{"i": 840, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 2274}
+{"i": 792, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2292}
+{"i": 75, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 2294}
+{"i": 862, "raw": "clostridium botulinum", "pred": "clostridium botulinum", "how": "exact", "prompt_tokens": 2295}
+{"i": 658, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 2323}
+{"i": 891, "raw": "sesame seeds and products thereof", "pred": "sesame seeds and products thereof", "how": "exact", "prompt_tokens": 2325}
+{"i": 413, "raw": "insufficient labelling/documentation", "pred": "insufficient labelling/documentation", "how": "exact", "prompt_tokens": 2331}
+{"i": 293, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 2333}
+{"i": 253, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 2339}
+{"i": 36, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2355}
+{"i": 845, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 2356}
+{"i": 717, "raw": "fish and products thereof", "pred": "fish and products thereof", "how": "exact", "prompt_tokens": 2367}
+{"i": 26, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 2370}
+{"i": 394, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 2374}
+{"i": 757, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 2375}
+{"i": 567, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 2376}
+{"i": 244, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 2391}
+{"i": 159, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2404}
+{"i": 278, "raw": "mustard and products thereof", "pred": "mustard and products thereof", "how": "exact", "prompt_tokens": 2407}
+{"i": 729, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 2412}
+{"i": 933, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 2420}
+{"i": 433, "raw": "incorrect labeling", "pred": "incorrect labeling", "how": "exact", "prompt_tokens": 2433}
+{"i": 38, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 2435}
+{"i": 231, "raw": "glass fragment", "pred": "glass fragment", "how": "exact", "prompt_tokens": 2435}
+{"i": 327, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2448}
+{"i": 40, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 2449}
+{"i": 691, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 2474}
+{"i": 794, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 2477}
+{"i": 668, "raw": "other not classified", "pred": "other not classified", "how": "exact", "prompt_tokens": 2487}
+{"i": 143, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 2498}
+{"i": 239, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 2501}
+{"i": 419, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 2516}
+{"i": 136, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2519}
+{"i": 54, "raw": "undeclared additive", "pred": "undeclared additive", "how": "exact", "prompt_tokens": 2538}
+{"i": 646, "raw": "bone fragment", "pred": "bone fragment", "how": "exact", "prompt_tokens": 2559}
+{"i": 442, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2582}
+{"i": 843, "raw": "pistachio nut", "pred": "pistachio nut", "how": "exact", "prompt_tokens": 2584}
+{"i": 37, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 2595}
+{"i": 184, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 2610}
+{"i": 149, "raw": "undeclared constituent", "pred": "undeclared constituent", "how": "exact", "prompt_tokens": 2614}
+{"i": 101, "raw": "incorrect labeling", "pred": "incorrect labeling", "how": "exact", "prompt_tokens": 2619}
+{"i": 705, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2624}
+{"i": 3, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 2641}
+{"i": 12, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 2645}
+{"i": 742, "raw": "cashew", "pred": "cashew", "how": "exact", "prompt_tokens": 2653}
+{"i": 454, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 2654}
+{"i": 650, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 2655}
+{"i": 177, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 2660}
+{"i": 111, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2661}
+{"i": 869, "raw": "cashew", "pred": "cashew", "how": "exact", "prompt_tokens": 2670}
+{"i": 176, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 2679}
+{"i": 106, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 2692}
+{"i": 620, "raw": "cashew", "pred": "cashew", "how": "exact", "prompt_tokens": 2697}
+{"i": 220, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 2702}
+{"i": 129, "raw": "poor hygienic state", "pred": "poor hygienic state", "how": "exact", "prompt_tokens": 2703}
+{"i": 30, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 2707}
+{"i": 617, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2712}
+{"i": 731, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2733}
+{"i": 9, "raw": "toxin", "pred": "toxin", "how": "exact", "prompt_tokens": 2736}
+{"i": 992, "raw": "pea protein and products thereof", "pred": "peanuts and products thereof", "how": "fuzzy", "prompt_tokens": 2740}
+{"i": 886, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 2743}
+{"i": 746, "raw": "clostridium botulinum", "pred": "clostridium botulinum", "how": "exact", "prompt_tokens": 2772}
+{"i": 739, "raw": "mustard and products thereof", "pred": "mustard and products thereof", "how": "exact", "prompt_tokens": 2776}
+{"i": 367, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 2777}
+{"i": 940, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 2777}
+{"i": 868, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2780}
+{"i": 393, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 2784}
+{"i": 846, "raw": "fish and products thereof", "pred": "fish and products thereof", "how": "exact", "prompt_tokens": 2790}
+{"i": 725, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 2798}
+{"i": 866, "raw": "enteroviruses", "pred": "enteroviruses", "how": "exact", "prompt_tokens": 2811}
+{"i": 901, "raw": "staphylococcus", "pred": "staphylococcus", "how": "exact", "prompt_tokens": 2827}
+{"i": 79, "raw": "almond", "pred": "almond", "how": "exact", "prompt_tokens": 2831}
+{"i": 93, "raw": "other not classified", "pred": "other not classified", "how": "exact", "prompt_tokens": 2846}
+{"i": 711, "raw": "incorrect labeling", "pred": "incorrect labeling", "how": "exact", "prompt_tokens": 2857}
+{"i": 370, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2860}
+{"i": 477, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 2872}
+{"i": 374, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 2883}
+{"i": 740, "raw": "incorrect labeling", "pred": "incorrect labeling", "how": "exact", "prompt_tokens": 2883}
+{"i": 172, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 2899}
+{"i": 229, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 2899}
+{"i": 584, "raw": "mustard and products thereof", "pred": "mustard and products thereof", "how": "exact", "prompt_tokens": 2899}
+{"i": 704, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 2912}
+{"i": 152, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 2920}
+{"i": 511, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 2925}
+{"i": 660, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2925}
+{"i": 155, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 2932}
+{"i": 148, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2943}
+{"i": 564, "raw": "glass fragment", "pred": "glass fragment", "how": "exact", "prompt_tokens": 2956}
+{"i": 470, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 2966}
+{"i": 600, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 2972}
+{"i": 920, "raw": "clostridium botulinum", "pred": "clostridium botulinum", "how": "exact", "prompt_tokens": 2986}
+{"i": 601, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 2990}
+{"i": 515, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 2999}
+{"i": 639, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 3006}
+{"i": 758, "raw": "cashew", "pred": "cashew", "how": "exact", "prompt_tokens": 3012}
+{"i": 84, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 3020}
+{"i": 133, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 3030}
+{"i": 565, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 3038}
+{"i": 669, "raw": "cashew", "pred": "cashew", "how": "exact", "prompt_tokens": 3052}
+{"i": 667, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 3078}
+{"i": 371, "raw": "heavy metals", "pred": "heavy metals", "how": "exact", "prompt_tokens": 3087}
+{"i": 59, "raw": "microbiological contamination", "pred": "microbiological contamination", "how": "exact", "prompt_tokens": 3098}
+{"i": 887, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 3140}
+{"i": 82, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 3152}
+{"i": 140, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 3180}
+{"i": 319, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 3180}
+{"i": 190, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 3192}
+{"i": 50, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 3193}
+{"i": 100, "raw": "chemical", "pred": "chemical", "how": "exact", "prompt_tokens": 3202}
+{"i": 943, "raw": "insects", "pred": "insects", "how": "exact", "prompt_tokens": 3205}
+{"i": 299, "raw": "insects", "pred": "insects", "how": "exact", "prompt_tokens": 3214}
+{"i": 8, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 3217}
+{"i": 537, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 3221}
+{"i": 224, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 3228}
+{"i": 21, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 3230}
+{"i": 385, "raw": "almond", "pred": "almond", "how": "exact", "prompt_tokens": 3231}
+{"i": 183, "raw": "poor hygienic state", "pred": "poor hygienic state", "how": "exact", "prompt_tokens": 3235}
+{"i": 884, "raw": "cashew", "pred": "cashew", "how": "exact", "prompt_tokens": 3270}
+{"i": 25, "raw": "other not classified hazards for foreign bodies", "pred": "other not classified hazards for foreign bodies", "how": "exact", "prompt_tokens": 3271}
+{"i": 839, "raw": "unauthorised substance ethylene oxide", "pred": "unauthorised substance ethylene oxide", "how": "exact", "prompt_tokens": 3308}
+{"i": 438, "raw": "moulds", "pred": "moulds", "how": "exact", "prompt_tokens": 3318}
+{"i": 535, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 3319}
+{"i": 870, "raw": "moulds", "pred": "moulds", "how": "exact", "prompt_tokens": 3325}
+{"i": 7, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 3326}
+{"i": 810, "raw": "moulds", "pred": "moulds", "how": "exact", "prompt_tokens": 3340}
+{"i": 39, "raw": "celery and products thereof", "pred": "celery and products thereof", "how": "exact", "prompt_tokens": 3350}
+{"i": 978, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 3358}
+{"i": 368, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 3374}
+{"i": 902, "raw": "heavy metals", "pred": "heavy metals", "how": "exact", "prompt_tokens": 3387}
+{"i": 259, "raw": "stones", "pred": "stones", "how": "exact", "prompt_tokens": 3413}
+{"i": 274, "raw": "unauthorised colour sudan 4", "pred": "unauthorised colour sudan 4", "how": "exact", "prompt_tokens": 3416}
+{"i": 53, "raw": "bacillus spp.", "pred": "bacillus spp.", "how": "fuzzy", "prompt_tokens": 3451}
+{"i": 747, "raw": "cashew", "pred": "cashew", "how": "exact", "prompt_tokens": 3467}
+{"i": 970, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 3469}
+{"i": 561, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 3484}
+{"i": 994, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 3490}
+{"i": 452, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 3495}
+{"i": 540, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 3510}
+{"i": 193, "raw": "undeclared constituent", "pred": "undeclared constituent", "how": "exact", "prompt_tokens": 3543}
+{"i": 182, "raw": "nuts", "pred": "nuts", "how": "exact", "prompt_tokens": 3557}
+{"i": 795, "raw": "undeclared constituent", "pred": "undeclared constituent", "how": "exact", "prompt_tokens": 3557}
+{"i": 46, "raw": "incorrect labeling", "pred": "incorrect labeling", "how": "exact", "prompt_tokens": 3571}
+{"i": 13, "raw": "glass fragment", "pred": "glass fragment", "how": "exact", "prompt_tokens": 3578}
+{"i": 332, "raw": "undeclared constituent", "pred": "undeclared constituent", "how": "exact", "prompt_tokens": 3612}
+{"i": 973, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 3631}
+{"i": 42, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 3632}
+{"i": 721, "raw": "escherichia coli", "pred": "escherichia coli", "how": "exact", "prompt_tokens": 3648}
+{"i": 366, "raw": "crustaceans and products thereof", "pred": "crustaceans and products thereof", "how": "exact", "prompt_tokens": 3656}
+{"i": 513, "raw": "heavy metals", "pred": "heavy metals", "how": "exact", "prompt_tokens": 3659}
+{"i": 340, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 3660}
+{"i": 616, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 3680}
+{"i": 875, "raw": "peanuts and products thereof", "pred": "peanuts and products thereof", "how": "exact", "prompt_tokens": 3684}
+{"i": 31, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 3685}
+{"i": 235, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 3704}
+{"i": 20, "raw": "glass fragment", "pred": "glass fragment", "how": "exact", "prompt_tokens": 3777}
+{"i": 186, "raw": "insects", "pred": "insects", "how": "exact", "prompt_tokens": 3786}
+{"i": 898, "raw": "Aflatoxin", "pred": "Aflatoxin", "how": "exact", "prompt_tokens": 3788}
+{"i": 72, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 3799}
+{"i": 995, "raw": "alkaloids", "pred": "alkaloids", "how": "exact", "prompt_tokens": 3813}
+{"i": 473, "raw": "crustaceans and products thereof", "pred": "crustaceans and products thereof", "how": "exact", "prompt_tokens": 3822}
+{"i": 948, "raw": "undeclared constituent", "pred": "undeclared constituent", "how": "exact", "prompt_tokens": 3830}
+{"i": 814, "raw": "fish and products thereof", "pred": "fish and products thereof", "how": "exact", "prompt_tokens": 3838}
+{"i": 960, "raw": "norovirus", "pred": "norovirus", "how": "exact", "prompt_tokens": 3908}
+{"i": 807, "raw": "other not classified", "pred": "other not classified", "how": "exact", "prompt_tokens": 3916}
+{"i": 398, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 3924}
+{"i": 391, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 3926}
+{"i": 416, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 3937}
+{"i": 80, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 3941}
+{"i": 254, "raw": "other", "pred": "other", "how": "exact", "prompt_tokens": 3977}
+{"i": 826, "raw": "other", "pred": "other", "how": "exact", "prompt_tokens": 3989}
+{"i": 411, "raw": "incorrect use by dates", "pred": "incorrect use by dates", "how": "exact", "prompt_tokens": 3999}
+{"i": 144, "raw": "other", "pred": "other", "how": "exact", "prompt_tokens": 4008}
+{"i": 192, "raw": "undeclared constituent", "pred": "undeclared constituent", "how": "exact", "prompt_tokens": 4008}
+{"i": 308, "raw": "metal fragment", "pred": "metal fragment", "how": "exact", "prompt_tokens": 4042}
+{"i": 744, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 4044}
+{"i": 466, "raw": "Aflatoxin", "pred": "Aflatoxin", "how": "exact", "prompt_tokens": 4047}
+{"i": 685, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 4054}
+{"i": 24, "raw": "insects", "pred": "insects", "how": "exact", "prompt_tokens": 4070}
+{"i": 62, "raw": "rubber fragments", "pred": "rubber fragments", "how": "exact", "prompt_tokens": 4073}
+{"i": 674, "raw": "paralytic shellfish poisoning (psp) toxins", "pred": "paralytic shellfish poisoning (psp) toxins", "how": "exact", "prompt_tokens": 4082}
+{"i": 304, "raw": "other not classified", "pred": "other not classified", "how": "exact", "prompt_tokens": 4094}
+{"i": 406, "raw": "spoilage", "pred": "spoilage", "how": "exact", "prompt_tokens": 4108}
+{"i": 307, "raw": "soybeans and products thereof", "pred": "soybeans and products thereof", "how": "exact", "prompt_tokens": 4115}
+{"i": 201, "raw": "undeclared constituent", "pred": "undeclared constituent", "how": "exact", "prompt_tokens": 4158}
+{"i": 890, "raw": "crustaceans and products thereof", "pred": "crustaceans and products thereof", "how": "exact", "prompt_tokens": 4163}
+{"i": 265, "raw": "undeclared constituent", "pred": "undeclared constituent", "how": "exact", "prompt_tokens": 4183}
+{"i": 272, "raw": "eggs and products thereof", "pred": "eggs and products thereof", "how": "exact", "prompt_tokens": 4232}
+{"i": 312, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 4232}
+{"i": 633, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 4241}
+{"i": 97, "raw": "poor or insufficient controls", "pred": "poor or insufficient controls", "how": "exact", "prompt_tokens": 4243}
+{"i": 211, "raw": "sulphur dioxide", "pred": "sulphur dioxide", "how": "exact", "prompt_tokens": 4250}
+{"i": 964, "raw": "norovirus", "pred": "norovirus", "how": "exact", "prompt_tokens": 4251}
+{"i": 672, "raw": "vibrio parahaemolyticus", "pred": "clostridium botulinum", "how": "fallback", "prompt_tokens": 4272}
+{"i": 587, "raw": "heavy metals", "pred": "heavy metals", "how": "exact", "prompt_tokens": 4293}
+{"i": 988, "raw": "unauthorised substance sildenafil", "pred": "unauthorised substance sildenafil", "how": "exact", "prompt_tokens": 4297}
+{"i": 982, "raw": "norovirus", "pred": "norovirus", "how": "exact", "prompt_tokens": 4301}
+{"i": 4, "raw": "taste disturbance", "pred": "taste disturbance", "how": "exact", "prompt_tokens": 4307}
+{"i": 131, "raw": "undeclared additive", "pred": "undeclared additive", "how": "exact", "prompt_tokens": 4333}
+{"i": 142, "raw": "undeclared additive", "pred": "undeclared additive", "how": "exact", "prompt_tokens": 4333}
+{"i": 213, "raw": "spoilage", "pred": "spoilage", "how": "exact", "prompt_tokens": 4359}
+{"i": 250, "raw": "celery and products thereof", "pred": "celery and products thereof", "how": "exact", "prompt_tokens": 4360}
+{"i": 484, "raw": "salmonella", "pred": "salmonella", "how": "exact", "prompt_tokens": 4380}
+{"i": 551, "raw": "insects", "pred": "insects", "how": "exact", "prompt_tokens": 4386}
+{"i": 645, "raw": "insufficient labelling/documentation", "pred": "insufficient labelling/documentation", "how": "exact", "prompt_tokens": 4388}
+{"i": 78, "raw": "listeria monocytogenes", "pred": "listeria monocytogenes", "how": "exact", "prompt_tokens": 4390}
+{"i": 260, "raw": "staphylococcus", "pred": "staphylococcus", "how": "exact", "prompt_tokens": 4393}
+{"i": 651, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 4401}
+{"i": 971, "raw": "virus", "pred": "virus", "how": "exact", "prompt_tokens": 4401}
+{"i": 636, "raw": "", "pred": "milk and products thereof", "how": "oom_fallback", "prompt_tokens": 4434}
+{"i": 219, "raw": "", "pred": "spoilage", "how": "oom_fallback", "prompt_tokens": 4435}
+{"i": 458, "raw": "", "pred": "inspection issues", "how": "oom_fallback", "prompt_tokens": 4435}
+{"i": 28, "raw": "", "pred": "milk and products thereof", "how": "oom_fallback", "prompt_tokens": 4436}
+{"i": 459, "raw": "", "pred": "spoilage", "how": "oom_fallback", "prompt_tokens": 4436}
+{"i": 64, "raw": "", "pred": "labelling/misdescription", "how": "oom_fallback", "prompt_tokens": 4438}
+{"i": 519, "raw": "", "pred": "eggs and products thereof", "how": "oom_fallback", "prompt_tokens": 4472}
+{"i": 989, "raw": "", "pred": "glass fragment", "how": "oom_fallback", "prompt_tokens": 4482}
+{"i": 548, "raw": "", "pred": "misbranding", "how": "oom_fallback", "prompt_tokens": 4506}
+{"i": 524, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 4509}
+{"i": 706, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 4510}
+{"i": 197, "raw": "", "pred": "processing", "how": "oom_fallback", "prompt_tokens": 4538}
+{"i": 58, "raw": "", "pred": "glass fragment", "how": "oom_fallback", "prompt_tokens": 4549}
+{"i": 44, "raw": "", "pred": "glass fragment", "how": "oom_fallback", "prompt_tokens": 4554}
+{"i": 249, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 4562}
+{"i": 492, "raw": "", "pred": "glass fragment", "how": "oom_fallback", "prompt_tokens": 4565}
+{"i": 593, "raw": "", "pred": "processing", "how": "oom_fallback", "prompt_tokens": 4565}
+{"i": 296, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 4579}
+{"i": 286, "raw": "", "pred": "milk and products thereof", "how": "oom_fallback", "prompt_tokens": 4591}
+{"i": 539, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 4602}
+{"i": 102, "raw": "", "pred": "salmonella", "how": "oom_fallback", "prompt_tokens": 4603}
+{"i": 258, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 4605}
+{"i": 818, "raw": "", "pred": "milk and products thereof", "how": "oom_fallback", "prompt_tokens": 4609}
+{"i": 309, "raw": "", "pred": "peanuts and products thereof", "how": "oom_fallback", "prompt_tokens": 4616}
+{"i": 23, "raw": "", "pred": "plastic fragment", "how": "oom_fallback", "prompt_tokens": 4638}
+{"i": 563, "raw": "", "pred": "salmonella", "how": "oom_fallback", "prompt_tokens": 4646}
+{"i": 85, "raw": "", "pred": "glass fragment", "how": "oom_fallback", "prompt_tokens": 4648}
+{"i": 49, "raw": "", "pred": "listeria monocytogenes", "how": "oom_fallback", "prompt_tokens": 4656}
+{"i": 734, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 4681}
+{"i": 420, "raw": "", "pred": "glass fragment", "how": "oom_fallback", "prompt_tokens": 4689}
+{"i": 816, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 4695}
+{"i": 325, "raw": "", "pred": "incorrect use by dates", "how": "oom_fallback", "prompt_tokens": 4698}
+{"i": 986, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 4704}
+{"i": 700, "raw": "", "pred": "milk and products thereof", "how": "oom_fallback", "prompt_tokens": 4707}
+{"i": 769, "raw": "", "pred": "inspection issues", "how": "oom_fallback", "prompt_tokens": 4710}
+{"i": 359, "raw": "", "pred": "incorrect use by dates", "how": "oom_fallback", "prompt_tokens": 4721}
+{"i": 520, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 4722}
+{"i": 599, "raw": "", "pred": "plastic fragment", "how": "oom_fallback", "prompt_tokens": 4724}
+{"i": 710, "raw": "", "pred": "spoilage", "how": "oom_fallback", "prompt_tokens": 4750}
+{"i": 245, "raw": "", "pred": "eggs and products thereof", "how": "oom_fallback", "prompt_tokens": 4757}
+{"i": 581, "raw": "", "pred": "glass fragment", "how": "oom_fallback", "prompt_tokens": 4781}
+{"i": 365, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 4799}
+{"i": 488, "raw": "", "pred": "processing", "how": "oom_fallback", "prompt_tokens": 4801}
+{"i": 603, "raw": "", "pred": "moulds", "how": "oom_fallback", "prompt_tokens": 4823}
+{"i": 126, "raw": "", "pred": "escherichia coli", "how": "oom_fallback", "prompt_tokens": 4858}
+{"i": 381, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 4863}
+{"i": 753, "raw": "", "pred": "eggs and products thereof", "how": "oom_fallback", "prompt_tokens": 4867}
+{"i": 498, "raw": "", "pred": "glass fragment", "how": "oom_fallback", "prompt_tokens": 4869}
+{"i": 827, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 4873}
+{"i": 292, "raw": "", "pred": "other not classified chemical hazards", "how": "oom_fallback", "prompt_tokens": 4899}
+{"i": 460, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 4905}
+{"i": 121, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 4908}
+{"i": 285, "raw": "", "pred": "listeria monocytogenes", "how": "oom_fallback", "prompt_tokens": 4913}
+{"i": 684, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 4954}
+{"i": 242, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 4958}
+{"i": 205, "raw": "", "pred": "glass fragment", "how": "oom_fallback", "prompt_tokens": 4965}
+{"i": 112, "raw": "", "pred": "glass fragment", "how": "oom_fallback", "prompt_tokens": 4967}
+{"i": 844, "raw": "", "pred": "clostridium botulinum", "how": "oom_fallback", "prompt_tokens": 4968}
+{"i": 858, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 4971}
+{"i": 909, "raw": "", "pred": "sulphur dioxide", "how": "oom_fallback", "prompt_tokens": 4987}
+{"i": 178, "raw": "", "pred": "glass fragment", "how": "oom_fallback", "prompt_tokens": 4995}
+{"i": 801, "raw": "", "pred": "spoilage", "how": "oom_fallback", "prompt_tokens": 5000}
+{"i": 241, "raw": "", "pred": "glass fragment", "how": "oom_fallback", "prompt_tokens": 5006}
+{"i": 857, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5017}
+{"i": 108, "raw": "", "pred": "glass fragment", "how": "oom_fallback", "prompt_tokens": 5024}
+{"i": 917, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 5039}
+{"i": 928, "raw": "", "pred": "salmonella", "how": "oom_fallback", "prompt_tokens": 5057}
+{"i": 900, "raw": "", "pred": "milk and products thereof", "how": "oom_fallback", "prompt_tokens": 5068}
+{"i": 448, "raw": "", "pred": "salmonella", "how": "oom_fallback", "prompt_tokens": 5073}
+{"i": 894, "raw": "", "pred": "other not classified", "how": "oom_fallback", "prompt_tokens": 5096}
+{"i": 944, "raw": "", "pred": "peanuts and products thereof", "how": "oom_fallback", "prompt_tokens": 5112}
+{"i": 18, "raw": "", "pred": "listeria monocytogenes", "how": "oom_fallback", "prompt_tokens": 5114}
+{"i": 35, "raw": "", "pred": "moulds", "how": "oom_fallback", "prompt_tokens": 5114}
+{"i": 915, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5121}
+{"i": 247, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5127}
+{"i": 976, "raw": "", "pred": "packaging defect", "how": "oom_fallback", "prompt_tokens": 5135}
+{"i": 872, "raw": "", "pred": "plastic fragment", "how": "oom_fallback", "prompt_tokens": 5151}
+{"i": 14, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5171}
+{"i": 934, "raw": "", "pred": "milk and products thereof", "how": "oom_fallback", "prompt_tokens": 5175}
+{"i": 751, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5196}
+{"i": 623, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5203}
+{"i": 606, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 5218}
+{"i": 804, "raw": "", "pred": "sulphur dioxide and sulphites", "how": "oom_fallback", "prompt_tokens": 5231}
+{"i": 415, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 5256}
+{"i": 45, "raw": "", "pred": "clostridium botulinum", "how": "oom_fallback", "prompt_tokens": 5270}
+{"i": 841, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5272}
+{"i": 961, "raw": "", "pred": "other not classified", "how": "oom_fallback", "prompt_tokens": 5273}
+{"i": 847, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5294}
+{"i": 5, "raw": "", "pred": "salmonella", "how": "oom_fallback", "prompt_tokens": 5316}
+{"i": 764, "raw": "", "pred": "peanuts and products thereof", "how": "oom_fallback", "prompt_tokens": 5318}
+{"i": 666, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5320}
+{"i": 105, "raw": "", "pred": "inspection issues", "how": "oom_fallback", "prompt_tokens": 5354}
+{"i": 52, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5387}
+{"i": 240, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 5430}
+{"i": 168, "raw": "", "pred": "clostridium botulinum", "how": "oom_fallback", "prompt_tokens": 5432}
+{"i": 621, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5462}
+{"i": 853, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5478}
+{"i": 439, "raw": "", "pred": "incorrect use by dates", "how": "oom_fallback", "prompt_tokens": 5481}
+{"i": 572, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5509}
+{"i": 29, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 5554}
+{"i": 55, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5562}
+{"i": 17, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 5564}
+{"i": 107, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5574}
+{"i": 952, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5597}
+{"i": 783, "raw": "", "pred": "salmonella", "how": "oom_fallback", "prompt_tokens": 5614}
+{"i": 431, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5640}
+{"i": 787, "raw": "", "pred": "other not classified", "how": "oom_fallback", "prompt_tokens": 5642}
+{"i": 243, "raw": "", "pred": "bulging packaging", "how": "oom_fallback", "prompt_tokens": 5657}
+{"i": 935, "raw": "", "pred": "sulphur dioxide", "how": "oom_fallback", "prompt_tokens": 5664}
+{"i": 916, "raw": "", "pred": "other not classified", "how": "oom_fallback", "prompt_tokens": 5678}
+{"i": 849, "raw": "", "pred": "other not classified", "how": "oom_fallback", "prompt_tokens": 5684}
+{"i": 237, "raw": "", "pred": "toxin", "how": "oom_fallback", "prompt_tokens": 5708}
+{"i": 737, "raw": "", "pred": "other not classified chemical hazards", "how": "oom_fallback", "prompt_tokens": 5716}
+{"i": 733, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5736}
+{"i": 503, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5865}
+{"i": 892, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 5869}
+{"i": 81, "raw": "", "pred": "salmonella", "how": "oom_fallback", "prompt_tokens": 5894}
+{"i": 409, "raw": "", "pred": "other", "how": "oom_fallback", "prompt_tokens": 6008}
+{"i": 636, "raw": "non compliance with HACCP", "pred": "non compliance with HACCP", "how": "exact", "prompt_tokens": 4434}
+{"i": 219, "raw": "spoilage", "pred": "spoilage", "how": "exact", "prompt_tokens": 4435}
+{"i": 458, "raw": "poor or insufficient controls", "pred": "poor or insufficient controls", "how": "exact", "prompt_tokens": 4435}
+{"i": 28, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 4436}
+{"i": 459, "raw": "spoilage", "pred": "spoilage", "how": "exact", "prompt_tokens": 4436}
+{"i": 64, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 4438}
+{"i": 519, "raw": "crustaceans and products thereof", "pred": "crustaceans and products thereof", "how": "exact", "prompt_tokens": 4472}
+{"i": 989, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 4482}
+{"i": 548, "raw": "insufficient labelling/documentation", "pred": "insufficient labelling/documentation", "how": "exact", "prompt_tokens": 4506}
+{"i": 524, "raw": "fish and products thereof", "pred": "fish and products thereof", "how": "exact", "prompt_tokens": 4509}
+{"i": 706, "raw": "cronobacter spp", "pred": "cronobacter spp", "how": "exact", "prompt_tokens": 4510}
+{"i": 197, "raw": "specified risk material (srm)", "pred": "specified risk material (srm)", "how": "exact", "prompt_tokens": 4538}
+{"i": 58, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 4549}
+{"i": 44, "raw": "microbiological contamination", "pred": "microbiological contamination", "how": "exact", "prompt_tokens": 4554}
+{"i": 249, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 4562}
+{"i": 492, "raw": "bulging packaging", "pred": "bulging packaging", "how": "exact", "prompt_tokens": 4565}
+{"i": 593, "raw": "taste disturbance", "pred": "taste disturbance", "how": "exact", "prompt_tokens": 4565}
+{"i": 296, "raw": "bulging packaging", "pred": "bulging packaging", "how": "exact", "prompt_tokens": 4579}
+{"i": 286, "raw": "non compliance with HACCP", "pred": "non compliance with HACCP", "how": "exact", "prompt_tokens": 4591}
+{"i": 539, "raw": "bulging packaging", "pred": "bulging packaging", "how": "exact", "prompt_tokens": 4602}
+{"i": 102, "raw": "spoilage", "pred": "spoilage", "how": "exact", "prompt_tokens": 4603}
+{"i": 258, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 4605}
+{"i": 818, "raw": "high content of minerals", "pred": "high content of vitamins", "how": "fuzzy", "prompt_tokens": 4609}
+{"i": 309, "raw": "sesame seeds and products thereof", "pred": "sesame seeds and products thereof", "how": "exact", "prompt_tokens": 4616}
+{"i": 23, "raw": "celery and products thereof", "pred": "celery and products thereof", "how": "exact", "prompt_tokens": 4638}
+{"i": 563, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 4646}
+{"i": 85, "raw": "e 425 - konjac unauthorised", "pred": "e 425 - konjac unauthorised", "how": "exact", "prompt_tokens": 4648}
+{"i": 49, "raw": "other", "pred": "other", "how": "exact", "prompt_tokens": 4656}
+{"i": 734, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 4681}
+{"i": 420, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 4689}
+{"i": 816, "raw": "bulging packaging", "pred": "bulging packaging", "how": "exact", "prompt_tokens": 4695}
+{"i": 325, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 4698}
+{"i": 986, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 4704}
+{"i": 700, "raw": "incorrect labeling", "pred": "incorrect labeling", "how": "exact", "prompt_tokens": 4707}
+{"i": 769, "raw": "unauthorised placing on the market", "pred": "unauthorised placing on the market", "how": "exact", "prompt_tokens": 4710}
+{"i": 359, "raw": "incorrect use by dates", "pred": "incorrect use by dates", "how": "exact", "prompt_tokens": 4721}
+{"i": 520, "raw": "improper conditions", "pred": "improper conditions", "how": "exact", "prompt_tokens": 4722}
+{"i": 599, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 4724}
+{"i": 710, "raw": "altered organoleptic characteristics", "pred": "altered organoleptic characteristics", "how": "exact", "prompt_tokens": 4750}
+{"i": 245, "raw": "almond", "pred": "almond", "how": "exact", "prompt_tokens": 4757}
+{"i": 581, "raw": "incorrect labeling", "pred": "incorrect labeling", "how": "exact", "prompt_tokens": 4781}
+{"i": 365, "raw": "chemical compound (unauthorised)", "pred": "chemical compound (unauthorised)", "how": "exact", "prompt_tokens": 4799}
+{"i": 488, "raw": "specified risk material (srm)", "pred": "specified risk material (srm)", "how": "exact", "prompt_tokens": 4801}
+{"i": 603, "raw": "yeasts", "pred": "yeasts", "how": "exact", "prompt_tokens": 4823}
+{"i": 126, "raw": "other not classified chemical hazards", "pred": "other not classified chemical hazards", "how": "exact", "prompt_tokens": 4858}
+{"i": 381, "raw": "bulging packaging", "pred": "bulging packaging", "how": "exact", "prompt_tokens": 4863}
+{"i": 753, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 4867}
+{"i": 498, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 4869}
+{"i": 827, "raw": "heavy metals", "pred": "heavy metals", "how": "exact", "prompt_tokens": 4873}
+{"i": 292, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 4899}
+{"i": 460, "raw": "antibiotics, vet drugs", "pred": "antibiotics, vet drugs", "how": "exact", "prompt_tokens": 4905}
+{"i": 121, "raw": "microbiological contamination", "pred": "microbiological contamination", "how": "exact", "prompt_tokens": 4908}
+{"i": 285, "raw": "cyclospora", "pred": "cyclospora", "how": "exact", "prompt_tokens": 4913}
+{"i": 684, "raw": "heavy metals", "pred": "heavy metals", "how": "exact", "prompt_tokens": 4954}
+{"i": 242, "raw": "processing", "pred": "processing", "how": "exact", "prompt_tokens": 4958}
+{"i": 205, "raw": "undeclared milk", "pred": "undeclared additive", "how": "fuzzy", "prompt_tokens": 4965}
+{"i": 112, "raw": "plastic fragment", "pred": "plastic fragment", "how": "exact", "prompt_tokens": 4967}
+{"i": 844, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 4968}
+{"i": 858, "raw": "unauthorised import", "pred": "unauthorised import", "how": "exact", "prompt_tokens": 4971}
+{"i": 909, "raw": "sulphur dioxide", "pred": "sulphur dioxide", "how": "exact", "prompt_tokens": 4987}
+{"i": 178, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 4995}
+{"i": 801, "raw": "spoilage", "pred": "spoilage", "how": "exact", "prompt_tokens": 5000}
+{"i": 241, "raw": "yeasts", "pred": "yeasts", "how": "exact", "prompt_tokens": 5006}
+{"i": 857, "raw": "high content of cyanide", "pred": "high content of cyanide", "how": "exact", "prompt_tokens": 5017}
+{"i": 108, "raw": "other", "pred": "other", "how": "exact", "prompt_tokens": 5024}
+{"i": 917, "raw": "other not classified", "pred": "other not classified", "how": "exact", "prompt_tokens": 5039}
+{"i": 928, "raw": "pseudomonas spp.", "pred": "pseudomonas spp.", "how": "fuzzy", "prompt_tokens": 5057}
+{"i": 900, "raw": "allergens", "pred": "allergens", "how": "exact", "prompt_tokens": 5068}
+{"i": 448, "raw": "enteroviruses", "pred": "enteroviruses", "how": "exact", "prompt_tokens": 5073}
+{"i": 894, "raw": "other", "pred": "other", "how": "exact", "prompt_tokens": 5096}
+{"i": 944, "raw": "bad smell / off odor", "pred": "bad smell / off odor", "how": "exact", "prompt_tokens": 5112}
+{"i": 18, "raw": "crustaceans and products thereof", "pred": "crustaceans and products thereof", "how": "exact", "prompt_tokens": 5114}
+{"i": 35, "raw": "other", "pred": "other", "how": "exact", "prompt_tokens": 5114}
+{"i": 915, "raw": "novel food", "pred": "novel food", "how": "exact", "prompt_tokens": 5121}
+{"i": 247, "raw": "poor or insufficient controls", "pred": "poor or insufficient controls", "how": "exact", "prompt_tokens": 5127}
+{"i": 976, "raw": "inspection issues", "pred": "inspection issues", "how": "exact", "prompt_tokens": 5135}
+{"i": 872, "raw": "incorrect use by dates", "pred": "incorrect use by dates", "how": "exact", "prompt_tokens": 5151}
+{"i": 14, "raw": "polycyclic aromatic hydrocarbons", "pred": "polycyclic aromatic hydrocarbons", "how": "exact", "prompt_tokens": 5171}
+{"i": 934, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 5175}
+{"i": 751, "raw": "toxin", "pred": "toxin", "how": "exact", "prompt_tokens": 5196}
+{"i": 623, "raw": "chemical compound (high content)", "pred": "chemical compound (high content)", "how": "exact", "prompt_tokens": 5203}
+{"i": 606, "raw": "bulging packaging", "pred": "bulging packaging", "how": "exact", "prompt_tokens": 5218}
+{"i": 804, "raw": "undeclared additive", "pred": "undeclared additive", "how": "exact", "prompt_tokens": 5231}
+{"i": 415, "raw": "other not classified", "pred": "other not classified", "how": "exact", "prompt_tokens": 5256}
+{"i": 45, "raw": "sulphur dioxide and sulphites", "pred": "sulphur dioxide and sulphites", "how": "exact", "prompt_tokens": 5270}
+{"i": 841, "raw": "taste disturbance", "pred": "taste disturbance", "how": "exact", "prompt_tokens": 5272}
+{"i": 961, "raw": "other not classified", "pred": "other not classified", "how": "exact", "prompt_tokens": 5273}
+{"i": 847, "raw": "improper packaging", "pred": "improper packaging", "how": "exact", "prompt_tokens": 5294}
+{"i": 5, "raw": "spoilage", "pred": "spoilage", "how": "exact", "prompt_tokens": 5316}
+{"i": 764, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 5318}
+{"i": 666, "raw": "milk and products thereof", "pred": "milk and products thereof", "how": "exact", "prompt_tokens": 5320}
+{"i": 105, "raw": "unauthorised placing on the market", "pred": "unauthorised placing on the market", "how": "exact", "prompt_tokens": 5354}
+{"i": 52, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 5387}
+{"i": 240, "raw": "packaging defect", "pred": "packaging defect", "how": "exact", "prompt_tokens": 5430}
+{"i": 168, "raw": "clostridium botulinum", "pred": "clostridium botulinum", "how": "exact", "prompt_tokens": 5432}
+{"i": 621, "raw": "pahs", "pred": "pahs", "how": "exact", "prompt_tokens": 5462}
+{"i": 853, "raw": "chemical compound (unauthorised)", "pred": "chemical compound (unauthorised)", "how": "exact", "prompt_tokens": 5478}
+{"i": 439, "raw": "incorrect use by dates", "pred": "incorrect use by dates", "how": "exact", "prompt_tokens": 5481}
+{"i": 572, "raw": "poor or insufficient controls", "pred": "poor or insufficient controls", "how": "exact", "prompt_tokens": 5509}
+{"i": 29, "raw": "labelling/misdescription", "pred": "labelling/misdescription", "how": "exact", "prompt_tokens": 5554}
+{"i": 55, "raw": "other", "pred": "other", "how": "exact", "prompt_tokens": 5562}
+{"i": 17, "raw": "damaged packaging", "pred": "damaged packaging", "how": "exact", "prompt_tokens": 5564}
+{"i": 107, "raw": "other", "pred": "other", "how": "exact", "prompt_tokens": 5574}
+{"i": 952, "raw": "poor hygienic state", "pred": "poor hygienic state", "how": "exact", "prompt_tokens": 5597}
+{"i": 783, "raw": "foreign bodies", "pred": "foreign bodies", "how": "exact", "prompt_tokens": 5614}
+{"i": 431, "raw": "bad smell / off odor", "pred": "bad smell / off odor", "how": "exact", "prompt_tokens": 5640}
+{"i": 787, "raw": "other not classified", "pred": "other not classified", "how": "exact", "prompt_tokens": 5642}
+{"i": 243, "raw": "other not classified", "pred": "other not classified", "how": "exact", "prompt_tokens": 5657}
+{"i": 935, "raw": "sulphur dioxide", "pred": "sulphur dioxide", "how": "exact", "prompt_tokens": 5664}
+{"i": 916, "raw": "damaged packaging", "pred": "damaged packaging", "how": "exact", "prompt_tokens": 5678}
+{"i": 849, "raw": "unauthorised substance ethylene oxide", "pred": "unauthorised substance ethylene oxide", "how": "exact", "prompt_tokens": 5684}
+{"i": 237, "raw": "cereals containing gluten and products thereof", "pred": "cereals containing gluten and products thereof", "how": "exact", "prompt_tokens": 5708}
+{"i": 737, "raw": "other not classified chemical hazards", "pred": "other not classified chemical hazards", "how": "exact", "prompt_tokens": 5716}
+{"i": 733, "raw": "chemical compound (unauthorised)", "pred": "chemical compound (unauthorised)", "how": "exact", "prompt_tokens": 5736}
+{"i": 503, "raw": "other not classified chemical hazards", "pred": "other not classified chemical hazards", "how": "exact", "prompt_tokens": 5865}
+{"i": 892, "raw": "toxin", "pred": "toxin", "how": "exact", "prompt_tokens": 5869}
+{"i": 81, "raw": "unauthorised import", "pred": "unauthorised import", "how": "exact", "prompt_tokens": 5894}
+{"i": 409, "raw": "incorrect labeling", "pred": "incorrect labeling", "how": "exact", "prompt_tokens": 6008}
