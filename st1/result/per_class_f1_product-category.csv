@@ -1,20 +1,20 @@
-,n_pool,n_eval,Official TF-IDF+LR (full pool),LR top-1,DeBERTa top-1,E1_cicle,E3_deberta,E4_deb_dense
-"meat, egg and dairy products",1580,282,0.803,0.784,0.883,0.847,0.856,0.856
-cereals and bakery products,746,121,0.7,0.681,0.72,0.74,0.72,0.77
-fruits and vegetables,587,103,0.697,0.641,0.702,0.762,0.772,0.759
-prepared dishes and snacks,525,92,0.5,0.463,0.483,0.475,0.468,0.495
-"soups, broths, sauces and condiments",300,52,0.68,0.617,0.734,0.727,0.759,0.761
-seafood,295,60,0.817,0.796,0.919,0.94,0.923,0.893
-"nuts, nut products and seeds",295,54,0.722,0.724,0.672,0.8,0.8,0.796
-ices and desserts,246,49,0.847,0.833,0.913,0.913,0.863,0.842
-"cocoa and cocoa preparations, coffee and tea",225,42,0.789,0.769,0.733,0.648,0.6,0.462
-confectionery,196,33,0.465,0.39,0.34,0.521,0.494,0.5
-non-alcoholic beverages,153,19,0.71,0.71,0.49,0.765,0.833,0.833
-"dietetic foods, food supplements, fortified foods",145,26,0.526,0.5,0.372,0.654,0.755,0.7
-herbs and spices,144,20,0.552,0.4,0.364,0.667,0.65,0.683
-alcoholic beverages,66,16,0.545,0.476,1.0,0.933,0.968,0.968
-other food product / mixed,65,13,0.143,0.143,0.0,0.143,0.111,0.133
-fats and oils,23,6,0.286,0.0,0.286,0.8,0.727,0.727
+,n_pool,n_eval,TF-IDF + LR (official),LR top-1,DeBERTa top-1,E1_cicle,E3_deberta,E4_deb_dense
+"meat, egg and dairy products",1580,282,0.798,0.784,0.883,0.847,0.856,0.856
+cereals and bakery products,746,121,0.66,0.681,0.72,0.74,0.72,0.77
+fruits and vegetables,587,103,0.617,0.641,0.702,0.762,0.772,0.759
+prepared dishes and snacks,525,92,0.478,0.463,0.483,0.475,0.468,0.495
+"soups, broths, sauces and condiments",300,52,0.628,0.617,0.734,0.727,0.759,0.761
+seafood,295,60,0.789,0.796,0.919,0.94,0.923,0.893
+"nuts, nut products and seeds",295,54,0.734,0.724,0.672,0.8,0.8,0.796
+ices and desserts,246,49,0.833,0.833,0.913,0.913,0.863,0.842
+"cocoa and cocoa preparations, coffee and tea",225,42,0.8,0.769,0.733,0.648,0.6,0.462
+confectionery,196,33,0.372,0.39,0.34,0.521,0.494,0.5
+non-alcoholic beverages,153,19,0.667,0.71,0.49,0.765,0.833,0.833
+"dietetic foods, food supplements, fortified foods",145,26,0.5,0.5,0.372,0.654,0.755,0.7
+herbs and spices,144,20,0.462,0.4,0.364,0.667,0.65,0.683
+alcoholic beverages,66,16,0.316,0.476,1.0,0.933,0.968,0.968
+other food product / mixed,65,13,0.0,0.143,0.0,0.143,0.111,0.133
+fats and oils,23,6,0.0,0.0,0.286,0.8,0.727,0.727
 pet feed,21,2,0.0,0.0,0.4,0.0,0.667,0.667
 food additives and flavourings,8,4,0.0,0.0,0.0,0.0,0.4,0.4
 honey and royal jelly,8,2,0.0,0.0,0.0,0.0,0.667,0.667

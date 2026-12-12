@@ -4,66 +4,66 @@ biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 foreign bodies,ices and desserts
-other hazard,non-alcoholic beverages
-biological,"meat, egg and dairy products"
+foreign bodies,non-alcoholic beverages
+biological,cereals and bakery products
 biological,"meat, egg and dairy products"
 foreign bodies,"soups, broths, sauces and condiments"
 biological,seafood
 biological,"meat, egg and dairy products"
-biological,"meat, egg and dairy products"
+foreign bodies,"meat, egg and dairy products"
 allergens,ices and desserts
-foreign bodies,ices and desserts
+allergens,"meat, egg and dairy products"
 chemical,fats and oils
 allergens,cereals and bakery products
-biological,"meat, egg and dairy products"
+foreign bodies,"meat, egg and dairy products"
 other hazard,alcoholic beverages
-chemical,seafood
+allergens,seafood
 allergens,cereals and bakery products
-allergens,"soups, broths, sauces and condiments"
+fraud,"soups, broths, sauces and condiments"
 allergens,"soups, broths, sauces and condiments"
 biological,"meat, egg and dairy products"
+biological,"soups, broths, sauces and condiments"
 foreign bodies,"soups, broths, sauces and condiments"
-allergens,"soups, broths, sauces and condiments"
 foreign bodies,"soups, broths, sauces and condiments"
 allergens,cereals and bakery products
-allergens,"meat, egg and dairy products"
-allergens,non-alcoholic beverages
+other hazard,"meat, egg and dairy products"
+chemical,"cocoa and cocoa preparations, coffee and tea"
 packaging defect,alcoholic beverages
-biological,ices and desserts
+biological,"meat, egg and dairy products"
 foreign bodies,prepared dishes and snacks
 allergens,ices and desserts
 biological,"meat, egg and dairy products"
 other hazard,"meat, egg and dairy products"
-foreign bodies,"dietetic foods, food supplements, fortified foods"
+biological,"dietetic foods, food supplements, fortified foods"
 allergens,"cocoa and cocoa preparations, coffee and tea"
 chemical,non-alcoholic beverages
 allergens,cereals and bakery products
-allergens,herbs and spices
+chemical,herbs and spices
 allergens,cereals and bakery products
 biological,"meat, egg and dairy products"
 allergens,cereals and bakery products
-foreign bodies,prepared dishes and snacks
-foreign bodies,fruits and vegetables
+allergens,prepared dishes and snacks
+fraud,fruits and vegetables
 biological,seafood
-fraud,"meat, egg and dairy products"
+allergens,"meat, egg and dairy products"
 allergens,ices and desserts
 biological,fruits and vegetables
 biological,"meat, egg and dairy products"
-biological,"meat, egg and dairy products"
-biological,"meat, egg and dairy products"
+allergens,"meat, egg and dairy products"
 biological,cereals and bakery products
+foreign bodies,"dietetic foods, food supplements, fortified foods"
 biological,non-alcoholic beverages
-biological,"meat, egg and dairy products"
+foreign bodies,"meat, egg and dairy products"
 other hazard,cereals and bakery products
 biological,non-alcoholic beverages
 biological,"meat, egg and dairy products"
-foreign bodies,alcoholic beverages
-allergens,"meat, egg and dairy products"
+biological,alcoholic beverages
 biological,"meat, egg and dairy products"
-allergens,"meat, egg and dairy products"
+biological,"meat, egg and dairy products"
+foreign bodies,"meat, egg and dairy products"
 foreign bodies,prepared dishes and snacks
 biological,"nuts, nut products and seeds"
-allergens,"soups, broths, sauces and condiments"
+foreign bodies,"soups, broths, sauces and condiments"
 biological,ices and desserts
 biological,ices and desserts
 biological,ices and desserts
@@ -71,7 +71,7 @@ biological,ices and desserts
 biological,ices and desserts
 biological,ices and desserts
 biological,ices and desserts
-biological,"meat, egg and dairy products"
+allergens,prepared dishes and snacks
 biological,ices and desserts
 biological,ices and desserts
 allergens,cereals and bakery products
@@ -80,8 +80,8 @@ allergens,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 allergens,ices and desserts
 allergens,ices and desserts
-biological,fruits and vegetables
-biological,ices and desserts
+fraud,fruits and vegetables
+biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 fraud,"soups, broths, sauces and condiments"
 allergens,confectionery
@@ -96,43 +96,43 @@ allergens,"meat, egg and dairy products"
 allergens,cereals and bakery products
 allergens,cereals and bakery products
 allergens,prepared dishes and snacks
-fraud,seafood
+biological,seafood
 foreign bodies,prepared dishes and snacks
 biological,"nuts, nut products and seeds"
 chemical,fats and oils
-fraud,"meat, egg and dairy products"
+allergens,"meat, egg and dairy products"
 biological,ices and desserts
 biological,fruits and vegetables
 foreign bodies,alcoholic beverages
 fraud,"meat, egg and dairy products"
 biological,cereals and bakery products
 chemical,fruits and vegetables
-chemical,fruits and vegetables
+foreign bodies,fruits and vegetables
 biological,"meat, egg and dairy products"
 biological,prepared dishes and snacks
 allergens,ices and desserts
-allergens,seafood
+foreign bodies,seafood
 biological,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
-fraud,"soups, broths, sauces and condiments"
+fraud,herbs and spices
 allergens,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
-allergens,cereals and bakery products
+foreign bodies,cereals and bakery products
 allergens,"meat, egg and dairy products"
 biological,non-alcoholic beverages
 allergens,"cocoa and cocoa preparations, coffee and tea"
 allergens,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
-other hazard,"meat, egg and dairy products"
+chemical,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
-other hazard,fruits and vegetables
+foreign bodies,prepared dishes and snacks
 biological,"nuts, nut products and seeds"
 fraud,"meat, egg and dairy products"
 biological,fruits and vegetables
-allergens,fruits and vegetables
+biological,prepared dishes and snacks
 biological,"nuts, nut products and seeds"
 biological,"nuts, nut products and seeds"
 allergens,"meat, egg and dairy products"
@@ -142,20 +142,20 @@ biological,"meat, egg and dairy products"
 allergens,ices and desserts
 biological,fruits and vegetables
 fraud,"meat, egg and dairy products"
-biological,"meat, egg and dairy products"
-other hazard,"meat, egg and dairy products"
+foreign bodies,"meat, egg and dairy products"
+fraud,prepared dishes and snacks
 allergens,"meat, egg and dairy products"
 foreign bodies,prepared dishes and snacks
 fraud,"meat, egg and dairy products"
 allergens,prepared dishes and snacks
 allergens,"meat, egg and dairy products"
 biological,seafood
-allergens,cereals and bakery products
-allergens,"cocoa and cocoa preparations, coffee and tea"
+allergens,confectionery
+biological,"cocoa and cocoa preparations, coffee and tea"
 foreign bodies,"meat, egg and dairy products"
-biological,"cocoa and cocoa preparations, coffee and tea"
-allergens,"soups, broths, sauces and condiments"
-biological,"cocoa and cocoa preparations, coffee and tea"
+biological,"nuts, nut products and seeds"
+allergens,confectionery
+biological,"nuts, nut products and seeds"
 biological,"nuts, nut products and seeds"
 biological,"nuts, nut products and seeds"
 allergens,confectionery
@@ -174,43 +174,43 @@ biological,"meat, egg and dairy products"
 biological,fruits and vegetables
 biological,"meat, egg and dairy products"
 foreign bodies,cereals and bakery products
-biological,fruits and vegetables
-biological,"meat, egg and dairy products"
+biological,herbs and spices
+foreign bodies,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
-chemical,alcoholic beverages
+fraud,alcoholic beverages
 allergens,"soups, broths, sauces and condiments"
 biological,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
 allergens,ices and desserts
-biological,fruits and vegetables
+biological,cereals and bakery products
 allergens,prepared dishes and snacks
 biological,herbs and spices
-foreign bodies,fruits and vegetables
+allergens,fruits and vegetables
 fraud,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
-foreign bodies,prepared dishes and snacks
+allergens,"soups, broths, sauces and condiments"
 foreign bodies,cereals and bakery products
 fraud,"meat, egg and dairy products"
-foreign bodies,"meat, egg and dairy products"
+allergens,"meat, egg and dairy products"
 biological,"nuts, nut products and seeds"
 biological,"nuts, nut products and seeds"
 foreign bodies,non-alcoholic beverages
 other hazard,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
-allergens,"meat, egg and dairy products"
+allergens,cereals and bakery products
 allergens,"meat, egg and dairy products"
 fraud,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
 allergens,cereals and bakery products
 foreign bodies,"meat, egg and dairy products"
-allergens,seafood
+foreign bodies,seafood
 allergens,"nuts, nut products and seeds"
 biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
-allergens,confectionery
+allergens,"dietetic foods, food supplements, fortified foods"
 foreign bodies,"meat, egg and dairy products"
-allergens,"soups, broths, sauces and condiments"
+fraud,"soups, broths, sauces and condiments"
 biological,"meat, egg and dairy products"
 organoleptic aspects,"meat, egg and dairy products"
 fraud,"meat, egg and dairy products"
@@ -219,11 +219,11 @@ foreign bodies,"soups, broths, sauces and condiments"
 allergens,"meat, egg and dairy products"
 allergens,fruits and vegetables
 organoleptic aspects,"meat, egg and dairy products"
-allergens,prepared dishes and snacks
+allergens,cereals and bakery products
 allergens,cereals and bakery products
 biological,"meat, egg and dairy products"
-allergens,prepared dishes and snacks
-chemical,cereals and bakery products
+allergens,"meat, egg and dairy products"
+biological,"meat, egg and dairy products"
 foreign bodies,"meat, egg and dairy products"
 biological,ices and desserts
 biological,ices and desserts
@@ -234,27 +234,27 @@ biological,fruits and vegetables
 fraud,"meat, egg and dairy products"
 fraud,"meat, egg and dairy products"
 biological,"nuts, nut products and seeds"
-allergens,"soups, broths, sauces and condiments"
+biological,"soups, broths, sauces and condiments"
 allergens,fruits and vegetables
 allergens,seafood
 fraud,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
 packaging defect,alcoholic beverages
 biological,alcoholic beverages
-biological,prepared dishes and snacks
+other hazard,prepared dishes and snacks
 other hazard,"dietetic foods, food supplements, fortified foods"
-foreign bodies,"cocoa and cocoa preparations, coffee and tea"
+allergens,"cocoa and cocoa preparations, coffee and tea"
 allergens,seafood
 foreign bodies,"dietetic foods, food supplements, fortified foods"
-fraud,"meat, egg and dairy products"
-allergens,"dietetic foods, food supplements, fortified foods"
+other hazard,"meat, egg and dairy products"
+chemical,"dietetic foods, food supplements, fortified foods"
 packaging defect,alcoholic beverages
 allergens,herbs and spices
 allergens,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
 chemical,herbs and spices
-biological,"meat, egg and dairy products"
+allergens,prepared dishes and snacks
 allergens,"meat, egg and dairy products"
 allergens,fruits and vegetables
 packaging defect,alcoholic beverages
@@ -269,17 +269,17 @@ allergens,cereals and bakery products
 allergens,fruits and vegetables
 biological,"meat, egg and dairy products"
 allergens,"soups, broths, sauces and condiments"
-allergens,fruits and vegetables
+allergens,"nuts, nut products and seeds"
 biological,"meat, egg and dairy products"
-allergens,"meat, egg and dairy products"
-allergens,fruits and vegetables
+biological,"meat, egg and dairy products"
+allergens,"soups, broths, sauces and condiments"
 chemical,fats and oils
+fraud,seafood
 fraud,"meat, egg and dairy products"
-fraud,"meat, egg and dairy products"
-allergens,non-alcoholic beverages
+allergens,"cocoa and cocoa preparations, coffee and tea"
 allergens,herbs and spices
 allergens,"cocoa and cocoa preparations, coffee and tea"
-biological,ices and desserts
+biological,"meat, egg and dairy products"
 fraud,"meat, egg and dairy products"
 foreign bodies,"meat, egg and dairy products"
 allergens,non-alcoholic beverages
@@ -288,85 +288,85 @@ biological,fruits and vegetables
 fraud,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 fraud,"meat, egg and dairy products"
-allergens,fruits and vegetables
+allergens,"soups, broths, sauces and condiments"
 biological,cereals and bakery products
 allergens,"meat, egg and dairy products"
 other hazard,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
 allergens,cereals and bakery products
-foreign bodies,"nuts, nut products and seeds"
+foreign bodies,prepared dishes and snacks
 packaging defect,non-alcoholic beverages
-allergens,"soups, broths, sauces and condiments"
+allergens,herbs and spices
 foreign bodies,"meat, egg and dairy products"
 foreign bodies,cereals and bakery products
 biological,fruits and vegetables
 allergens,cereals and bakery products
-allergens,seafood
-allergens,fruits and vegetables
-biological,"meat, egg and dairy products"
-biological,ices and desserts
-biological,"meat, egg and dairy products"
-allergens,seafood
-foreign bodies,cereals and bakery products
-biological,herbs and spices
-biological,"meat, egg and dairy products"
-foreign bodies,cereals and bakery products
+allergens,cereals and bakery products
 biological,fruits and vegetables
+biological,"meat, egg and dairy products"
+biological,cereals and bakery products
+biological,"meat, egg and dairy products"
+allergens,seafood
+foreign bodies,fruits and vegetables
+fraud,"nuts, nut products and seeds"
+biological,"meat, egg and dairy products"
+foreign bodies,cereals and bakery products
+organoleptic aspects,fruits and vegetables
 biological,"cocoa and cocoa preparations, coffee and tea"
 allergens,"cocoa and cocoa preparations, coffee and tea"
 biological,"nuts, nut products and seeds"
-allergens,cereals and bakery products
+allergens,confectionery
 allergens,cereals and bakery products
 biological,"nuts, nut products and seeds"
 allergens,"meat, egg and dairy products"
-allergens,prepared dishes and snacks
+allergens,fruits and vegetables
 allergens,fruits and vegetables
 allergens,"meat, egg and dairy products"
 allergens,fruits and vegetables
 biological,"soups, broths, sauces and condiments"
-fraud,"meat, egg and dairy products"
+other hazard,"meat, egg and dairy products"
 allergens,cereals and bakery products
 allergens,"soups, broths, sauces and condiments"
 allergens,confectionery
 biological,"nuts, nut products and seeds"
-biological,"dietetic foods, food supplements, fortified foods"
+biological,cereals and bakery products
 biological,"meat, egg and dairy products"
-allergens,prepared dishes and snacks
-biological,prepared dishes and snacks
+chemical,prepared dishes and snacks
+biological,"meat, egg and dairy products"
 biological,fruits and vegetables
 biological,fruits and vegetables
 biological,fruits and vegetables
 allergens,cereals and bakery products
 biological,"meat, egg and dairy products"
-biological,fruits and vegetables
+biological,cereals and bakery products
 biological,cereals and bakery products
 foreign bodies,"meat, egg and dairy products"
 biological,cereals and bakery products
-biological,fruits and vegetables
+biological,"nuts, nut products and seeds"
 biological,prepared dishes and snacks
 allergens,"dietetic foods, food supplements, fortified foods"
 allergens,prepared dishes and snacks
 fraud,prepared dishes and snacks
-biological,prepared dishes and snacks
 biological,"nuts, nut products and seeds"
 biological,"nuts, nut products and seeds"
-biological,confectionery
+biological,"nuts, nut products and seeds"
+biological,"nuts, nut products and seeds"
 fraud,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
+biological,prepared dishes and snacks
 biological,fruits and vegetables
-biological,fruits and vegetables
-biological,confectionery
+biological,"nuts, nut products and seeds"
 biological,herbs and spices
 allergens,"cocoa and cocoa preparations, coffee and tea"
 fraud,"meat, egg and dairy products"
 allergens,cereals and bakery products
-biological,cereals and bakery products
 biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
+allergens,"meat, egg and dairy products"
 allergens,cereals and bakery products
-organoleptic aspects,seafood
+fraud,seafood
 allergens,seafood
-allergens,fruits and vegetables
+biological,herbs and spices
 allergens,"meat, egg and dairy products"
 foreign bodies,cereals and bakery products
 allergens,ices and desserts
@@ -375,13 +375,13 @@ allergens,cereals and bakery products
 allergens,"meat, egg and dairy products"
 foreign bodies,ices and desserts
 allergens,"nuts, nut products and seeds"
-foreign bodies,confectionery
-allergens,prepared dishes and snacks
-fraud,fruits and vegetables
+foreign bodies,"cocoa and cocoa preparations, coffee and tea"
+allergens,cereals and bakery products
+allergens,cereals and bakery products
 biological,ices and desserts
-foreign bodies,"meat, egg and dairy products"
+foreign bodies,prepared dishes and snacks
 packaging defect,alcoholic beverages
-allergens,prepared dishes and snacks
+allergens,"cocoa and cocoa preparations, coffee and tea"
 allergens,cereals and bakery products
 foreign bodies,"meat, egg and dairy products"
 allergens,"cocoa and cocoa preparations, coffee and tea"
@@ -391,14 +391,14 @@ fraud,"meat, egg and dairy products"
 allergens,prepared dishes and snacks
 allergens,"meat, egg and dairy products"
 other hazard,"meat, egg and dairy products"
-biological,"soups, broths, sauces and condiments"
+biological,fruits and vegetables
 allergens,"meat, egg and dairy products"
 biological,"soups, broths, sauces and condiments"
 biological,fruits and vegetables
 biological,seafood
 biological,"meat, egg and dairy products"
 other hazard,"meat, egg and dairy products"
-allergens,confectionery
+allergens,"nuts, nut products and seeds"
 allergens,"meat, egg and dairy products"
 biological,prepared dishes and snacks
 allergens,cereals and bakery products
@@ -406,33 +406,33 @@ biological,"nuts, nut products and seeds"
 biological,seafood
 foreign bodies,prepared dishes and snacks
 biological,"soups, broths, sauces and condiments"
-foreign bodies,prepared dishes and snacks
+foreign bodies,"meat, egg and dairy products"
 biological,prepared dishes and snacks
-biological,"meat, egg and dairy products"
+other hazard,"meat, egg and dairy products"
 biological,"dietetic foods, food supplements, fortified foods"
-fraud,prepared dishes and snacks
+fraud,"soups, broths, sauces and condiments"
 allergens,cereals and bakery products
 foreign bodies,prepared dishes and snacks
-allergens,prepared dishes and snacks
-fraud,alcoholic beverages
-biological,"meat, egg and dairy products"
-foreign bodies,cereals and bakery products
-foreign bodies,"nuts, nut products and seeds"
-biological,"cocoa and cocoa preparations, coffee and tea"
-other hazard,confectionery
+biological,fruits and vegetables
+foreign bodies,alcoholic beverages
+other hazard,"meat, egg and dairy products"
+fraud,cereals and bakery products
+allergens,"nuts, nut products and seeds"
+allergens,"cocoa and cocoa preparations, coffee and tea"
+foreign bodies,confectionery
 allergens,"soups, broths, sauces and condiments"
 allergens,"soups, broths, sauces and condiments"
 biological,"meat, egg and dairy products"
 allergens,fruits and vegetables
-allergens,confectionery
+allergens,"cocoa and cocoa preparations, coffee and tea"
 allergens,"cocoa and cocoa preparations, coffee and tea"
 biological,fruits and vegetables
 biological,"meat, egg and dairy products"
-allergens,"meat, egg and dairy products"
+allergens,cereals and bakery products
 chemical,fruits and vegetables
 organoleptic aspects,"soups, broths, sauces and condiments"
 foreign bodies,"meat, egg and dairy products"
-fraud,"meat, egg and dairy products"
+allergens,prepared dishes and snacks
 allergens,cereals and bakery products
 foreign bodies,"cocoa and cocoa preparations, coffee and tea"
 allergens,"cocoa and cocoa preparations, coffee and tea"
@@ -440,11 +440,11 @@ biological,ices and desserts
 biological,non-alcoholic beverages
 fraud,seafood
 foreign bodies,"meat, egg and dairy products"
-allergens,prepared dishes and snacks
+allergens,cereals and bakery products
 allergens,"cocoa and cocoa preparations, coffee and tea"
 foreign bodies,"meat, egg and dairy products"
 biological,cereals and bakery products
-allergens,"meat, egg and dairy products"
+allergens,prepared dishes and snacks
 biological,cereals and bakery products
 allergens,cereals and bakery products
 biological,fruits and vegetables
@@ -467,7 +467,7 @@ biological,"meat, egg and dairy products"
 biological,fruits and vegetables
 chemical,fruits and vegetables
 allergens,"cocoa and cocoa preparations, coffee and tea"
-allergens,prepared dishes and snacks
+allergens,seafood
 allergens,cereals and bakery products
 allergens,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
@@ -491,13 +491,13 @@ other hazard,"meat, egg and dairy products"
 allergens,cereals and bakery products
 foreign bodies,"dietetic foods, food supplements, fortified foods"
 allergens,"meat, egg and dairy products"
-foreign bodies,alcoholic beverages
+other hazard,alcoholic beverages
 biological,"meat, egg and dairy products"
 allergens,seafood
 biological,"meat, egg and dairy products"
 biological,fruits and vegetables
 biological,prepared dishes and snacks
-chemical,alcoholic beverages
+biological,alcoholic beverages
 biological,cereals and bakery products
 allergens,"cocoa and cocoa preparations, coffee and tea"
 biological,herbs and spices
@@ -507,25 +507,25 @@ allergens,ices and desserts
 foreign bodies,cereals and bakery products
 allergens,"soups, broths, sauces and condiments"
 allergens,"meat, egg and dairy products"
-allergens,prepared dishes and snacks
+allergens,seafood
 biological,"meat, egg and dairy products"
 allergens,fruits and vegetables
-allergens,cereals and bakery products
+allergens,"nuts, nut products and seeds"
 fraud,"soups, broths, sauces and condiments"
 chemical,herbs and spices
 fraud,"meat, egg and dairy products"
 fraud,"meat, egg and dairy products"
 biological,"cocoa and cocoa preparations, coffee and tea"
 biological,"meat, egg and dairy products"
-allergens,fruits and vegetables
+allergens,confectionery
 fraud,seafood
-other hazard,prepared dishes and snacks
+other hazard,"meat, egg and dairy products"
 biological,"dietetic foods, food supplements, fortified foods"
 allergens,confectionery
 biological,"meat, egg and dairy products"
 chemical,"dietetic foods, food supplements, fortified foods"
-allergens,"dietetic foods, food supplements, fortified foods"
-biological,cereals and bakery products
+allergens,herbs and spices
+biological,fruits and vegetables
 foreign bodies,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
@@ -538,13 +538,13 @@ foreign bodies,"soups, broths, sauces and condiments"
 allergens,"soups, broths, sauces and condiments"
 allergens,ices and desserts
 allergens,"soups, broths, sauces and condiments"
-packaging defect,fruits and vegetables
+packaging defect,"cocoa and cocoa preparations, coffee and tea"
 foreign bodies,"soups, broths, sauces and condiments"
 biological,"meat, egg and dairy products"
-fraud,prepared dishes and snacks
+allergens,prepared dishes and snacks
 allergens,cereals and bakery products
 biological,fruits and vegetables
-biological,fruits and vegetables
+biological,"meat, egg and dairy products"
 foreign bodies,"dietetic foods, food supplements, fortified foods"
 biological,cereals and bakery products
 fraud,"meat, egg and dairy products"
@@ -552,18 +552,18 @@ biological,fruits and vegetables
 foreign bodies,"soups, broths, sauces and condiments"
 foreign bodies,cereals and bakery products
 allergens,prepared dishes and snacks
-allergens,cereals and bakery products
+other hazard,cereals and bakery products
 allergens,herbs and spices
 fraud,"meat, egg and dairy products"
-biological,prepared dishes and snacks
+biological,seafood
 biological,prepared dishes and snacks
 biological,prepared dishes and snacks
 biological,"meat, egg and dairy products"
-allergens,"meat, egg and dairy products"
-allergens,prepared dishes and snacks
-foreign bodies,"dietetic foods, food supplements, fortified foods"
 biological,fruits and vegetables
-foreign bodies,ices and desserts
+biological,prepared dishes and snacks
+foreign bodies,"cocoa and cocoa preparations, coffee and tea"
+biological,fruits and vegetables
+foreign bodies,confectionery
 allergens,ices and desserts
 biological,"cocoa and cocoa preparations, coffee and tea"
 allergens,"meat, egg and dairy products"
@@ -572,19 +572,19 @@ biological,"meat, egg and dairy products"
 allergens,confectionery
 biological,"meat, egg and dairy products"
 other hazard,non-alcoholic beverages
-fraud,"meat, egg and dairy products"
+fraud,prepared dishes and snacks
 biological,"meat, egg and dairy products"
 biological,seafood
 foreign bodies,"meat, egg and dairy products"
 biological,"soups, broths, sauces and condiments"
 allergens,ices and desserts
-allergens,cereals and bakery products
+allergens,confectionery
 biological,"nuts, nut products and seeds"
-chemical,non-alcoholic beverages
+fraud,non-alcoholic beverages
 biological,fruits and vegetables
-foreign bodies,ices and desserts
+foreign bodies,"cocoa and cocoa preparations, coffee and tea"
 allergens,"meat, egg and dairy products"
-allergens,cereals and bakery products
+allergens,fruits and vegetables
 biological,prepared dishes and snacks
 chemical,herbs and spices
 biological,"nuts, nut products and seeds"
@@ -597,10 +597,10 @@ biological,"meat, egg and dairy products"
 biological,"soups, broths, sauces and condiments"
 allergens,"cocoa and cocoa preparations, coffee and tea"
 allergens,"dietetic foods, food supplements, fortified foods"
-foreign bodies,cereals and bakery products
-other hazard,cereals and bakery products
+foreign bodies,"meat, egg and dairy products"
+other hazard,fruits and vegetables
 allergens,"nuts, nut products and seeds"
-other hazard,confectionery
+foreign bodies,confectionery
 biological,"meat, egg and dairy products"
 biological,fruits and vegetables
 biological,"nuts, nut products and seeds"
@@ -612,23 +612,23 @@ biological,"meat, egg and dairy products"
 biological,cereals and bakery products
 allergens,cereals and bakery products
 fraud,seafood
-allergens,"meat, egg and dairy products"
-allergens,confectionery
+biological,"meat, egg and dairy products"
+allergens,cereals and bakery products
 allergens,"dietetic foods, food supplements, fortified foods"
 other hazard,"meat, egg and dairy products"
 allergens,"dietetic foods, food supplements, fortified foods"
 allergens,"cocoa and cocoa preparations, coffee and tea"
-foreign bodies,herbs and spices
+foreign bodies,"meat, egg and dairy products"
 allergens,"soups, broths, sauces and condiments"
 chemical,fats and oils
 allergens,cereals and bakery products
-fraud,non-alcoholic beverages
+other hazard,non-alcoholic beverages
 foreign bodies,fruits and vegetables
 foreign bodies,"meat, egg and dairy products"
 allergens,cereals and bakery products
 fraud,seafood
 allergens,"cocoa and cocoa preparations, coffee and tea"
-allergens,herbs and spices
+allergens,"dietetic foods, food supplements, fortified foods"
 allergens,confectionery
 foreign bodies,"meat, egg and dairy products"
 biological,cereals and bakery products
@@ -638,26 +638,26 @@ allergens,prepared dishes and snacks
 fraud,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
-fraud,"meat, egg and dairy products"
+foreign bodies,"meat, egg and dairy products"
 allergens,"cocoa and cocoa preparations, coffee and tea"
 foreign bodies,cereals and bakery products
-foreign bodies,"cocoa and cocoa preparations, coffee and tea"
+allergens,cereals and bakery products
 biological,"cocoa and cocoa preparations, coffee and tea"
 allergens,"soups, broths, sauces and condiments"
 fraud,"meat, egg and dairy products"
 foreign bodies,"meat, egg and dairy products"
-foreign bodies,prepared dishes and snacks
+foreign bodies,fruits and vegetables
 biological,fruits and vegetables
 foreign bodies,confectionery
 foreign bodies,"meat, egg and dairy products"
-foreign bodies,"meat, egg and dairy products"
+biological,"meat, egg and dairy products"
 biological,fruits and vegetables
 foreign bodies,cereals and bakery products
 biological,"meat, egg and dairy products"
 foreign bodies,cereals and bakery products
 fraud,cereals and bakery products
 allergens,"cocoa and cocoa preparations, coffee and tea"
-biological,prepared dishes and snacks
+allergens,prepared dishes and snacks
 allergens,"dietetic foods, food supplements, fortified foods"
 allergens,ices and desserts
 allergens,"cocoa and cocoa preparations, coffee and tea"
@@ -666,8 +666,8 @@ allergens,cereals and bakery products
 allergens,"meat, egg and dairy products"
 allergens,cereals and bakery products
 allergens,seafood
-foreign bodies,"meat, egg and dairy products"
-allergens,cereals and bakery products
+biological,"meat, egg and dairy products"
+allergens,"soups, broths, sauces and condiments"
 allergens,ices and desserts
 allergens,"cocoa and cocoa preparations, coffee and tea"
 biological,fruits and vegetables
@@ -677,7 +677,7 @@ biological,seafood
 biological,"meat, egg and dairy products"
 foreign bodies,cereals and bakery products
 allergens,seafood
-biological,fruits and vegetables
+biological,herbs and spices
 allergens,"meat, egg and dairy products"
 allergens,seafood
 allergens,"meat, egg and dairy products"
@@ -685,14 +685,14 @@ allergens,"cocoa and cocoa preparations, coffee and tea"
 biological,seafood
 chemical,non-alcoholic beverages
 other hazard,"meat, egg and dairy products"
-foreign bodies,herbs and spices
-allergens,prepared dishes and snacks
+foreign bodies,prepared dishes and snacks
+allergens,"soups, broths, sauces and condiments"
 biological,confectionery
 biological,"cocoa and cocoa preparations, coffee and tea"
 biological,"meat, egg and dairy products"
 biological,prepared dishes and snacks
 biological,"meat, egg and dairy products"
-biological,prepared dishes and snacks
+biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 biological,prepared dishes and snacks
 foreign bodies,ices and desserts
@@ -703,15 +703,15 @@ fraud,"meat, egg and dairy products"
 foreign bodies,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
-biological,prepared dishes and snacks
+allergens,fruits and vegetables
 allergens,"soups, broths, sauces and condiments"
 biological,"meat, egg and dairy products"
 foreign bodies,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 biological,confectionery
-organoleptic aspects,"nuts, nut products and seeds"
+organoleptic aspects,confectionery
 fraud,"meat, egg and dairy products"
-allergens,"soups, broths, sauces and condiments"
+biological,fruits and vegetables
 foreign bodies,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
@@ -720,33 +720,33 @@ allergens,"soups, broths, sauces and condiments"
 allergens,"meat, egg and dairy products"
 allergens,cereals and bakery products
 biological,"meat, egg and dairy products"
-allergens,"meat, egg and dairy products"
+biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 allergens,cereals and bakery products
-biological,"meat, egg and dairy products"
+biological,prepared dishes and snacks
 allergens,"cocoa and cocoa preparations, coffee and tea"
 biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
 biological,"meat, egg and dairy products"
-biological,prepared dishes and snacks
+allergens,prepared dishes and snacks
 allergens,ices and desserts
-foreign bodies,"cocoa and cocoa preparations, coffee and tea"
-foreign bodies,"dietetic foods, food supplements, fortified foods"
+allergens,"cocoa and cocoa preparations, coffee and tea"
+foreign bodies,herbs and spices
 chemical,"meat, egg and dairy products"
 packaging defect,"soups, broths, sauces and condiments"
 allergens,cereals and bakery products
-biological,fruits and vegetables
+biological,"meat, egg and dairy products"
 chemical,"meat, egg and dairy products"
 allergens,prepared dishes and snacks
 allergens,"soups, broths, sauces and condiments"
-fraud,prepared dishes and snacks
+allergens,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
 allergens,"soups, broths, sauces and condiments"
-biological,non-alcoholic beverages
+biological,fruits and vegetables
 foreign bodies,fruits and vegetables
 allergens,seafood
-biological,"soups, broths, sauces and condiments"
-allergens,"soups, broths, sauces and condiments"
+biological,seafood
+foreign bodies,"soups, broths, sauces and condiments"
 allergens,"cocoa and cocoa preparations, coffee and tea"
 biological,fruits and vegetables
 allergens,prepared dishes and snacks
@@ -758,31 +758,31 @@ allergens,prepared dishes and snacks
 allergens,cereals and bakery products
 allergens,cereals and bakery products
 allergens,"soups, broths, sauces and condiments"
-foreign bodies,"meat, egg and dairy products"
+foreign bodies,prepared dishes and snacks
 allergens,"nuts, nut products and seeds"
 biological,"meat, egg and dairy products"
 biological,fruits and vegetables
-biological,"meat, egg and dairy products"
+biological,prepared dishes and snacks
 packaging defect,"nuts, nut products and seeds"
 allergens,cereals and bakery products
 foreign bodies,ices and desserts
 biological,prepared dishes and snacks
-biological,"meat, egg and dairy products"
+biological,fruits and vegetables
 fraud,"meat, egg and dairy products"
 allergens,"soups, broths, sauces and condiments"
 allergens,prepared dishes and snacks
-allergens,seafood
+allergens,"soups, broths, sauces and condiments"
 biological,"meat, egg and dairy products"
 biological,fruits and vegetables
-allergens,ices and desserts
+allergens,confectionery
 biological,seafood
 allergens,"soups, broths, sauces and condiments"
-foreign bodies,"meat, egg and dairy products"
-allergens,cereals and bakery products
+biological,"meat, egg and dairy products"
+allergens,"nuts, nut products and seeds"
 allergens,cereals and bakery products
 fraud,"meat, egg and dairy products"
 biological,fruits and vegetables
-fraud,fruits and vegetables
+organoleptic aspects,fruits and vegetables
 biological,"meat, egg and dairy products"
 biological,fruits and vegetables
 allergens,fruits and vegetables
@@ -791,11 +791,11 @@ allergens,"soups, broths, sauces and condiments"
 allergens,"meat, egg and dairy products"
 allergens,cereals and bakery products
 allergens,"meat, egg and dairy products"
-allergens,"cocoa and cocoa preparations, coffee and tea"
+allergens,confectionery
 allergens,"dietetic foods, food supplements, fortified foods"
 allergens,cereals and bakery products
 biological,"meat, egg and dairy products"
-allergens,"meat, egg and dairy products"
+allergens,cereals and bakery products
 foreign bodies,cereals and bakery products
 foreign bodies,cereals and bakery products
 biological,seafood
@@ -803,7 +803,7 @@ allergens,"meat, egg and dairy products"
 organoleptic aspects,"soups, broths, sauces and condiments"
 foreign bodies,"meat, egg and dairy products"
 allergens,"meat, egg and dairy products"
-allergens,"dietetic foods, food supplements, fortified foods"
+fraud,"dietetic foods, food supplements, fortified foods"
 biological,fruits and vegetables
 allergens,prepared dishes and snacks
 biological,confectionery
@@ -815,7 +815,7 @@ biological,"meat, egg and dairy products"
 allergens,cereals and bakery products
 fraud,"soups, broths, sauces and condiments"
 biological,"meat, egg and dairy products"
-other hazard,alcoholic beverages
+fraud,alcoholic beverages
 foreign bodies,cereals and bakery products
 chemical,cereals and bakery products
 biological,"meat, egg and dairy products"
@@ -823,13 +823,13 @@ allergens,fruits and vegetables
 allergens,cereals and bakery products
 chemical,cereals and bakery products
 chemical,"nuts, nut products and seeds"
-biological,fruits and vegetables
+biological,confectionery
 allergens,cereals and bakery products
 fraud,fruits and vegetables
 chemical,fruits and vegetables
 fraud,"meat, egg and dairy products"
 allergens,"nuts, nut products and seeds"
-allergens,ices and desserts
+allergens,"cocoa and cocoa preparations, coffee and tea"
 allergens,"soups, broths, sauces and condiments"
 foreign bodies,"meat, egg and dairy products"
 chemical,cereals and bakery products
@@ -837,67 +837,67 @@ biological,seafood
 allergens,cereals and bakery products
 allergens,seafood
 allergens,cereals and bakery products
-foreign bodies,"dietetic foods, food supplements, fortified foods"
+foreign bodies,fruits and vegetables
 chemical,seafood
 allergens,fruits and vegetables
-foreign bodies,confectionery
+organoleptic aspects,confectionery
 biological,"meat, egg and dairy products"
 allergens,"soups, broths, sauces and condiments"
-other hazard,fruits and vegetables
+packaging defect,fruits and vegetables
 allergens,"dietetic foods, food supplements, fortified foods"
 allergens,fruits and vegetables
-fraud,"dietetic foods, food supplements, fortified foods"
+other hazard,"dietetic foods, food supplements, fortified foods"
 allergens,cereals and bakery products
 chemical,"cocoa and cocoa preparations, coffee and tea"
 allergens,"meat, egg and dairy products"
-allergens,confectionery
+allergens,cereals and bakery products
 biological,"meat, egg and dairy products"
-biological,seafood
-allergens,"meat, egg and dairy products"
-allergens,"cocoa and cocoa preparations, coffee and tea"
+chemical,seafood
+allergens,confectionery
+allergens,confectionery
 allergens,cereals and bakery products
 chemical,fruits and vegetables
 fraud,"meat, egg and dairy products"
 allergens,fruits and vegetables
-biological,"soups, broths, sauces and condiments"
+biological,fruits and vegetables
 allergens,cereals and bakery products
 biological,seafood
 foreign bodies,"meat, egg and dairy products"
 allergens,"dietetic foods, food supplements, fortified foods"
 biological,"meat, egg and dairy products"
 biological,fruits and vegetables
-allergens,prepared dishes and snacks
+biological,cereals and bakery products
 allergens,"nuts, nut products and seeds"
 allergens,"nuts, nut products and seeds"
 biological,cereals and bakery products
 biological,"meat, egg and dairy products"
-fraud,prepared dishes and snacks
+fraud,herbs and spices
 allergens,prepared dishes and snacks
 allergens,"cocoa and cocoa preparations, coffee and tea"
 allergens,"nuts, nut products and seeds"
 allergens,cereals and bakery products
-allergens,prepared dishes and snacks
+allergens,fruits and vegetables
 allergens,prepared dishes and snacks
 biological,prepared dishes and snacks
 allergens,cereals and bakery products
 allergens,cereals and bakery products
 biological,fruits and vegetables
 biological,herbs and spices
-allergens,"meat, egg and dairy products"
+allergens,fruits and vegetables
 biological,pet feed
 allergens,fruits and vegetables
 biological,seafood
 allergens,prepared dishes and snacks
 allergens,ices and desserts
-allergens,prepared dishes and snacks
+biological,prepared dishes and snacks
 allergens,fruits and vegetables
 chemical,"meat, egg and dairy products"
-allergens,cereals and bakery products
+allergens,fruits and vegetables
 other hazard,confectionery
 biological,"meat, egg and dairy products"
 biological,fruits and vegetables
 biological,herbs and spices
-chemical,cereals and bakery products
+chemical,"nuts, nut products and seeds"
 allergens,prepared dishes and snacks
 allergens,seafood
 biological,"meat, egg and dairy products"
@@ -913,19 +913,19 @@ foreign bodies,"soups, broths, sauces and condiments"
 biological,fruits and vegetables
 allergens,cereals and bakery products
 biological,"meat, egg and dairy products"
-foreign bodies,confectionery
+foreign bodies,"nuts, nut products and seeds"
 chemical,"dietetic foods, food supplements, fortified foods"
-foreign bodies,non-alcoholic beverages
-foreign bodies,non-alcoholic beverages
+fraud,alcoholic beverages
+other hazard,non-alcoholic beverages
 foreign bodies,prepared dishes and snacks
 biological,seafood
 biological,fruits and vegetables
 foreign bodies,ices and desserts
-chemical,"soups, broths, sauces and condiments"
+chemical,seafood
 biological,fruits and vegetables
 biological,seafood
 chemical,prepared dishes and snacks
-biological,fruits and vegetables
+biological,"soups, broths, sauces and condiments"
 foreign bodies,fruits and vegetables
 biological,"dietetic foods, food supplements, fortified foods"
 allergens,cereals and bakery products
@@ -933,7 +933,7 @@ allergens,fruits and vegetables
 chemical,prepared dishes and snacks
 biological,"meat, egg and dairy products"
 biological,"dietetic foods, food supplements, fortified foods"
-allergens,"dietetic foods, food supplements, fortified foods"
+chemical,"dietetic foods, food supplements, fortified foods"
 fraud,fruits and vegetables
 foreign bodies,"meat, egg and dairy products"
 allergens,"nuts, nut products and seeds"
@@ -946,13 +946,13 @@ foreign bodies,cereals and bakery products
 organoleptic aspects,"nuts, nut products and seeds"
 allergens,"cocoa and cocoa preparations, coffee and tea"
 fraud,seafood
-biological,"soups, broths, sauces and condiments"
+biological,"meat, egg and dairy products"
 fraud,"meat, egg and dairy products"
 biological,fruits and vegetables
 allergens,"cocoa and cocoa preparations, coffee and tea"
-foreign bodies,"soups, broths, sauces and condiments"
+foreign bodies,"meat, egg and dairy products"
 other hazard,fruits and vegetables
-allergens,cereals and bakery products
+allergens,confectionery
 allergens,"meat, egg and dairy products"
 biological,fruits and vegetables
 biological,fruits and vegetables
@@ -961,38 +961,38 @@ allergens,fruits and vegetables
 biological,"meat, egg and dairy products"
 biological,seafood
 other hazard,confectionery
-allergens,fruits and vegetables
+allergens,non-alcoholic beverages
 allergens,cereals and bakery products
 biological,seafood
 biological,"nuts, nut products and seeds"
 biological,confectionery
 allergens,fruits and vegetables
 biological,"nuts, nut products and seeds"
-allergens,prepared dishes and snacks
+allergens,cereals and bakery products
 allergens,"soups, broths, sauces and condiments"
 biological,seafood
 foreign bodies,"meat, egg and dairy products"
-other hazard,"meat, egg and dairy products"
+organoleptic aspects,"meat, egg and dairy products"
 allergens,"soups, broths, sauces and condiments"
 biological,"nuts, nut products and seeds"
 biological,"dietetic foods, food supplements, fortified foods"
 biological,"nuts, nut products and seeds"
 allergens,ices and desserts
-allergens,"nuts, nut products and seeds"
+allergens,fruits and vegetables
 biological,confectionery
 allergens,"soups, broths, sauces and condiments"
 biological,seafood
 biological,"meat, egg and dairy products"
 biological,ices and desserts
-allergens,ices and desserts
-foreign bodies,"soups, broths, sauces and condiments"
+foreign bodies,"meat, egg and dairy products"
+foreign bodies,prepared dishes and snacks
 fraud,"meat, egg and dairy products"
-chemical,fats and oils
-allergens,herbs and spices
+chemical,"dietetic foods, food supplements, fortified foods"
+chemical,herbs and spices
 allergens,cereals and bakery products
-fraud,"cocoa and cocoa preparations, coffee and tea"
+allergens,"cocoa and cocoa preparations, coffee and tea"
 allergens,"meat, egg and dairy products"
 biological,fruits and vegetables
 biological,seafood
-chemical,cereals and bakery products
+chemical,confectionery
 allergens,"cocoa and cocoa preparations, coffee and tea"

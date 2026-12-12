@@ -1,1 +1,23 @@
-{"st1_score": 0.49951241061525803}
+{
+  "split": "proper",
+  "train_size": 4518,
+  "test_size": 997,
+  "split_random_state": 42,
+  "train_sha256": "b94fa056a155ea0480df5ce1d44e2cb0f96d285e3660f9501bcd69c11efeb8f0",
+  "test_titles_sha256": "48543c7c88e318f1093b0d25dcc490025ca2347c1f193087bf9e698349c31135",
+  "tfidf": {
+    "strip_accents": "unicode",
+    "analyzer": "char",
+    "ngram_range": [
+      2,
+      5
+    ],
+    "max_df": 0.5,
+    "min_df": 5
+  },
+  "max_iter": 1000,
+  "hazard_correct": 818,
+  "hazard_macro_f1": 0.49025766204476773,
+  "conditional_product_macro_f1": 0.45198141681765147,
+  "st1_score": 0.4711195394312096
+}

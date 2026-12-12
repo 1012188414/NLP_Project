@@ -1,0 +1,8 @@
+{
+  "train_size": 5647,
+  "test_size": 997,
+  "hazard_correct": 557,
+  "hazard_macro_f1": 0.15597552506395668,
+  "conditional_product_macro_f1": 0.12179240108745512,
+  "st2_score": 0.13888396307570589
+}

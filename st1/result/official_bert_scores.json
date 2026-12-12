@@ -1,1 +1,53 @@
-{"seeds": [42, 13, 7], "scores": [0.6325037992952527, 0.6397905390975509, 0.598747424318526]}
+{
+  "split": "proper",
+  "train_size": 4518,
+  "test_size": 997,
+  "split_random_state": 42,
+  "train_sha256": "b94fa056a155ea0480df5ce1d44e2cb0f96d285e3660f9501bcd69c11efeb8f0",
+  "test_titles_sha256": "48543c7c88e318f1093b0d25dcc490025ca2347c1f193087bf9e698349c31135",
+  "model": "google-bert/bert-base-uncased",
+  "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+  "seeds": [
+    42,
+    13,
+    7
+  ],
+  "epochs": 3,
+  "batch_size": 8,
+  "learning_rate": 5e-05,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0,
+  "eps": 1e-06,
+  "scheduler": "linear",
+  "warmup_steps": 0,
+  "scores": [
+    0.62588145045105,
+    0.6436345046099585,
+    0.6192022653348073
+  ],
+  "mean": 0.6295727401319386,
+  "std": 0.010310279454044453,
+  "runs": [
+    {
+      "seed": 42,
+      "hazard_correct": 870,
+      "hazard_macro_f1": 0.6124882255611672,
+      "conditional_product_macro_f1": 0.6392746753409329,
+      "st1_score": 0.62588145045105
+    },
+    {
+      "seed": 13,
+      "hazard_correct": 859,
+      "hazard_macro_f1": 0.6199298495052382,
+      "conditional_product_macro_f1": 0.6673391597146787,
+      "st1_score": 0.6436345046099585
+    },
+    {
+      "seed": 7,
+      "hazard_correct": 859,
+      "hazard_macro_f1": 0.6229609996016456,
+      "conditional_product_macro_f1": 0.6154435310679688,
+      "st1_score": 0.6192022653348073
+    }
+  ]
+}

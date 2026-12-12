@@ -1,5 +1,5 @@
 system,ST1 score,F1 hazard-category,F1 product-category,hazard-category |set|,hazard-category cov,hazard-category LLM calls,hazard-category prompt tok,hazard-category acc|gold in set,hazard-category parse,product-category |set|,product-category cov,product-category LLM calls,product-category prompt tok,product-category acc|gold in set,product-category parse
-Official TF-IDF+LR (full pool),0.49951241061525803,0.5003287014111149,0.4891246187628669,,,,,,,,,,,,
+TF-IDF + LR (official),0.4711195394312096,0.49025766204476773,0.4326800696409164,,,,,,,,,,,,
 LR top-1,0.44819991765269074,0.465972351545436,0.446331351680768,,,,,,,,,,,,
 DeBERTa top-1,0.5454539028883162,0.5850350210484028,0.5005450492697578,,,,,,,,,,,,
 E1_cicle,0.5586124744323084,0.543937942189398,0.5667502679798536,2.324974924774323,0.9598796389167502,572.0,253.27972027972027,0.851619644723093,"{'exact': 572, 'singleton': 425}",5.487462387161484,0.9528585757271816,917.0,427.24100327153764,0.7852631578947369,"{'exact': 916, 'singleton': 80, 'fallback': 1}"

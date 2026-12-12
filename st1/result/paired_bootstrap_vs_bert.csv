@@ -1,5 +1,9 @@
 comparison,delta,CI low,CI high,P(delta<=0)
-"E1_cicle - Official BERT (reproduced, s42)",-0.0739,-0.1188,-0.0104,0.99
-"E3_deberta - Official BERT (reproduced, s42)",-0.0175,-0.0652,0.0304,0.73
-"E4_deb_dense - Official BERT (reproduced, s42)",-0.0166,-0.0639,0.0327,0.723
-"DeBERTa top-1 - Official BERT (reproduced, s42)",-0.087,-0.1334,-0.0281,1.0
+E1_cicle - BERT (seed 42),-0.0673,-0.1071,-0.0157,0.996
+E1_cicle - BERT (3-seed mean),-0.071,-0.1079,-0.0268,1.0
+E3_deberta - BERT (seed 42),-0.0109,-0.0448,0.0142,0.809
+E3_deberta - BERT (3-seed mean),-0.0146,-0.0515,0.0082,0.899
+E4_deb_dense - BERT (seed 42),-0.01,-0.0467,0.0185,0.8
+E4_deb_dense - BERT (3-seed mean),-0.0137,-0.0533,0.0112,0.869
+DeBERTa top-1 - BERT (seed 42),-0.0804,-0.1135,-0.0395,1.0
+DeBERTa top-1 - BERT (3-seed mean),-0.0841,-0.1128,-0.0503,1.0

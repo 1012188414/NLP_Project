@@ -377,7 +377,7 @@ function updateExamples(){
   }
 }
 function render(){
-  if(!results)return;
+  if(!results || $('title').value.trim()!==handled)return;
   const isProduct=kind==='product';
   $('product').setAttribute('aria-pressed',String(isProduct));
   $('hazard').setAttribute('aria-pressed',String(!isProduct));
@@ -387,8 +387,15 @@ function render(){
   const c=results[cat].order[0];
   $('cat').textContent=titleCase(model.classes[cat][c]);
   $('catScore').textContent=pct(results[cat].p[c]);
-  const onScreen=t=>results[key(t)].order.slice(0,Math.min(5,count(t))).includes(selected);
-  if(!onScreen(0)&&!onScreen(1))selected=results[key(1)].order[0];
+  if(selected===undefined){
+    selected=results[key(1)].order[0];
+    // Trace the product named in a preset without changing either model's ranking.
+    if(isProduct && presets.includes(handled)){
+      const product=handled.match(/^Recall of (.+?) because of /i)?.[1].toLowerCase();
+      const id=model.classes.product.indexOf(product);
+      if(id>=0)selected=id;
+    }
+  }
   for(const method of [0,1]){
     const full=results[key(method)].count;
     const total=count(method);
@@ -401,6 +408,7 @@ function render(){
   updateExamples();
 }
 function switchKind(next){
+  if(next===kind)return;
   kind=next;
   selected=undefined;
   render();
@@ -429,8 +437,10 @@ function analyze(){
   if(!model)return;
   const title=$('title').value.trim();
   const x=vector(model,title);
+  if(title!==handled)selected=undefined;
   handled=title;
   if(!title || !x.size){
+    results=bag=selected=undefined;
     message(!title?'Enter an English headline.':'No words match the training vocabulary. Try a more specific headline.',true);
     $('results').hidden=true;
     $('title').focus();
@@ -438,7 +448,6 @@ function analyze(){
   }
   bag=x;
   message(x.size+' vocabulary '+(x.size===1?'term':'terms')+' matched');
-  selected=undefined;
   results=score(model,bag);
   render();
 }
@@ -456,6 +465,7 @@ $('title').oninput=()=>{
   message('Press Enter or Analyze to update.');
 };
 document.querySelectorAll('[data-preset]').forEach(btn=>btn.onclick=()=>{
+  selected=undefined;
   $('title').value=presets[Number(btn.dataset.preset)];
   analyze();
 });
