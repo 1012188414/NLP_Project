@@ -1,3 +1,0 @@
-task,setting,base_clf,retrieval,cand_set,cat_source,seed,score,f1_hazard,f1_product,f1_product_uncond,n_hazard_correct,cov_hazard,cov_product,cov_seen_hazard,cov_seen_product,cov20_hazard,cov20_product,size_hazard,size_product,prompt_tokens,llm_calls,fallback_rate,rank1_rate,llm_seconds
-coarse,c0_lr_top1,tfidf,none,top1,NA,42,0.644080891703872,0.6260255036427378,0.6621362797650061,0.6370243653923028,853,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-coarse,ref_lr_orig_top1,tfidf_orig,none,top1,NA,42,0.44080049289659945,0.4623459498206981,0.4192550359725008,0.43238334424993746,811,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA

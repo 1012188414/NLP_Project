@@ -1,5 +1,0 @@
-setting,target,split,size,coverage,singleton_rate
-c1_cicle_lr,hazard_cat,dev,1.976,0.9588,0.5911
-c1_cicle_lr,hazard_cat,test,2.051,0.9639,0.5627
-c1_cicle_lr,product_cat,dev,4.428,0.9399,0.2234
-c1_cicle_lr,product_cat,test,4.586,0.9438,0.2327

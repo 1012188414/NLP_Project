@@ -1,9 +1,0 @@
-setting,target,split,pre_size,pre_coverage,pre_coverage_seen,size,coverage,coverage_seen
-f1_cicle_lr,hazard,dev,18.47,0.9399,0.9399,11.8,0.9227,0.9227
-f1_cicle_lr,hazard,test,20.25,0.9589,0.9589,12.33,0.9298,0.9298
-f1_cicle_lr,product,dev,319.75,0.8729,0.9549,18.39,0.7405,0.8102
-f1_cicle_lr,product,test,349.16,0.8686,0.959,18.72,0.7001,0.773
-f2_hier_lr,hazard,dev,17.69,0.9433,0.9433,11.17,0.9244,0.9244
-f2_hier_lr,hazard,test,19.53,0.9609,0.9609,11.68,0.9338,0.9338
-f2_hier_lr,product,dev,246.6,0.8711,0.953,17.65,0.7543,0.8252
-f2_hier_lr,product,test,277.8,0.8716,0.9623,17.87,0.7222,0.7973
